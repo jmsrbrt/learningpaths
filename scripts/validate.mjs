@@ -1,9 +1,10 @@
 // Site integrity checks. Exits 1 on any error. No dependencies.
 // Usage: node scripts/validate.mjs [site-directory]
-// Topic schema, credits, and readability checks are added with the features they cover.
+// Topic checks are in validate-topic.mjs. Readability and size checks come later.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, extname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateTopic } from './validate-topic.mjs';
 
 const ROOT = resolve(process.argv[2] ?? fileURLToPath(new URL('../site', import.meta.url)));
 const errors = [];
@@ -62,6 +63,14 @@ for (const file of files) {
   }
 }
 
+const topicsDir = join(ROOT, 'topics');
+const slugs = existsSync(topicsDir)
+  ? readdirSync(topicsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
+  : [];
+for (const slug of slugs) {
+  for (const error of validateTopic(join(topicsDir, slug), slug)) errors.push(`topics/${slug}: ${error}`);
+}
+
 for (const error of errors) console.error(`ERROR  ${error}`);
-console.log(`Checked ${files.length} files: ${errors.length} error(s)`);
+console.log(`Checked ${files.length} files, ${slugs.length} topic(s): ${errors.length} error(s)`);
 process.exit(errors.length ? 1 : 0);

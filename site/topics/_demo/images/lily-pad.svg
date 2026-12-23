@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#cfeaf5"/>
+  <rect y="190" width="900" height="410" fill="#62b3d4"/>
+  <path d="M0 520Q240 480 450 520T900 510V600H0Z" fill="#9a7650"/>
+  <path d="M450 205C430 320 480 400 450 525" fill="none" stroke="#3f7d3c" stroke-width="14"/>
+  <ellipse cx="450" cy="195" rx="230" ry="28" fill="#4c9a4a"/>
+  <g fill="#f7b3cc" stroke="#d9799c" stroke-width="4">
+    <path d="M450 175Q360 150 375 85Q435 105 450 175Z"/>
+    <path d="M450 175Q540 150 525 85Q465 105 450 175Z"/>
+    <path d="M450 175Q405 105 450 50Q495 105 450 175Z"/>
+  </g>
+</svg>

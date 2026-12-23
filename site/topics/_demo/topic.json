@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "_demo",
+  "title": "Life at the Pond",
+  "subtitle": "A short story for trying out the app",
+  "summary": "Meet the plants and animals that live in and around a pond.",
+  "cover": "images/cover.svg",
+  "coverAlt": "A green frog sits on a lily pad in a blue pond on a sunny day",
+  "accent": "#2b6e4f",
+  "tags": ["nature", "animals"],
+  "readingLevel": { "grade": 2, "stretch": true },
+  "chapters": [
+    {
+      "id": "still-water",
+      "title": "Still Water",
+      "hook": "What could be hiding under the water of a quiet pond?",
+      "blocks": [
+        { "type": "text", "body": "A pond is a small body of **still** water. The water does not rush by like it does in a river. Many ponds are not very deep. Sunlight can often reach the bottom." },
+        { "type": "heading", "text": "Plants That Float" },
+        { "type": "text", "body": "Some pond plants have wide, flat leaves. A leaf like this is called a [[lily-pad|lily pad]]. It floats on top of the water and soaks up the sun." },
+        { "type": "image", "src": "images/lily-pad.svg", "alt": "A pink flower and a flat green leaf float on the water. A long stem runs down to the mud.", "caption": "The leaf floats, but its long stem goes all the way down to the mud." },
+        { "type": "text", "body": "Tall plants grow at the edge of the pond. Birds and bugs can hide there. *Shh!* If you sit very still, you may see one." }
+      ],
+      "takeaway": "A pond is still water, and it is full of life."
+    },
+    {
+      "id": "from-egg-to-frog",
+      "title": "From Egg to Frog",
+      "hook": "Did you know that most baby frogs look a bit like fish?",
+      "blocks": [
+        { "type": "text", "body": "In spring, many frogs lay their eggs in ponds. The eggs look like clear jelly with dark dots inside. Each dot can grow into a [[tadpole]]." },
+        { "type": "image", "src": "images/tadpole-and-frog.svg", "alt": "A dark tadpole with a long tail next to a green frog with four legs", "caption": "A tadpole has a tail for swimming. A grown frog has legs for jumping." },
+        { "type": "heading", "text": "A Big Change" },
+        { "type": "text", "body": "A tadpole breathes under the water. It eats and grows. First it grows back legs. Then it grows front legs, and its tail shrinks away." },
+        { "type": "text", "body": "Now it is a little frog! It can climb out of the water and breathe air. This big change has a big name. It is called [[metamorphosis]]." }
+      ],
+      "takeaway": "A tadpole changes its whole body to become a frog."
+    }
+  ],
+  "glossary": {
+    "lily-pad": { "term": "lily pad", "definition": "A big, flat leaf that floats on water.", "aliases": ["lily pads"] },
+    "tadpole": { "term": "tadpole", "definition": "A baby frog that lives in water and has a tail.", "aliases": ["tadpoles"] },
+    "metamorphosis": { "term": "metamorphosis", "definition": "A big change in the body of an animal as it grows up.", "say": "met-uh-MOR-fuh-sis" }
+  },
+  "credits": [
+    { "file": "images/cover.svg", "title": "Frog in a pond", "author": "Learning App (original)", "license": "CC0", "source": "original" },
+    { "file": "images/lily-pad.svg", "title": "Lily pad", "author": "Learning App (original)", "license": "CC0", "source": "original" },
+    { "file": "images/tadpole-and-frog.svg", "title": "Tadpole and frog", "author": "Learning App (original)", "license": "CC0", "source": "original" }
+  ]
+}
