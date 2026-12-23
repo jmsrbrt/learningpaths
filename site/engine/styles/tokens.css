@@ -3,18 +3,42 @@
   color-scheme: light;
 
   --color-bg: #fff8ec;
+  --color-surface: #fffdf8;
+  --color-line: #8a7d6b;
   --color-text: #2e2a25;
-  --color-accent: #a8481f;
+  --color-muted: #665c4f;
+  --color-accent: #a8481f; /* a topic may override this */
+  --color-on-accent: #fff;
 
   --font-body: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
-  --text-body: 1.375rem;
-  --text-title: clamp(2rem, 9vw, 3rem);
+  --text-scale: 1;
+  --text-body: calc(1.375rem * var(--text-scale));
+  --text-small: calc(1.0625rem * var(--text-scale));
+  --text-heading: calc(1.625rem * var(--text-scale));
+  --text-title: calc(clamp(1.875rem, 8vw, 2.75rem) * (0.6 + 0.4 * var(--text-scale)));
+  --text-control: 1.125rem;
   --line-body: 1.6;
-  --line-title: 1.15;
+  --line-title: 1.2;
 
+  --space-xs: 0.5rem;
   --space-s: 0.75rem;
   --space-m: 1.25rem;
   --space-l: 2rem;
 
+  --radius: 1rem;
+  --tap: 3rem;
   --page-width: 40rem;
+  --bar-height: calc(var(--tap) + var(--space-xs) * 2 + env(safe-area-inset-top));
 }
+
+:root[data-theme="light"] {
+  --color-bg: #fff;
+  --color-surface: #f6f6f6;
+  --color-line: #7c7c7c;
+  --color-text: #222;
+  --color-muted: #595959;
+}
+
+:root[data-text-size="small"] { --text-scale: 0.85; }
+:root[data-text-size="large"] { --text-scale: 1.2; }
+:root[data-text-size="huge"] { --text-scale: 1.45; }

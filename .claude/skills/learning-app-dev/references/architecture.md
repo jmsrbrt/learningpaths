@@ -11,6 +11,7 @@ README.md
 .github/workflows/deploy.yml   # deploy site/ to GitHub Pages on merge to main
 scripts/
   validate.mjs             # schema + integrity + readability + license checks
+  validate-topic.mjs       # per-topic schema checks used by validate.mjs (block field rules live here)
   build-index.mjs          # writes site/topics/index.json and site/precache.json
   serve.mjs                # static server with LAN access for phone testing
 site/                      # everything here is published
@@ -22,7 +23,11 @@ site/                      # everything here is published
   schema/topic.schema.md   # human-readable schema (source of truth with validate.mjs)
   engine/
     app.js                 # router, state, boot
-    reader.js              # chapter flow, progress
+    reader.js              # topic page, chapter flow, progress
+    topic.js               # topic loader, block ctx, saved progress
+    settings.js            # text size and page color
+    storage.js             # localStorage wrapper with in-memory fallback
+    dom.js                 # element helper
     speech.js              # text-to-speech wrapper
     words.js               # tappable-word tokenizer + glossary cards
     registry.js            # block type -> renderer map

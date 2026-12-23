@@ -8,11 +8,47 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./engine/styles/tokens.css">
   <link rel="stylesheet" href="./engine/styles/base.css">
+  <link rel="stylesheet" href="./engine/styles/components.css">
+  <script type="module" src="./engine/app.js"></script>
 </head>
 <body>
-  <main id="app" class="page">
+  <header class="top-bar">
+    <a id="back" class="icon-button" href="#/" hidden><span aria-hidden="true">←</span></a>
+    <div id="progress" class="progress" role="progressbar" aria-label="Story progress"
+      aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><div></div></div>
+    <button id="open-settings" class="icon-button" type="button" aria-label="Reading settings">Aa</button>
+  </header>
+
+  <main id="app" class="page"></main>
+
+  <!-- Temporary home page. The library list replaces it. -->
+  <template id="home">
     <h1>Learning Paths</h1>
     <p>Stories to read and explore are coming soon.</p>
-  </main>
+    <a class="button" href="#/t/_demo">Try the demo story</a>
+  </template>
+
+  <dialog id="settings" class="settings" aria-labelledby="settings-title">
+    <form method="dialog">
+      <h2 id="settings-title">Reading settings</h2>
+      <fieldset>
+        <legend>Letter size</legend>
+        <div class="choices">
+          <label><input type="radio" name="textSize" value="small"><span>Small</span></label>
+          <label><input type="radio" name="textSize" value="medium"><span>Medium</span></label>
+          <label><input type="radio" name="textSize" value="large"><span>Large</span></label>
+          <label><input type="radio" name="textSize" value="huge"><span>Huge</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Page color</legend>
+        <div class="choices">
+          <label><input type="radio" name="theme" value="warm"><span>Warm</span></label>
+          <label><input type="radio" name="theme" value="light"><span>White</span></label>
+        </div>
+      </fieldset>
+      <button class="button">Done</button>
+    </form>
+  </dialog>
 </body>
 </html>
