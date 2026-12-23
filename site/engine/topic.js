@@ -1,4 +1,5 @@
 import { load, save } from './storage.js';
+import { stop } from './speech.js';
 import { createWords, listenButton } from './words.js';
 
 const cache = new Map();
@@ -10,7 +11,7 @@ async function fetchTopic(slug) {
   const topic = await response.json();
   // Everything a block renderer may use.
   const asset = (path) => new URL(path, url).href;
-  const ctx = { topic, asset, listenButton, ...createWords(topic.glossary, asset) };
+  const ctx = { topic, asset, listenButton, stopSpeech: stop, ...createWords(topic.glossary, asset) };
   return { topic, ctx };
 }
 
