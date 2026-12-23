@@ -151,7 +151,7 @@ Both images should have the same aspect ratio and framing. Use only when a true 
   ]
 }
 ```
-2-4 questions at the end of a chapter. 3 choices (occasionally 2 or 4). `answer` is a zero-based index. Every question has an `explanation`. Questions test understanding of the chapter, not trivia. Vary the correct position.
+2-4 questions at the end of a chapter. 3 choices (occasionally 2 or 4). `answer` is a zero-based index. Every question has an `explanation`. Questions test understanding of the chapter, not trivia. Vary the correct position. The app adds the heading ("What did you learn?") and says "Yes!" before the `explanation`, so do not start it with "Yes" or "Correct". A wrong pick gets "Not quite. Try another one!". Answering every question marks the chapter finished, so use one quiz per chapter at most.
 
 ## Limits and conventions
 
