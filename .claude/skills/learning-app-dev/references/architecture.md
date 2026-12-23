@@ -1,0 +1,105 @@
+# Architecture reference
+
+## Repo layout
+
+```
+CLAUDE.md
+README.md
+.claude/skills/
+  learning-app-dev/        # this skill
+  new-topic/               # topic builder skill
+.github/workflows/deploy.yml   # deploy site/ to GitHub Pages on merge to main
+scripts/
+  validate.mjs             # schema + integrity + readability + license checks
+  build-index.mjs          # writes site/topics/index.json and site/precache.json
+  serve.mjs                # static server with LAN access for phone testing
+site/                      # everything here is published
+  index.html               # app shell (library home + reader, hash-routed)
+  manifest.webmanifest
+  sw.js                    # service worker (reads precache.json, versioned cache)
+  precache.json            # generated
+  icons/
+  schema/topic.schema.md   # human-readable schema (source of truth with validate.mjs)
+  engine/
+    app.js                 # router, state, boot
+    reader.js              # chapter flow, progress
+    speech.js              # text-to-speech wrapper
+    words.js               # tappable-word tokenizer + glossary cards
+    registry.js            # block type -> renderer map
+    components/            # one file per block type
+    styles/                # tokens.css, base.css, components.css
+  topics/
+    index.json             # generated list of topics for the library
+    _demo/                 # small topic exercising every block type
+    <slug>/
+      topic.json
+      images/
+      SOURCES.md           # research notes + citations (not precached)
+```
+
+## Hard constraints
+
+- Plain HTML, CSS, ES modules. No framework, bundler, or npm runtime deps.
+- Dev scripts: dependency-free Node 20+ `.mjs`. If image conversion is needed, use macOS `sips` or documented optional tools; never require them to run the site.
+- Relative paths everywhere (`./`, `../`). Verify the site works under a subpath: serve from `/some-repo/` in the local server test.
+- No network calls at runtime. Fonts: system font stack only (a rounded/readable stack such as `ui-rounded, "SF Pro Rounded", system-ui, sans-serif`; reading text may use a serif option via a toggle). Any bundled font must be a local file with its license in `site/fonts/`.
+- Total published size target: under 40 MB for the whole app, under 8 MB per topic. Images: SVG for diagrams, WebP/JPEG for photos, max 1200px on the long edge, ideally under 200 KB each.
+- Persistence is `localStorage` only (progress, text size, last position), wrapped in try/catch. The app must work fully when storage is unavailable.
+
+## Data-driven components
+
+- A topic is `topic.json` (see `new-topic/references/content-schema.md`).
+- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` provides: topic, glossary lookup, speech, asset URL resolver, a11y helpers, and a progress reporter.
+- Unknown block types render nothing and log a console warning; validation fails them at build time.
+- Every renderer must: be keyboard operable, expose labels for screen readers, respect `prefers-reduced-motion`, use design tokens, and work in a narrow viewport first.
+- Design tokens (colors, type scale, spacing, radius) live in `tokens.css`. A topic can set only `accent` color and cover; it cannot inject CSS.
+
+## Reading support
+
+- **Tokenizer:** body text is split into word spans at render time. Punctuation is not part of the word. Tapping a word: highlight, speak it, and if the word (or its lemma, via `glossary.aliases`) is in the topic glossary, open the glossary card.
+- **Glossary markup in text:** `[[key]]` or `[[key|display text]]`. Marked words get a subtle underline and open the card on tap.
+- **Card:** word, kid-friendly definition, optional image, "hear it again" button. Dismiss by tapping outside or a close button.
+- **Read aloud:** per-paragraph "play" button, and a "read this page" mode that highlights the current word if boundary events are available (fallback: highlight by sentence).
+- **Speech settings:** rate default about 0.85, adjustable (slow/normal). Voice picker prefers an enhanced en-US voice if present.
+
+## iOS / Safari gotchas to check on every relevant change
+
+- `speechSynthesis.speak()` must be triggered from a user gesture. `getVoices()` loads asynchronously (listen for `voiceschanged`). Cancel before speaking to avoid queue pileups. Long utterances can stall: chunk by sentence.
+- No autoplay audio or video.
+- Use `100dvh`, not `100vh`. Respect safe areas with `env(safe-area-inset-*)`. Set `viewport-fit=cover`.
+- Tap highlight and text selection: disable selection on interactive controls, but keep body text selectable only if it doesn't interfere with word taps (prefer tap handling over long-press selection; set `-webkit-touch-callout: none` on word spans).
+- Add `touch-action: manipulation` to controls to remove tap delay.
+- Home-screen PWAs have separate storage from Safari tabs; progress will not carry over. Acceptable.
+- Service worker updates: the new worker activates on next launch. Show a small "Updated, tap to reload" banner when a waiting worker exists.
+- Pinch zoom must stay enabled (accessibility).
+- Test hotspot and slider gestures with touch events (Pointer Events preferred); avoid hover-only interactions.
+
+## PWA / offline
+
+- `manifest.webmanifest`: name, short_name, start_url `./`, scope `./`, display `standalone`, theme/background colors, icons (192, 512, maskable, apple-touch-icon 180).
+- `sw.js`: precache the shell plus everything in `precache.json`; cache-first for same-origin GETs with network fallback; versioned cache name `learning-app-vN` derived from the hash of `precache.json` (generated by `build-index.mjs`) so updates invalidate old caches automatically. Delete old caches on activate.
+- `build-index.mjs` must exclude `SOURCES.md`, `IMAGE-PROMPTS.md`, `_demo` (unless in dev), and anything not referenced by a topic.
+
+## Validation (`scripts/validate.mjs`)
+
+Fail the build (exit 1) on:
+
+- Invalid JSON, wrong `schemaVersion`, unknown block types, missing required fields.
+- Missing image files, missing `alt` text, image over size budget, absolute paths.
+- Any image file lacking a matching entry in `credits` (file, source URL, license, author).
+- Credits with `"license": "placeholder"` are allowed but reported as warnings (list of pending images); `"license": "owner"` is valid for owner-generated images.
+- Glossary keys referenced in text but not defined (and defined but never used: warn).
+- Quiz `answer` index out of range.
+- Timeline events not in chronological order.
+- Hotspot coordinates outside 0-100.
+- Readability: compute Flesch-Kincaid grade per `text` block and per chapter. Warn when a chapter averages outside grade 1.5-4.5 or a sentence exceeds 25 words. (Thresholds are configurable in `scripts/validate.config.json`.)
+
+Print a clear summary: errors, warnings, per-topic stats (chapters, words, images, size).
+
+## CI
+
+`.github/workflows/deploy.yml`: on push to `main`, run `validate.mjs` and `build-index.mjs` (fail if the generated files are out of date), then deploy `site/` with `actions/upload-pages-artifact` and `actions/deploy-pages`. A second workflow or job runs validation on pull requests.
+
+## Reserved for later (do not build now)
+
+- AI question-and-answer and voice interaction. If a future PR adds it, it will need an external proxy; keep components free of assumptions that would block it (e.g., expose current page text through `ctx`).

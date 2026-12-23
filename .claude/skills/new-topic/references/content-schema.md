@@ -1,0 +1,166 @@
+# Content schema (draft v1)
+
+This is the contract between topics and the engine. The source of truth is `scripts/validate.mjs` and `site/schema/topic.schema.md`; this file is the authoring-oriented copy. `learning-app-dev` keeps it in sync.
+
+## Top level: `site/topics/<slug>/topic.json`
+
+```json
+{
+  "schemaVersion": 1,
+  "id": "roman-colosseum",
+  "title": "The Roman Colosseum",
+  "subtitle": "The giant arena that still stands",
+  "summary": "One or two sentences for the library card.",
+  "cover": "images/cover.webp",
+  "coverAlt": "Description of the cover image",
+  "accent": "#b5532f",
+  "collection": "Ancient Rome",
+  "tags": ["history", "architecture"],
+  "readingLevel": { "grade": 2, "stretch": true },
+  "chapters": [ /* Chapter */ ],
+  "glossary": { /* key -> GlossaryEntry */ },
+  "credits": [ /* Credit */ ]
+}
+```
+
+Paths are relative to the topic folder. `id` equals the folder slug and never changes after publishing.
+
+`collection` (optional) groups topics into a learning path in the library. Before choosing one, list the `collection` values already used in `site/topics/*/topic.json` and reuse a matching one; create a new name only if none fits. `tags` (optional) are 1-4 lowercase words for filtering.
+
+## Chapter
+
+```json
+{
+  "id": "ch1-a-giant-arena",
+  "title": "A Giant Arena",
+  "hook": "Imagine a stadium so big that 50,000 people could fit inside.",
+  "blocks": [ /* Block */ ],
+  "takeaway": "The Colosseum was the biggest arena in the Roman world."
+}
+```
+
+## Glossary entry
+
+```json
+"amphitheater": {
+  "term": "amphitheater",
+  "definition": "A big round building with seats all around the middle, used for shows.",
+  "say": "AM-fuh-THEE-uh-ter",
+  "image": "images/glossary/amphitheater.svg",
+  "imageAlt": "A round building with rows of seats",
+  "aliases": ["amphitheaters", "amphitheatre"]
+}
+```
+
+- `definition`: one or two sentences at about grade 1-2 level. No circular definitions.
+- `say`: optional phonetic text spoken or shown if the default speech mispronounces the word (names, Latin terms).
+- `image`: optional. Include if it helps.
+- `aliases`: plural and variant forms that should map to this entry.
+
+## Credit
+
+```json
+{ "file": "images/cover.webp", "title": "Colosseum in Rome", "author": "Name", "license": "CC BY-SA 4.0", "licenseUrl": "https://...", "source": "https://commons.wikimedia.org/wiki/File:..." }
+```
+
+Self-drawn SVGs: `"author": "Learning App (original)"`, `"license": "CC0"`, `"source": "original"`.
+
+## Blocks
+
+Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a glossary term. Plain `*italic*` and `**bold**` are allowed in text; no other markup.
+
+### `text`
+```json
+{ "type": "text", "body": "The [[gladiator|gladiators]] walked onto the sand." }
+```
+2-5 sentences. One idea per block.
+
+### `heading`
+```json
+{ "type": "heading", "text": "Who Sat Where?" }
+```
+
+### `image`
+```json
+{ "type": "image", "src": "images/arena.webp", "alt": "...", "caption": "..." }
+```
+`alt` required, describes what is visible. `caption` should add information, not repeat the alt.
+
+### `hotspots` (labeled image or diagram)
+```json
+{
+  "type": "hotspots",
+  "src": "images/cutaway.svg", "alt": "...", "caption": "Tap the dots to explore.",
+  "spots": [
+    { "x": 42, "y": 61, "label": "The Arena Floor", "body": "Sand covered the wooden floor.", "image": "images/sand.webp", "imageAlt": "..." }
+  ]
+}
+```
+`x`, `y` are percentages (0-100) of the image. 3-7 spots. `body` 1-3 short sentences.
+
+### `timeline`
+```json
+{
+  "type": "timeline", "title": "Colosseum Through Time",
+  "events": [
+    { "year": 70, "date": "70 CE", "label": "Building starts", "body": "Emperor Vespasian begins the Colosseum.", "image": "images/vespasian.webp", "imageAlt": "..." }
+  ]
+}
+```
+`year` is an integer (negative for BCE) and drives ordering and spacing. `date` is the display string. 4-9 events, chronological.
+
+### `compare` (before/after slider)
+```json
+{
+  "type": "compare",
+  "before": { "src": "images/reconstruction.webp", "label": "Then" },
+  "after":  { "src": "images/today.webp", "label": "Now" },
+  "alt": "...", "caption": "..."
+}
+```
+Both images should have the same aspect ratio and framing. Use only when a true same-view pair exists.
+
+### `stats`
+```json
+{
+  "type": "stats", "title": "By the Numbers",
+  "items": [ { "value": "50,000", "label": "people could fit inside", "note": "about" } ],
+  "bars": { "title": "How big?", "unit": "people", "items": [ { "label": "Colosseum", "value": 50000 }, { "label": "Modern stadium", "value": 70000 } ] }
+}
+```
+`items` 2-4 big numbers. `bars` optional, 2-5 items on a shared scale.
+
+### `callout`
+```json
+{ "type": "callout", "kind": "didYouKnow", "body": "..." }
+```
+`kind`: `didYouKnow`, `think` (a question to ponder), `careful` (clarify a misconception). At most 2 per chapter.
+
+### `flipcards`
+```json
+{ "type": "flipcards", "title": "Who was who?", "cards": [ { "front": "Emperor", "back": "The ruler of Rome." } ] }
+```
+3-6 cards, short text.
+
+### `quiz`
+```json
+{
+  "type": "quiz",
+  "questions": [
+    { "prompt": "What was the floor covered with?", "choices": ["Grass", "Sand", "Stone"], "answer": 1, "explanation": "Sand soaked up spills and made the floor less slippery." }
+  ]
+}
+```
+2-4 questions at the end of a chapter. 3 choices (occasionally 2 or 4). `answer` is a zero-based index. Every question has an `explanation`. Questions test understanding of the chapter, not trivia. Vary the correct position.
+
+## Limits and conventions
+
+- Chapter: 4-10 blocks. Never two interactive blocks of the same type back to back.
+- Text per chapter: 150-300 words.
+- Every image has `alt`; decorative images are not allowed in v1.
+- Ids are lowercase-hyphenated and unique within the topic.
+- No raw HTML in any string.
+
+## Changing this file
+
+Only `learning-app-dev` changes the schema. If you are building a topic and the schema blocks you, record it under "Engine follow-ups" in your PR.
