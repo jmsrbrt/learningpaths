@@ -3,9 +3,10 @@ import { heading } from './components/heading.js';
 import { hotspots } from './components/hotspots.js';
 import { image } from './components/image.js';
 import { text } from './components/text.js';
+import { timeline } from './components/timeline.js';
 
 // block.type -> (block, ctx) => HTMLElement
-const renderers = new Map(Object.entries({ callout, heading, hotspots, image, text }));
+const renderers = new Map(Object.entries({ callout, heading, hotspots, image, text, timeline }));
 
 // One bad block must not break the page: warn and render nothing.
 export function renderBlock(block, ctx) {

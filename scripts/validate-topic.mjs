@@ -17,7 +17,23 @@ const BLOCKS = {
     // Lists of objects inside the block. Every `percents` field is a number from 0 to 100.
     lists: { spots: { min: 3, max: 7, strings: ['label', 'body'], percents: ['x', 'y'] } },
   },
+  timeline: {
+    strings: ['title'],
+    lists: { events: { min: 4, max: 9, strings: ['date', 'label', 'body'], check: checkEvent } },
+  },
 };
+
+// Returns what is wrong with a timeline event, if anything.
+function checkEvent(event, previous) {
+  if (!Number.isInteger(event?.year) || event.year === 0) {
+    return '"year" must be a whole number, negative for BCE (there is no year 0)';
+  }
+  if (event.year < previous?.year) return 'events must be in time order';
+  if (/\bBCE\b/.test(event.date) !== event.year < 0) {
+    return `"date" ("${event.date}") and "year" (${event.year}) disagree about BCE`;
+  }
+  return null;
+}
 
 function luminance(hex) {
   const [r, g, b] = [1, 3, 5].map((i) => {
@@ -130,6 +146,8 @@ export function validateTopic(folder, slug) {
               errors.push(`${itemAt}: "${name}" must be a number from 0 to 100`);
             }
           }
+          const problem = list.check?.(item, items[k - 1]);
+          if (problem) errors.push(`${itemAt}: ${problem}`);
           if (item?.image !== undefined) {
             needText(item, 'image', itemAt);
             needText(item, 'imageAlt', itemAt);

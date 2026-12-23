@@ -26,6 +26,13 @@
           { "x": 71, "y": 66, "label": "Fish", "body": "Fish breathe under the water with gills. Some hide in the shade of a [[lily-pad|lily pad]].", "image": "images/lily-pad.svg", "imageAlt": "A pink flower and a flat green leaf on the water" },
           { "x": 45, "y": 92, "label": "Mud", "body": "Worms and tiny bugs live down here in the soft mud." }
         ] },
+        { "type": "timeline", "title": "Ponds Through Time", "events": [
+          { "year": -1350, "date": "About 1350 BCE", "label": "Garden ponds in Egypt", "body": "Rich families in Egypt had ponds in their gardens. Fish and ducks swam in them." },
+          { "year": -50, "date": "About 50 BCE", "label": "Roman fish ponds", "body": "Some rich Romans built ponds by the sea. They kept fish in them to eat." },
+          { "year": 1150, "date": "About 1150 CE", "label": "Ponds for monks", "body": "Many monks in Europe dug ponds. The ponds gave them fresh fish." },
+          { "year": 1893, "date": "1893 CE", "label": "A painter’s pond", "body": "Claude Monet began to make a pond at his home in France. He loved to paint its flowers.", "image": "images/lily-pad.svg", "imageAlt": "A pink flower and a flat green leaf on the water" },
+          { "year": 1971, "date": "1971 CE", "label": "Keeping wet places safe", "body": "People from many lands met to make a plan. They agreed to take care of ponds, lakes, and swamps." }
+        ] },
         { "type": "callout", "kind": "think", "body": "Where would you hide if you were a small fish?" }
       ],
       "takeaway": "A pond is still water, and it is full of life."

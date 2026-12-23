@@ -107,7 +107,7 @@ Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a 
   ]
 }
 ```
-`year` is an integer (negative for BCE) and drives ordering and spacing. `date` is the display string. 4-9 events, chronological.
+`year` is an integer (negative for BCE) and drives ordering and spacing. `date` is the display string and must say BCE when `year` is negative; there is no year 0. `title` is required. 4-9 events, chronological (validated). Keep `label` to about 2-5 words. `image` is optional and needs `imageAlt`. The app adds how long passed between events ("about 740 years later") and, when a timeline has both BCE and CE dates, a label where each begins, so do not repeat these in `body`.
 
 ### `compare` (before/after slider)
 ```json

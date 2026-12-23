@@ -32,7 +32,7 @@ site/                      # everything here is published
     words.js               # tappable-word tokenizer, highlighting, listen button
     card.js                # glossary card dialog
     registry.js            # block type -> renderer map
-    components/            # one file per block type
+    components/            # one file per block type, plus note.js (tap-to-open details they share)
     styles/                # tokens.css, base.css, components.css
   topics/
     index.json             # generated list of topics for the library
