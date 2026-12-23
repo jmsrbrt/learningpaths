@@ -68,6 +68,20 @@ export function validateTopic(folder, slug) {
     for (const field of ['file', 'author', 'license', 'source']) needText(credit, field, `credits[${i}]`);
   });
 
+  for (const [key, entry] of Object.entries(topic.glossary ?? {})) {
+    const where = `glossary "${key}"`;
+    for (const field of ['term', 'definition']) needText(entry, field, where);
+    if (entry?.say !== undefined) needText(entry, 'say', where);
+    if (entry?.image !== undefined) {
+      needText(entry, 'image', where);
+      needText(entry, 'imageAlt', where);
+      checkImage(entry.image, where);
+    }
+    if (entry?.aliases !== undefined && !(Array.isArray(entry.aliases) && entry.aliases.every(isText))) {
+      errors.push(`${where}: "aliases" must be a list of words`);
+    }
+  }
+
   if (!Array.isArray(topic.chapters) || !topic.chapters.length) {
     errors.push('topic needs at least one chapter');
     return errors;

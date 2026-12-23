@@ -9,6 +9,7 @@
   --color-muted: #665c4f;
   --color-accent: #a8481f; /* a topic may override this */
   --color-on-accent: #fff;
+  --color-highlight: #ffdf80; /* behind the word being spoken */
 
   --font-body: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
   --text-scale: 1;
