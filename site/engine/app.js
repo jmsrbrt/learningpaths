@@ -1,6 +1,8 @@
+import { closeCard } from './card.js';
 import { el } from './dom.js';
 import { chapterPage, topicPage } from './reader.js';
 import { initSettings } from './settings.js';
+import { stop } from './speech.js';
 import { loadTopic } from './topic.js';
 
 const main = document.getElementById('app');
@@ -51,6 +53,8 @@ async function route() {
   leavePage.abort();
   leavePage = new AbortController();
   const { signal } = leavePage;
+  closeCard();
+  stop();
 
   let page;
   try {

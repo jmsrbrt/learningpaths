@@ -17,8 +17,8 @@ export function topicPage({ topic, ctx }) {
 
   const node = el('div', { class: 'topic' },
     el('img', { class: 'topic-cover', src: ctx.asset(topic.cover), alt: topic.coverAlt }),
-    el('h1', { text: topic.title }),
-    topic.subtitle && el('p', { class: 'subtitle', text: topic.subtitle }),
+    el('h1', {}, ctx.inline(topic.title)),
+    topic.subtitle && el('p', { class: 'subtitle' }, ctx.inline(topic.subtitle)),
     el('a', { class: 'button', href: chapterHref(topic, next), text: label }),
     el('h2', { text: 'Chapters' }),
     el('ol', { class: 'chapter-list' }, ...chapters.map((chapter, i) => {
@@ -28,6 +28,7 @@ export function topicPage({ topic, ctx }) {
         el('span', { text: chapter.title }),
         isDone && el('span', { class: 'visually-hidden', text: '(finished)' })));
     })));
+  ctx.enableWords(node);
   return { node, title: topic.title, back: { href: '#/', label: 'All stories' } };
 }
 
@@ -52,16 +53,18 @@ export function chapterPage({ topic, ctx }, chapterId, { signal, setProgress }) 
 
   const node = el('article', { class: 'chapter' },
     el('p', { class: 'chapter-count', text: `Chapter ${index + 1} of ${chapters.length}` }),
-    el('h1', { text: chapter.title }),
+    el('h1', {}, ctx.inline(chapter.title)),
     chapter.hook && el('p', { class: 'hook' }, ctx.inline(chapter.hook)),
     ...blocks,
     chapter.takeaway && el('p', { class: 'takeaway' },
-      el('strong', { text: 'Remember: ' }), ctx.inline(chapter.takeaway)),
+      el('strong', {}, ctx.inline('Remember: ')), ctx.inline(chapter.takeaway)),
     el('nav', { class: 'chapter-nav', 'aria-label': 'Chapters' },
       forward,
       previous && el('a', {
         class: 'button button-quiet', href: chapterHref(topic, previous), text: 'Go back a chapter',
       })));
+
+  ctx.enableWords(node);
 
   const saved = loadProgress(topic);
   const resumeAt = saved.last === chapter.id && !saved.done.includes(chapter.id) ? saved.block : 0;

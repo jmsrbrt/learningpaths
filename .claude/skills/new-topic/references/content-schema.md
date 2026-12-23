@@ -53,9 +53,9 @@ Paths are relative to the topic folder. `id` equals the folder slug and never ch
 ```
 
 - `definition`: one or two sentences at about grade 1-2 level. No circular definitions.
-- `say`: optional phonetic text spoken or shown if the default speech mispronounces the word (names, Latin terms).
+- `say`: optional phonetic text, for words the default speech mispronounces (names, Latin terms). The card shows it and speaks it in place of the term, so leave it out when the voice already gets the word right.
 - `image`: optional. Include if it helps.
-- `aliases`: plural and variant forms that should map to this entry.
+- `aliases`: plural and variant forms that should map to this entry. Any single word in the text that matches `term` or an alias opens the card when tapped, even without markup.
 
 ## Credit
 
@@ -67,7 +67,7 @@ Self-drawn SVGs: `"author": "Learning App (original)"`, `"license": "CC0"`, `"so
 
 ## Blocks
 
-Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a glossary term. Plain `*italic*` and `**bold**` are allowed in text; no other markup.
+Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a glossary term. `[[key]]` shows the entry's `term`. Plain `*italic*` and `**bold**` are allowed in text; no other markup.
 
 ### `text`
 ```json

@@ -216,3 +216,21 @@ img {
   margin: 0;
   accent-color: var(--color-accent);
 }
+
+.field {
+  display: block;
+  margin-bottom: var(--space-m);
+}
+
+.field select {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  margin-top: var(--space-xs);
+  padding: 0 var(--space-s);
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: inherit;
+  font: inherit;
+}

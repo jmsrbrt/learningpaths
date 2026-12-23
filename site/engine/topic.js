@@ -1,5 +1,5 @@
 import { load, save } from './storage.js';
-import { renderInline } from './words.js';
+import { createWords, listenButton } from './words.js';
 
 const cache = new Map();
 
@@ -9,11 +9,8 @@ async function fetchTopic(slug) {
   if (!response.ok) throw new Error(`${url} returned ${response.status}`);
   const topic = await response.json();
   // Everything a block renderer may use.
-  const ctx = {
-    topic,
-    asset: (path) => new URL(path, url).href,
-    inline: renderInline,
-  };
+  const asset = (path) => new URL(path, url).href;
+  const ctx = { topic, asset, listenButton, ...createWords(topic.glossary, asset) };
   return { topic, ctx };
 }
 

@@ -29,7 +29,8 @@ site/                      # everything here is published
     storage.js             # localStorage wrapper with in-memory fallback
     dom.js                 # element helper
     speech.js              # text-to-speech wrapper
-    words.js               # tappable-word tokenizer + glossary cards
+    words.js               # tappable-word tokenizer, highlighting, listen button
+    card.js                # glossary card dialog
     registry.js            # block type -> renderer map
     components/            # one file per block type
     styles/                # tokens.css, base.css, components.css
@@ -54,7 +55,7 @@ site/                      # everything here is published
 ## Data-driven components
 
 - A topic is `topic.json` (see `new-topic/references/content-schema.md`).
-- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` provides: topic, glossary lookup, speech, asset URL resolver, a11y helpers, and a progress reporter.
+- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` (built in `topic.js`) provides: `topic`, `asset(path)`, `inline(text)` (tappable words and glossary terms; use it for all topic text outside links and buttons), and `listenButton(node)` (play button, or null without speech). Taps are handled once per page by `ctx.enableWords`, so blocks need no word listeners.
 - Unknown block types render nothing and log a console warning; validation fails them at build time.
 - Every renderer must: be keyboard operable, expose labels for screen readers, respect `prefers-reduced-motion`, use design tokens, and work in a narrow viewport first.
 - Design tokens (colors, type scale, spacing, radius) live in `tokens.css`. A topic can set only `accent` color and cover; it cannot inject CSS.
