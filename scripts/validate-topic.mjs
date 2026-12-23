@@ -10,6 +10,13 @@ const BLOCKS = {
   text: { strings: ['body'] },
   heading: { strings: ['text'] },
   image: { strings: ['src', 'alt'], images: ['src'] },
+  callout: { strings: ['body'], oneOf: { kind: ['didYouKnow', 'think', 'careful'] } },
+  hotspots: {
+    strings: ['src', 'alt'],
+    images: ['src'],
+    // Lists of objects inside the block. Every `percents` field is a number from 0 to 100.
+    lists: { spots: { min: 3, max: 7, strings: ['label', 'body'], percents: ['x', 'y'] } },
+  },
 };
 
 function luminance(hex) {
@@ -106,6 +113,30 @@ export function validateTopic(folder, slug) {
       }
       for (const field of rules.strings) needText(block, field, at);
       for (const field of rules.images ?? []) checkImage(block[field], at);
+      for (const [field, values] of Object.entries(rules.oneOf ?? {})) {
+        if (!values.includes(block[field])) errors.push(`${at}: "${field}" must be one of ${values.join(', ')}`);
+      }
+      for (const [field, list] of Object.entries(rules.lists ?? {})) {
+        const items = Array.isArray(block[field]) ? block[field] : [];
+        if (items.length < list.min || items.length > list.max) {
+          errors.push(`${at}: "${field}" needs ${list.min}-${list.max} items`);
+        }
+        items.forEach((item, k) => {
+          const itemAt = `${at}, ${field}[${k}]`;
+          for (const name of list.strings) needText(item, name, itemAt);
+          for (const name of list.percents ?? []) {
+            const value = item?.[name];
+            if (!(typeof value === 'number' && value >= 0 && value <= 100)) {
+              errors.push(`${itemAt}: "${name}" must be a number from 0 to 100`);
+            }
+          }
+          if (item?.image !== undefined) {
+            needText(item, 'image', itemAt);
+            needText(item, 'imageAlt', itemAt);
+            checkImage(item.image, itemAt);
+          }
+        });
+      }
     });
   });
 

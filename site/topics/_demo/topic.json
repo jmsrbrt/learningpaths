@@ -19,7 +19,14 @@
         { "type": "heading", "text": "Plants That Float" },
         { "type": "text", "body": "Some pond plants have wide, flat leaves. A leaf like this is called a [[lily-pad|lily pad]]. It floats on top of the water and soaks up the sun." },
         { "type": "image", "src": "images/lily-pad.svg", "alt": "A pink flower and a flat green leaf float on the water. A long stem runs down to the mud.", "caption": "The leaf floats, but its long stem goes all the way down to the mud." },
-        { "type": "text", "body": "Tall plants grow at the edge of the pond. Birds and bugs can hide there. *Shh!* If you sit very still, you may see one." }
+        { "type": "text", "body": "Tall plants grow at the edge of the pond. Birds and bugs can hide there. *Shh!* If you sit very still, you may see one." },
+        { "type": "hotspots", "src": "images/pond-edge.svg", "alt": "The edge of a pond with tall brown cattails, a blue dragonfly in the air, and an orange fish in the water", "caption": "Tap the numbers to explore the pond.", "spots": [
+          { "x": 16, "y": 33, "label": "Cattails", "body": "These tall plants grow in wet mud. Birds can build nests in them." },
+          { "x": 57, "y": 21, "label": "Dragonfly", "body": "A dragonfly has four wings. It hunts smaller bugs in the air." },
+          { "x": 71, "y": 66, "label": "Fish", "body": "Fish breathe under the water with gills. Some hide in the shade of a [[lily-pad|lily pad]].", "image": "images/lily-pad.svg", "imageAlt": "A pink flower and a flat green leaf on the water" },
+          { "x": 45, "y": 92, "label": "Mud", "body": "Worms and tiny bugs live down here in the soft mud." }
+        ] },
+        { "type": "callout", "kind": "think", "body": "Where would you hide if you were a small fish?" }
       ],
       "takeaway": "A pond is still water, and it is full of life."
     },
@@ -32,7 +39,9 @@
         { "type": "image", "src": "images/tadpole-and-frog.svg", "alt": "A dark tadpole with a long tail next to a green frog with four legs", "caption": "A tadpole has a tail for swimming. A grown frog has legs for jumping." },
         { "type": "heading", "text": "A Big Change" },
         { "type": "text", "body": "A tadpole breathes under the water. It eats and grows. First it grows back legs. Then it grows front legs, and its tail shrinks away." },
-        { "type": "text", "body": "Now it is a little frog! It can climb out of the water and breathe air. This big change has a big name. It is called [[metamorphosis]]." }
+        { "type": "callout", "kind": "careful", "body": "A tadpole looks a bit like a fish, but it is not a fish. It is a baby frog!" },
+        { "type": "text", "body": "Now it is a little frog! It can climb out of the water and breathe air. This big change has a big name. It is called [[metamorphosis]]." },
+        { "type": "callout", "kind": "didYouKnow", "body": "Frogs do not need to sip water. They soak it up through their skin." }
       ],
       "takeaway": "A tadpole changes its whole body to become a frog."
     }
@@ -45,6 +54,7 @@
   "credits": [
     { "file": "images/cover.svg", "title": "Frog in a pond", "author": "Learning App (original)", "license": "CC0", "source": "original" },
     { "file": "images/lily-pad.svg", "title": "Lily pad", "author": "Learning App (original)", "license": "CC0", "source": "original" },
+    { "file": "images/pond-edge.svg", "title": "The edge of a pond", "author": "Learning App (original)", "license": "CC0", "source": "original" },
     { "file": "images/tadpole-and-frog.svg", "title": "Tadpole and frog", "author": "Learning App (original)", "license": "CC0", "source": "original" }
   ]
 }

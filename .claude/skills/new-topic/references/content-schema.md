@@ -96,7 +96,7 @@ Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a 
   ]
 }
 ```
-`x`, `y` are percentages (0-100) of the image. 3-7 spots. `body` 1-3 short sentences.
+`x`, `y` are percentages (0-100) of the image. 3-7 spots (validated). `body` 1-3 short sentences. `image` is optional and needs `imageAlt`. The dots are numbered in list order and are finger-sized, so keep spots about 20 points apart or they overlap on a phone. A dot covers what is under it: place it beside small details.
 
 ### `timeline`
 ```json
@@ -134,7 +134,7 @@ Both images should have the same aspect ratio and framing. Use only when a true 
 ```json
 { "type": "callout", "kind": "didYouKnow", "body": "..." }
 ```
-`kind`: `didYouKnow`, `think` (a question to ponder), `careful` (clarify a misconception). At most 2 per chapter.
+`kind`: `didYouKnow`, `think` (a question to ponder), `careful` (clarify a misconception). The app adds the heading ("Did you know?", "Think about it", "Look closer"), so do not repeat it in `body`. At most 2 per chapter.
 
 ### `flipcards`
 ```json

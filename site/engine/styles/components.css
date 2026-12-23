@@ -180,3 +180,76 @@
 .card .button + .button {
   margin-top: var(--space-s);
 }
+
+/* hotspots block */
+.spots {
+  position: relative;
+}
+
+.spot {
+  position: absolute;
+  /* Keep the whole dot on the picture, even at the edges. */
+  top: clamp(var(--tap) / 2, var(--y), 100% - var(--tap) / 2);
+  left: clamp(var(--tap) / 2, var(--x), 100% - var(--tap) / 2);
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+  transform: translate(-50%, -50%);
+}
+
+.spot span {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 3px solid var(--color-accent);
+  border-radius: 50%;
+  background: var(--color-surface);
+  box-shadow: 0 0 0 2px var(--color-surface);
+  color: var(--color-accent);
+  font: 700 var(--text-control) / 1 var(--font-body);
+}
+
+.spot[aria-expanded="true"] span {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.spot-card,
+.callout {
+  display: flow-root;
+  padding: var(--space-m);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.spot-card {
+  margin-top: var(--space-s);
+}
+
+.spot-card p,
+.callout p {
+  margin: 0;
+}
+
+.spot-label,
+.callout-title {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.spot-card img {
+  margin-top: var(--space-s);
+}
+
+/* callout block */
+.callout {
+  margin: var(--space-l) 0;
+}
