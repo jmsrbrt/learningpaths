@@ -118,7 +118,7 @@ Every block has `"type"`. Text may use `[[key]]` or `[[key|display]]` to mark a 
   "alt": "...", "caption": "..."
 }
 ```
-Both images should have the same aspect ratio and framing. Use only when a true same-view pair exists.
+Both images should have the same aspect ratio and framing. Use only when a true same-view pair exists. `alt` is required and describes both pictures. Labels are one or two words.
 
 ### `stats`
 ```json
@@ -128,7 +128,7 @@ Both images should have the same aspect ratio and framing. Use only when a true 
   "bars": { "title": "How big?", "unit": "people", "items": [ { "label": "Colosseum", "value": 50000 }, { "label": "Modern stadium", "value": 70000 } ] }
 }
 ```
-`items` 2-4 big numbers. `bars` optional, 2-5 items on a shared scale.
+`title` is required. `items` 2-4 big numbers; `value` is a string and the optional `note` shows before it ("about 50,000 people..."). Write each so note, value, and label read as one sentence. `bars` optional, 2-5 items on a shared scale; each `value` is a number above 0. Avoid pairs where the smallest is under about 2% of the largest, since its bar nearly vanishes.
 
 ### `callout`
 ```json
@@ -140,7 +140,7 @@ Both images should have the same aspect ratio and framing. Use only when a true 
 ```json
 { "type": "flipcards", "title": "Who was who?", "cards": [ { "front": "Emperor", "back": "The ruler of Rome." } ] }
 ```
-3-6 cards, short text.
+3-6 cards, short text (`back` under about 12 words). `title` is required. Tapping a card flips it and reads that side aloud. Glossary markup shows as plain text here, because the whole card is one button.
 
 ### `quiz`
 ```json
