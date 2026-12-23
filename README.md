@@ -16,13 +16,14 @@ You need [Node](https://nodejs.org) 22 or newer (`brew install node`). There is 
 node scripts/serve.mjs                          # http://localhost:8080/
 node scripts/serve.mjs --base /learningpaths/   # same subpath as GitHub Pages
 node scripts/validate.mjs                       # check the site before committing
+node scripts/build-index.mjs                    # update the home page after changing a topic
 ```
 
 The server also prints an address you can open on a phone on the same Wi-Fi.
 
 ## How it is organized
 
-- `site/` is everything that gets published. `site/engine/` is the app; `site/topics/` will hold the topics.
+- `site/` is everything that gets published. `site/engine/` is the app; `site/topics/` holds the topics.
 - `scripts/` holds the development tools.
 - `.claude/skills/` holds the instructions Claude follows to change the app or add a topic.
 - `CLAUDE.md` has the project's ground rules.
