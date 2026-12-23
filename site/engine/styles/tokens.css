@@ -1,0 +1,20 @@
+/* Design tokens. Change values here before adding overrides elsewhere. */
+:root {
+  color-scheme: light;
+
+  --color-bg: #fff8ec;
+  --color-text: #2e2a25;
+  --color-accent: #a8481f;
+
+  --font-body: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --text-body: 1.375rem;
+  --text-title: clamp(2rem, 9vw, 3rem);
+  --line-body: 1.6;
+  --line-title: 1.15;
+
+  --space-s: 0.75rem;
+  --space-m: 1.25rem;
+  --space-l: 2rem;
+
+  --page-width: 40rem;
+}
