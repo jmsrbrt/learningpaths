@@ -1,23 +1,32 @@
 {
   "topics": [
     {
-      "id": "_demo",
-      "title": "Life at the Pond",
-      "subtitle": "A short story for trying out the app",
-      "cover": "topics/_demo/images/cover.svg",
-      "accent": "#2b6e4f",
+      "id": "roman-colosseum",
+      "title": "The Roman Colosseum",
+      "subtitle": "The giant arena that still stands",
+      "cover": "topics/roman-colosseum/images/cover.jpg",
+      "accent": "#9a4a1c",
+      "collection": "Ancient Rome",
       "tags": [
-        "nature",
-        "animals"
+        "history",
+        "buildings"
       ],
       "chapters": [
         {
-          "id": "still-water",
-          "title": "Still Water"
+          "id": "a-gift-for-rome",
+          "title": "A Gift for Rome"
         },
         {
-          "id": "from-egg-to-frog",
-          "title": "From Egg to Frog"
+          "id": "a-very-clever-building",
+          "title": "A Very Clever Building"
+        },
+        {
+          "id": "gladiators-and-wild-animals",
+          "title": "Gladiators and Wild Animals"
+        },
+        {
+          "id": "still-standing",
+          "title": "Still Standing"
         }
       ]
     }
