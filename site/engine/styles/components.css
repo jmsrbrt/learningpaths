@@ -723,3 +723,21 @@
   margin: 0;
   background: var(--color-surface);
 }
+
+.credits {
+  margin-top: var(--space-l);
+  color: var(--color-muted);
+  font-size: 1rem;
+  overflow-wrap: anywhere; /* long web addresses */
+}
+
+.credits summary {
+  padding: var(--space-s) 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.credits ul {
+  margin: 0;
+  padding-left: var(--space-m);
+}

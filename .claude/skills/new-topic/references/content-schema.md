@@ -63,6 +63,8 @@ Paths are relative to the topic folder. `id` equals the folder slug and never ch
 { "file": "images/cover.webp", "title": "Colosseum in Rome", "author": "Name", "license": "CC BY-SA 4.0", "licenseUrl": "https://...", "source": "https://commons.wikimedia.org/wiki/File:..." }
 ```
 
+The story page lists every credit under "Picture credits" (title, author, license, and both addresses as plain text), so write them for a reader to see. `title` is optional but should be there: without it the file name shows.
+
 Self-drawn SVGs: `"author": "Learning App (original)"`, `"license": "CC0"`, `"source": "original"`.
 
 ## Blocks
