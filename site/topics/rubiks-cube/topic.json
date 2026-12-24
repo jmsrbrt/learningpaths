@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "rubiks-cube",
+  "title": "The Rubik’s Cube",
+  "subtitle": "The little puzzle that the world loves",
+  "summary": "Meet the teacher who made the famous cube by surprise. See what is inside, meet the fastest cubers in the world, and find out how to join your first contest.",
+  "cover": "images/cover.svg",
+  "coverAlt": "Three colorful cubes. The one in the middle is solved, one is mixed up, and one has a checkerboard pattern.",
+  "accent": "#1f5fae",
+  "tags": ["games", "history"],
+  "readingLevel": {"grade": 2, "stretch": true},
+  "chapters": [
+    {
+      "id": "a-teacher-makes-a-puzzle",
+      "title": "A Teacher Makes a Puzzle",
+      "hook": "What toy was so tricky that its own inventor needed a month to solve it?",
+      "blocks": [
+        {"type": "text", "body": "In 1974, a teacher named [[rubik|Ernő Rubik]] lived in Budapest, a city in Hungary. He taught design, and he loved shapes. One question was stuck in his head. How could you make small blocks that twist and turn, but never fall apart?"},
+        {"type": "text", "body": "Rubik went to the workshop at his school. He cut little blocks out of wood. He drilled holes in them. Then he held them together with rubber bands. He kept trying until he had a cube that could really turn."},
+        {"type": "image", "src": "images/solved.svg", "alt": "A drawing of a neat cube. The top is all white, the left side is all green, and the right side is all red.", "caption": "Each side of a solved cube is just one color."},
+        {"type": "heading", "text": "Uh-Oh!"},
+        {"type": "text", "body": "Rubik gave his new cube a few twists. The colors got all mixed up. So he tried to turn them back again. He couldn’t! That was the moment he knew. He had not just built a cube. He had made a puzzle."},
+        {"type": "text", "body": "There was no book to help him. There was no video. He had the only cube in the world! He worked on it for about a month before he solved it."},
+        {"type": "callout", "kind": "didYouKnow", "body": "Rubik’s father designed gliders, which are planes with no engine. His mother was a poet."},
+        {"type": "text", "body": "Next, he needed someone to make more. He found a small company that made plastic chess pieces. In 1977, the first cubes went to toy shops in Budapest. They were called *Magic Cubes*."},
+        {"type": "quiz", "questions": [{"prompt": "What did Rubik use to make his first cube?", "choices": ["Metal and glue", "Wood and rubber bands", "Paper and tape"], "answer": 1, "explanation": "He made it by hand in the workshop at his school."}, {"prompt": "When did he find out that it was a puzzle?", "choices": ["When he mixed up the colors", "When he painted it", "When he sold it"], "answer": 0, "explanation": "He could not get the colors back to the way they were."}]}
+      ],
+      "takeaway": "Ernő Rubik wanted to build something new, and he made a puzzle by surprise."
+    },
+    {
+      "id": "cube-crazy",
+      "title": "The World Goes Cube Crazy",
+      "hook": "Would you buy a toy called “Inca Gold”?",
+      "blocks": [
+        {"type": "text", "body": "In 1979, the Magic Cube went to a big toy fair in Germany. A toy expert named Tom Kremer saw it there. He loved it! He helped to find an American company that could sell it all over the world."},
+        {"type": "text", "body": "But the company wanted a new name. Someone thought of “Inca Gold.” Someone else thought of “The Gordian Knot.” In the end, they named it after the man who made it. It became the Rubik’s Cube."},
+        {"type": "image", "src": "images/cube-1980.jpg", "alt": "A cube with white and red sides sits inside a round, clear plastic box with a blue label", "caption": "This cube is from 1980. It was sold in a clear, round box."},
+        {"type": "heading", "text": "Everybody Wants One"},
+        {"type": "text", "body": "By 1981, the cube was a giant [[craze]]. Most people could fix only one or two sides, so they looked for help. At one point, three of the ten best-selling books in America were about how to solve the cube. One hit book was written by a boy named Patrick Bossert. He was only thirteen!"},
+        {"type": "callout", "kind": "didYouKnow", "body": "Some people twisted their cubes so much that their hands hurt. They called it “cube’s thumb.”"},
+        {"type": "text", "body": "About two hundred million cubes were sold in just three years. Then the craze faded away, and stores sold fewer and fewer. But the story was not over!"},
+        {"type": "timeline", "title": "The Cube Through the Years", "events": [{"year": 1974, "date": "1974 CE", "label": "The first cube", "body": "Ernő Rubik builds a cube out of wood."}, {"year": 1977, "date": "1977 CE", "label": "Magic Cubes", "body": "Toy shops in Budapest start to sell it."}, {"year": 1980, "date": "1980 CE", "label": "A new name", "body": "The Rubik’s Cube goes on sale around the world."}, {"year": 1982, "date": "1982 CE", "label": "First world championship", "body": "The fastest cubers meet in Budapest."}, {"year": 2003, "date": "2003 CE", "label": "The big comeback", "body": "Cubers hold a second world championship in Canada."}, {"year": 2014, "date": "2014 CE", "label": "Hall of Fame", "body": "The cube joins the National Toy Hall of Fame in New York."}, {"year": 2024, "date": "2024 CE", "label": "Half a billion", "body": "About five hundred million cubes have been sold."}]},
+        {"type": "quiz", "questions": [{"prompt": "Where did the name “Rubik’s Cube” come from?", "choices": ["A city", "A color", "The inventor’s name"], "answer": 2, "explanation": "It was named after Ernő Rubik."}, {"prompt": "Why did people buy books about the cube?", "choices": ["It was hard to solve", "It came with no colors", "They liked the maps"], "answer": 0, "explanation": "Most people could fix only one or two sides by themselves."}]}
+      ],
+      "takeaway": "The cube got a new name, and then the whole world wanted one."
+    },
+    {
+      "id": "inside-the-cube",
+      "title": "Inside the Cube",
+      "hook": "How can every side spin without the cube falling to bits?",
+      "blocks": [
+        {"type": "text", "body": "There is a secret hiding inside. In the middle of the cube is a [[core]] with six arms. Each arm holds one center piece. All the other pieces hook in around them. That is why the sides can spin but the cube stays in one piece."},
+        {"type": "hotspots", "src": "images/parts.svg", "alt": "A drawing of a cube with yellow center pieces, blue edge pieces, and orange corner pieces. Next to it is the hidden core, a gray ball with six arms.", "caption": "Tap the numbers to learn the parts. The colors here show the kind of piece.", "spots": [{"x": 13, "y": 40, "label": "Corner Piece", "body": "A corner has three colors. There are eight corners."}, {"x": 32, "y": 30, "label": "Center Piece", "body": "A center has just one color. It can spin, but it never moves to a new spot."}, {"x": 43, "y": 73, "label": "Edge Piece", "body": "An edge has two colors. There are twelve edges."}, {"x": 79, "y": 50, "label": "The Core", "body": "This part hides inside. It holds the six centers in place."}]},
+        {"type": "text", "body": "Here is a big clue for solving the cube. The centers never trade places! On most cubes, white is always across from yellow. So if a side has a red center, that side will be the red side. Always."},
+        {"type": "heading", "text": "How Many Ways?"},
+        {"type": "text", "body": "How many ways can you mix up a cube? The number is so big that it is hard to say. It is about forty-three [[quintillion]]! Think of one cube for each way. They could cover the whole Earth. In fact, they could cover it 275 times!"},
+        {"type": "stats", "title": "Cube Numbers", "items": [{"value": "26", "label": "little pieces are on the outside"}, {"value": "6", "label": "colors are on most cubes"}, {"note": "at most", "value": "20", "label": "moves can solve any mixed-up cube"}]},
+        {"type": "callout", "kind": "careful", "body": "Twenty moves is the best answer a computer can find. People almost always need more moves than that. It is still a real solve!"},
+        {"type": "quiz", "questions": [{"prompt": "Which pieces never trade places?", "choices": ["The corners", "The centers", "The edges"], "answer": 1, "explanation": "They are held by the arms of the core."}, {"prompt": "How many colors are on a corner piece?", "choices": ["One", "Two", "Three"], "answer": 2, "explanation": "A corner touches three sides, so it has three colors."}]}
+      ],
+      "takeaway": "A cube has centers, edges, and corners, and the centers never trade places."
+    },
+    {
+      "id": "how-do-you-solve-it",
+      "title": "How Do You Solve It?",
+      "hook": "Is there a trick to solving the cube? Yes, and anyone can learn it!",
+      "blocks": [
+        {"type": "text", "body": "Most people start by making one side all one color. It feels great! But then what? If you try to fix the next side, you break the first one. So smart [[cuber|cubers]] do not think about sides. They think about *layers*, like the layers of a cake."},
+        {"type": "image", "src": "images/layers.svg", "alt": "Three cubes in a row. The first has only its bottom layer done, the second has two layers done, and the third is all done.", "caption": "Gray pieces are not solved yet. First do one layer, then two, and then you are done!"},
+        {"type": "text", "body": "To do this, cubers learn short lists of moves. Each list is called an [[algorithm]]. One list might trade three corners but leave everything else alone. You do not need many of them to begin, because an easy way to solve the cube uses only three to eight."},
+        {"type": "flipcards", "title": "Cube Code", "cards": [{"front": "R", "back": "Turn the right side"}, {"front": "L", "back": "Turn the left side"}, {"front": "U", "back": "Turn the top (up)"}, {"front": "D", "back": "Turn the bottom (down)"}, {"front": "F", "back": "Turn the front"}, {"front": "B", "back": "Turn the back"}]},
+        {"type": "text", "body": "Those letters are a code. Cubers all over the world can read it! A letter alone means turn that side [[clockwise]]. A letter with a small mark, like R’, means turn it the other way."},
+        {"type": "compare", "before": {"src": "images/scrambled.svg", "label": "Mixed up"}, "after": {"src": "images/solved.svg", "label": "Solved"}, "alt": "The same cube twice. First its colors are all mixed up. Then each side is one color.", "caption": "Slide the line to solve the cube. If only it were this easy!"},
+        {"type": "text", "body": "At first, a solve may take you ten minutes or more. That is fine! With practice, your fingers start to remember the moves. Many people who use this way get faster than one minute."},
+        {"type": "callout", "kind": "think", "body": "What is something that was hard for you at first, but is easy now?"},
+        {"type": "quiz", "questions": [{"prompt": "What is the best way to start?", "choices": ["Fix one layer", "Fix all the corners last", "Pull off the stickers"], "answer": 0, "explanation": "Then you build the next layer on top of it."}, {"prompt": "What is an algorithm?", "choices": ["A kind of cube", "A list of moves", "A prize"], "answer": 1, "explanation": "Cubers learn these lists so they can move just the pieces they want."}]}
+      ],
+      "takeaway": "You solve a cube one layer at a time, with patterns that you practice."
+    },
+    {
+      "id": "the-first-champions",
+      "title": "The First Champions",
+      "hook": "What if you were the best in your country at the cube? In 1982, you got to go to Budapest!",
+      "blocks": [
+        {"type": "text", "body": "On June 5, 1982, the first world [[championship]] was held in Budapest. That is the city where the cube was born. Cubers came from nineteen countries. Who would be the fastest in the world?"},
+        {"type": "text", "body": "The winner was [[minh-thai|Minh Thai]]. He was a student from Los Angeles, and he was born in Vietnam. He solved the cube in 22.95 seconds. People were amazed!"},
+        {"type": "heading", "text": "The Girl Who Had to Wait"},
+        {"type": "text", "body": "[[jessica-fridrich|Jessica Fridrich]] was there too. When she was sixteen, she saw a cube and wanted one badly. But shops in her country, Czechoslovakia, did not sell them. At last a family from France came to visit, and they brought a cube. She learned fast! A year later she was in Budapest. She came in tenth."},
+        {"type": "text", "body": "Jessica kept working on better ways to solve the cube. Years later, she put them on the internet for free. Today, nearly all of the fastest cubers use steps that she helped to make."},
+        {"type": "heading", "text": "The Long Wait"},
+        {"type": "text", "body": "After 1982, there was no world championship for twenty-one years! Then cubers began to find each other on the internet. They wanted to meet. In 2003, eighty-three of them came to Toronto, in Canada. Jessica was back, and this time she came in second!"},
+        {"type": "text", "body": "One year later, two cubers named Ron van Bruchem and Tyson Mao started the World Cube Association. People call it the [[wca|WCA]]. It makes the rules, so that a contest is fair in every country."},
+        {"type": "quiz", "questions": [{"prompt": "Who won the first world championship?", "choices": ["Ernő Rubik", "Jessica Fridrich", "Minh Thai"], "answer": 2, "explanation": "He solved the cube in 22.95 seconds."}, {"prompt": "What helped cubing come back?", "choices": ["A new color", "The internet", "A TV rule"], "answer": 1, "explanation": "Cubers found each other online and planned to meet."}]}
+      ],
+      "takeaway": "The first champions shared what they knew and helped cubing come back."
+    },
+    {
+      "id": "superstars-of-the-cube",
+      "title": "Superstars of the Cube",
+      "hook": "Can you beat someone and still be good friends?",
+      "blocks": [
+        {"type": "text", "body": "[[feliks-zemdegs|Feliks Zemdegs]] is from Australia. When he was twelve, he saw cube videos on the internet and bought a cube. He won the very first contest he went to! He went on to set 121 world records. He was world champion in 2013 and again in 2015. He also makes lessons to teach other people."},
+        {"type": "text", "body": "[[max-park|Max Park]] is from California. He has [[autism]]. When he was little, it was hard for him to use his fingers and to talk with people. His mother thought a cube might help. It did! Max got faster and faster. In 2017, he broke a record that Feliks had held for years. That same year, Max became world champion."},
+        {"type": "text", "body": "Were they angry at each other? No! They became friends. There is even a movie about them, called *The Speed Cubers*."},
+        {"type": "heading", "text": "The Boy Who Got a Cube at Five"},
+        {"type": "text", "body": "[[yiheng-wang|Yiheng Wang]] is from China. He got his first cube when he was five. Three months later, he was in a real contest! When he was nine, he set his first world record for solving the plain cube. At eleven, he became champion of the world!"},
+        {"type": "stats", "title": "Faster and Faster", "items": [{"value": "121", "label": "world records were set by Feliks"}, {"value": "9", "label": "was Yiheng’s age at his first world record"}], "bars": {"title": "The fastest solve in a contest", "unit": "seconds", "items": [{"label": "1982, Minh Thai", "value": 22.95}, {"label": "2023, Max Park", "value": 3.13}, {"label": "2026, Xuanyi Geng", "value": 2.51}]}},
+        {"type": "callout", "kind": "careful", "body": "Cubers break records all the time. These were right at the end of 2026. Someone may be even faster by now!"},
+        {"type": "quiz", "questions": [{"prompt": "How did a cube help Max?", "choices": ["It made him taller", "It helped him use his fingers", "It taught him to swim"], "answer": 1, "explanation": "It also gave him a way to meet people and make friends."}, {"prompt": "How did Feliks and Max treat each other?", "choices": ["As friends", "As strangers", "As enemies"], "answer": 0, "explanation": "They raced each other and were still friends."}]}
+      ],
+      "takeaway": "The fastest cubers practice a lot, and they cheer for each other too."
+    },
+    {
+      "id": "the-biggest-contest",
+      "title": "The Biggest Contest of All",
+      "hook": "How close can a race be? One world championship was won by one hundredth of a second!",
+      "blocks": [
+        {"type": "text", "body": "Every two years, cubers from all over meet for the world championship. It lasts for days. There are races for big cubes, small cubes, and puzzles with odd shapes. But the event everyone waits for is the final of the plain old cube, the three by three."},
+        {"type": "flipcards", "title": "Where Was It?", "cards": [{"front": "1982", "back": "Budapest, Hungary"}, {"front": "2003", "back": "Toronto, Canada"}, {"front": "2019", "back": "Melbourne, Australia"}, {"front": "2023", "back": "Incheon, South Korea"}, {"front": "2025", "back": "Seattle, United States"}]},
+        {"type": "heading", "text": "Five Tries"},
+        {"type": "text", "body": "One lucky solve is not enough to win. Each cuber gets five tries. The fastest one is crossed out. So is the slowest one. Then the three that are left are turned into one number, called an [[average]]. The lowest average wins."},
+        {"type": "heading", "text": "So Close!"},
+        {"type": "text", "body": "In 2023, [[max-park|Max Park]] was in the final. So was [[yiheng-wang|Yiheng Wang]], who was only nine. Max won, but just barely. His average was better by one hundredth of a second! That is much faster than you can blink."},
+        {"type": "text", "body": "Yiheng did not give up. Two years later, he was back at the final in Seattle. He was eleven now. His average was 4.23 seconds. This time, he won!"},
+        {"type": "callout", "kind": "think", "body": "Yiheng lost by a tiny bit and then came back. How do you feel when you almost win? What helps you try again?"},
+        {"type": "quiz", "questions": [{"prompt": "Why do cubers get five tries?", "choices": ["So one lucky solve does not decide it", "To make it take longer", "To use more cubes"], "answer": 0, "explanation": "The average shows who is fast again and again."}, {"prompt": "What happened to Yiheng after he lost in 2023?", "choices": ["He quit", "He became a judge", "He won in 2025"], "answer": 2, "explanation": "He was eleven when he became world champion."}]}
+      ],
+      "takeaway": "The world championship is about doing well again and again, not just once."
+    },
+    {
+      "id": "wild-and-wacky-events",
+      "title": "Wild and Wacky Events",
+      "hook": "Could you solve a cube with your eyes covered? One man solved more than sixty of them!",
+      "blocks": [
+        {"type": "text", "body": "The plain cube is just one of seventeen events in the [[wca|WCA]]. There are little cubes and huge cubes. There are puzzles shaped like a pyramid or a ball with flat sides. You can pick the ones that you like best."},
+        {"type": "image", "src": "images/shapes.jpg", "alt": "Five twisty puzzles in a row on a white table, each a different shape. One is a cube and one is a pyramid.", "caption": "They all twist like a Rubik’s Cube. Which one would you try?"},
+        {"type": "flipcards", "title": "Meet the Puzzles", "cards": [{"front": "Pyraminx", "back": "A pyramid with four sides"}, {"front": "Megaminx", "back": "It has twelve sides!"}, {"front": "Skewb", "back": "A cube that turns on its corners"}, {"front": "Square-1", "back": "It changes shape when you twist it"}]},
+        {"type": "heading", "text": "No Peeking!"},
+        {"type": "text", "body": "In one event, you wear a [[blindfold]]. First you look at the mixed-up cube and remember every piece. Then you cover your eyes and solve it. Some cubers do this with a whole pile of cubes! In 2025, Graham Siggins tried sixty-five in a row. He got sixty-three right, and it took him less than an hour."},
+        {"type": "heading", "text": "One Hand, or No Rush"},
+        {"type": "text", "body": "Other cubers use just one hand. The best can finish in about six seconds! Another event is not a race at all. You get one hour to think. You write down the shortest answer you can find. The record is sixteen moves."},
+        {"type": "callout", "kind": "didYouKnow", "body": "People used to race with their feet! It was a real event until 2020. Can you guess why some people were glad to see it go?"},
+        {"type": "quiz", "questions": [{"prompt": "What must you do before you put on the blindfold?", "choices": ["Take a nap", "Remember where the pieces are", "Turn on a light"], "answer": 1, "explanation": "You cannot look again after your eyes are covered."}, {"prompt": "How do you win the event that is not a race?", "choices": ["Use the fewest moves", "Use the biggest cube", "Be the loudest"], "answer": 0, "explanation": "You have one hour to find a short answer."}]}
+      ],
+      "takeaway": "There are many ways to cube, and speed is only one of them."
+    },
+    {
+      "id": "your-first-contest",
+      "title": "Your First Contest",
+      "hook": "Do you have to be super fast to join a cube contest? Nope!",
+      "blocks": [
+        {"type": "text", "body": "Here is some great news. At a [[wca|WCA]] contest, there is no team for kids and no team for grown-ups. Everybody plays together! And you do not have to be fast. You just need to finish before time runs out. For the plain cube, that is often five or ten minutes."},
+        {"type": "heading", "text": "How to Get Ready"},
+        {"type": "text", "body": "First, learn to solve the cube all by yourself, with no notes. Next, practice with a timer. Then ask a grown-up to look at the WCA website with you. It lists contests all over the world. There may be one near your home!"},
+        {"type": "text", "body": "If you are under eighteen, a parent has to say yes. Your grown-up fills in a form and picks your events with you. Some contests cost money, and many fill up fast. So it helps to sign up early."},
+        {"type": "flipcards", "title": "What Goes in Your Bag?", "cards": [{"front": "Your cube", "back": "You bring your own puzzle!"}, {"front": "Your ID", "back": "A paper that shows your name and birthday"}, {"front": "A snack", "back": "It can be a long, fun day"}, {"front": "Something quiet", "back": "You will wait for your turn"}]},
+        {"type": "heading", "text": "When You Get There"},
+        {"type": "text", "body": "Many contests have a short lesson for new people. They show you how the timer works. If you are not sure about something, just ask! The person in charge of the rules is called a [[delegate]]. Helping new cubers is part of the job."},
+        {"type": "text", "body": "You can help too! Cubers take turns as judges. Others are runners, who carry cubes to the tables. After your first contest, you get your very own WCA number. Then your times go on the website for good."},
+        {"type": "callout", "kind": "didYouKnow", "body": "More than 245,000 people have been in a WCA contest. Every one of them had a first time!"},
+        {"type": "quiz", "questions": [{"prompt": "Who can join a WCA contest?", "choices": ["Only grown-ups", "Only very fast people", "People of any age"], "answer": 2, "explanation": "Everybody competes together."}, {"prompt": "What must you bring?", "choices": ["Your own puzzle", "A timer", "A trophy"], "answer": 0, "explanation": "The contest has the timers, but you bring your own cube."}]}
+      ],
+      "takeaway": "If you can solve a cube and follow the rules, you can compete."
+    },
+    {
+      "id": "ready-set-solve",
+      "title": "Ready, Set, Solve!",
+      "hook": "Your name is called. You sit down at the table. What happens now?",
+      "blocks": [
+        {"type": "text", "body": "First, you hand in your cube, and helpers mix it up where nobody can see. A computer tells them which moves to make. Everyone in the round gets the same mixed-up patterns, so the contest is fair. Then your cube comes to the table, hidden under a cover."},
+        {"type": "hotspots", "src": "images/table.svg", "alt": "A drawing of a contest table. There is a mixed-up cube and a timer on a mat, a red cover, a score sheet, and a smiling judge with a stopwatch.", "caption": "Tap the numbers to look around the table.", "spots": [{"x": 14, "y": 50, "label": "The Cover", "body": "It hides your cube until you say that you are ready."}, {"x": 33, "y": 70, "label": "Your Cube", "body": "It is all mixed up! You may pick it up and look, but you may not turn it yet."}, {"x": 57, "y": 88, "label": "The Timer", "body": "Put your hands on it. When you lift them, the clock starts."}, {"x": 78, "y": 45, "label": "The Judge", "body": "The judge watches, checks your cube, and writes down your time."}, {"x": 82, "y": 80, "label": "The Score Sheet", "body": "Check your time. If it is right, sign your name."}]},
+        {"type": "heading", "text": "Fifteen Seconds to Look"},
+        {"type": "text", "body": "The judge asks, “Ready?” You say yes, and off comes the cover. Now you have fifteen seconds to study the colors and plan your first moves. The judge calls out “eight seconds” and then “twelve seconds,” so you know when time is almost up. Put the cube down and rest your hands on the timer."},
+        {"type": "text", "body": "Lift your hands and go! When every side is finished, let go of the cube and put both hands flat on the timer to stop it. Do not touch the cube again until the judge has checked it carefully."},
+        {"type": "image", "src": "images/timer.jpg", "alt": "A blue timer with a yellow hand on each end and a small screen in the middle. A cube with four rows on each side sits behind it.", "caption": "The yellow hands show where your hands go."},
+        {"type": "flipcards", "title": "What Did the Judge Say?", "cards": [{"front": "Solved", "back": "Great job! Your time counts."}, {"front": "Plus two", "back": "A small slip. Add two seconds."}, {"front": "DNF", "back": "It means “did not finish.” Try again!"}]},
+        {"type": "text", "body": "Will you feel nervous? Maybe! Take a big breath and remember that you usually get five tries. Your slowest one does not count in your [[average]], so one mistake will not ruin your day."},
+        {"type": "quiz", "questions": [{"prompt": "How do you stop the timer?", "choices": ["Shout “Stop!”", "Put both hands on it", "Tap it with the cube"], "answer": 1, "explanation": "Let go of the cube first, and then use both hands."}, {"prompt": "What can you do in the first fifteen seconds?", "choices": ["Look at the cube", "Start turning it", "Ask a friend for help"], "answer": 0, "explanation": "You can look and plan, but you may not turn it yet."}]}
+      ],
+      "takeaway": "Look, solve, let go of the cube, and stop the timer with both hands."
+    },
+    {
+      "id": "tricks-and-trivia",
+      "title": "Tricks and Trivia",
+      "hook": "Can you make a picture out of four thousand cubes?",
+      "blocks": [
+        {"type": "text", "body": "An artist named Pete Fecteau did! He used each small square on a cube like one tiny dot in a picture. In 2010, he turned 4,242 cubes until their colors made a giant picture of Dr. Martin Luther King Jr. He called it *Dream Big*."},
+        {"type": "image", "src": "images/cube-art.svg", "alt": "A drawing of nine cubes in a square. Their colors make a red heart on a blue background.", "caption": "Only nine cubes make this heart. Think what you could do with four thousand!"},
+        {"type": "image", "src": "images/big-cube.jpg", "alt": "A giant cube on a stand in a big, bright hall. Part of it is turned to the side.", "caption": "This giant cube was made for the World’s Fair in Tennessee in 1982. It is about six feet tall."},
+        {"type": "text", "body": "Some cubes are big in another way, because they have more rows. An inventor named Preston Alden built one with forty-nine rows on each side! Other people build robots that solve cubes. One robot finished a plain cube in less than half a second. You would miss it if you sneezed!"},
+        {"type": "stats", "title": "Wow Numbers", "items": [{"value": "1,414", "label": "people solved cubes together at one event in London in 2012"}, {"note": "about", "value": "500 million", "label": "cubes have been sold"}]},
+        {"type": "text", "body": "In 2014, a science museum in New Jersey held a huge show all about the cube. It had robots that solved cubes, a giant cube that people could walk inside, and a cube made of diamonds. The diamond cube cost two and a half million dollars!"},
+        {"type": "heading", "text": "Try This Trick"},
+        {"type": "text", "body": "Do you have a solved cube? You can turn it into a [[checkerboard]]! Turn the right side halfway around, and then the left side. Do the same with the top and the bottom. Then do the front and the back. Ta-da! Do it all again to put it back."},
+        {"type": "image", "src": "images/checkerboard.svg", "alt": "A cube with a checkerboard on each side. The top is white and yellow, the left is green and blue, and the right is red and orange.", "caption": "Each side has two colors now, like a checkerboard."},
+        {"type": "quiz", "questions": [{"prompt": "How do people make pictures with cubes?", "choices": ["They melt them", "Each small square is like a dot", "They glue on photos"], "answer": 1, "explanation": "Turn each cube until it shows the colors you need."}, {"prompt": "How do you undo the checkerboard trick?", "choices": ["Do the same turns again", "Take the cube apart", "You cannot undo it"], "answer": 0, "explanation": "The same six turns bring all of the colors home."}]}
+      ],
+      "takeaway": "People use the cube to make art, build robots, and dream up new tricks."
+    }
+  ],
+  "glossary": {
+    "rubik": {"term": "Ernő Rubik", "definition": "The teacher from Hungary who invented the Rubik’s Cube.", "say": "AIR-nuh ROO-bik"},
+    "craze": {"term": "craze", "definition": "Something that lots of people love all at once, often for a short time.", "aliases": ["crazes"]},
+    "core": {"term": "core", "definition": "The part in the very middle of something."},
+    "quintillion": {"term": "quintillion", "definition": "A huge number. It is a one with eighteen zeros after it.", "say": "kwin-TILL-yun"},
+    "cuber": {"term": "cuber", "definition": "A person who loves to solve cubes.", "aliases": ["cubers"]},
+    "algorithm": {"term": "algorithm", "definition": "A list of steps that you follow in order.", "say": "AL-guh-rith-um", "aliases": ["algorithms"]},
+    "clockwise": {"term": "clockwise", "definition": "Turning the same way that the hands of a clock go."},
+    "championship": {"term": "championship", "definition": "A big contest to find out who is the very best.", "aliases": ["championships"]},
+    "minh-thai": {"term": "Minh Thai", "definition": "The first world champion of the Rubik’s Cube.", "say": "min tie"},
+    "jessica-fridrich": {"term": "Jessica Fridrich", "definition": "An early cuber who shared fast ways to solve the cube. Now she is a professor.", "say": "JESS-ih-kuh FREED-rik"},
+    "wca": {"term": "WCA", "definition": "The World Cube Association. It makes the rules for cube contests.", "say": "double-you see ay"},
+    "feliks-zemdegs": {"term": "Feliks Zemdegs", "definition": "A cuber from Australia who was world champion two times.", "say": "FEE-liks ZEM-degs"},
+    "max-park": {"term": "Max Park", "definition": "A cuber from California who was world champion two times."},
+    "yiheng-wang": {"term": "Yiheng Wang", "definition": "A cuber from China who became world champion when he was eleven.", "say": "ee-hung wahng"},
+    "autism": {"term": "autism", "definition": "A different way for a brain to work. It can make some things harder, like talking with people, and other things easier.", "say": "AW-tiz-um"},
+    "average": {"term": "average", "definition": "One number that stands for a group of numbers. It is somewhere in the middle of them.", "aliases": ["averages"]},
+    "blindfold": {"term": "blindfold", "definition": "A cloth or mask that covers your eyes so that you cannot see.", "aliases": ["blindfolds"]},
+    "delegate": {"term": "delegate", "definition": "The person at a cube contest who makes sure that the rules are followed.", "say": "DEL-uh-gut", "aliases": ["delegates"]},
+    "checkerboard": {"term": "checkerboard", "definition": "A pattern of squares in two colors that take turns."}
+  },
+  "credits": [
+    {"file": "images/cube-1980.jpg", "title": "Original Rubik’s Cube from 1980", "author": "Racomi", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Original_Rubik%27s_cube_from_1980.jpg"},
+    {"file": "images/shapes.jpg", "title": "Rubik’s platonic solids", "author": "Monktues", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Rubiks_Platonic_Solids.jpg"},
+    {"file": "images/timer.jpg", "title": "A StackMat timer", "author": "Protocoldoug", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Stackmatresized.jpg"},
+    {"file": "images/big-cube.jpg", "title": "Expo 82 Rubik’s Cube", "author": "AppalachianCentrist", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Expo_82_Rubik%27s_Cube.jpg"},
+    {"file": "images/cover.svg", "title": "Three twisty cubes", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/solved.svg", "title": "A solved cube", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/scrambled.svg", "title": "A mixed-up cube", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/parts.svg", "title": "The parts of a cube", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/layers.svg", "title": "Solving layer by layer", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/table.svg", "title": "A contest table", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/cube-art.svg", "title": "A heart made of cubes", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/checkerboard.svg", "title": "The checkerboard pattern", "author": "Learning App (original)", "license": "CC0", "source": "original"}
+  ]
+}
