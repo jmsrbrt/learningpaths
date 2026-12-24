@@ -19,6 +19,7 @@ export function topicPage({ topic, ctx }) {
     el('img', { class: 'topic-cover', src: ctx.asset(topic.cover), alt: topic.coverAlt }),
     el('h1', {}, ctx.inline(topic.title)),
     topic.subtitle && el('p', { class: 'subtitle' }, ctx.inline(topic.subtitle)),
+    finished && el('p', { class: 'finished' }, ctx.inline('🎉 You read the whole story!')),
     el('a', { class: 'button', href: chapterHref(topic, next), text: label }),
     el('h2', { text: 'Chapters' }),
     el('ol', { class: 'chapter-list' }, ...chapters.map((chapter, i) => {
@@ -46,10 +47,15 @@ export function chapterPage({ topic, ctx }, chapterId, { signal, setProgress }) 
     href: next ? chapterHref(topic, next) : `#/t/${topic.id}`,
     text: next ? `Next: ${next.title}` : 'Finish',
   });
-  forward.addEventListener('click', () => {
+  const saved = loadProgress(topic);
+  const finished = el('p', { class: 'finished', role: 'status' });
+  const showFinished = () => finished.replaceChildren(ctx.inline('🎉 You finished this chapter!'));
+  if (saved.done.includes(chapter.id)) showFinished();
+  const markDone = () => {
     const { done } = loadProgress(topic);
     saveProgress(topic, { done: [...new Set([...done, chapter.id])] });
-  });
+  };
+  forward.addEventListener('click', markDone);
 
   const node = el('article', { class: 'chapter' },
     el('p', { class: 'chapter-count', text: `Chapter ${index + 1} of ${chapters.length}` }),
@@ -58,6 +64,7 @@ export function chapterPage({ topic, ctx }, chapterId, { signal, setProgress }) 
     ...blocks,
     chapter.takeaway && el('p', { class: 'takeaway' },
       el('strong', {}, ctx.inline('Remember: ')), ctx.inline(chapter.takeaway)),
+    finished,
     el('nav', { class: 'chapter-nav', 'aria-label': 'Chapters' },
       forward,
       previous && el('a', {
@@ -65,8 +72,12 @@ export function chapterPage({ topic, ctx }, chapterId, { signal, setProgress }) 
       })));
 
   ctx.enableWords(node);
+  // A finished quiz also finishes the chapter.
+  node.addEventListener('chapterdone', () => {
+    markDone();
+    showFinished();
+  });
 
-  const saved = loadProgress(topic);
   const resumeAt = saved.last === chapter.id && !saved.done.includes(chapter.id) ? saved.block : 0;
 
   function mounted() {

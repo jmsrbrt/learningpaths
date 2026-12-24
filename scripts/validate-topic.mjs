@@ -44,6 +44,9 @@ const BLOCKS = {
       },
     },
   },
+  quiz: {
+    lists: { questions: { min: 2, max: 4, strings: ['prompt', 'explanation'], check: checkQuestion } },
+  },
   flipcards: {
     strings: ['title'],
     lists: { cards: { min: 3, max: 6, strings: ['front', 'back'] } },
@@ -58,6 +61,18 @@ function checkEvent(event, previous) {
   if (event.year < previous?.year) return 'events must be in time order';
   if (/\bBCE\b/.test(event.date) !== event.year < 0) {
     return `"date" ("${event.date}") and "year" (${event.year}) disagree about BCE`;
+  }
+  return null;
+}
+
+// Returns what is wrong with a quiz question, if anything.
+function checkQuestion(question) {
+  const { choices, answer } = question ?? {};
+  if (!Array.isArray(choices) || choices.length < 2 || choices.length > 4) return '"choices" needs 2-4 items';
+  if (choices.some((choice) => typeof choice !== 'string' || !choice.trim())) return '"choices" must all be text';
+  if (new Set(choices).size !== choices.length) return '"choices" must all be different';
+  if (!Number.isInteger(answer) || answer < 0 || answer >= choices.length) {
+    return `"answer" must be a whole number from 0 to ${choices.length - 1}`;
   }
   return null;
 }

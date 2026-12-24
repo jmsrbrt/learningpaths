@@ -60,7 +60,11 @@
           { "front": "Tadpole", "back": "It has a tail and swims." },
           { "front": "Frog", "back": "It has four legs and can jump." }
         ] },
-        { "type": "callout", "kind": "didYouKnow", "body": "Frogs do not need to sip water. They soak it up through their skin." }
+        { "type": "callout", "kind": "didYouKnow", "body": "Frogs do not need to sip water. They soak it up through their skin." },
+        { "type": "quiz", "questions": [
+          { "prompt": "What does a tadpole grow into?", "choices": ["A fish", "A frog", "A duck"], "answer": 1, "explanation": "A tadpole is a baby frog." },
+          { "prompt": "What happens to a tadpole’s tail?", "choices": ["It shrinks away", "It turns into a leg", "It gets longer"], "answer": 0, "explanation": "The tail shrinks as the legs grow." }
+        ] }
       ],
       "takeaway": "A tadpole changes its whole body to become a frog."
     }
