@@ -1,7 +1,7 @@
 // Service worker: keeps the whole app on the device so it works offline.
 // build-index.mjs writes VERSION. Browsers look for updates by comparing this
 // file, so a new VERSION is what tells them that something in the app changed.
-const VERSION = '721fc5330249';
+const VERSION = '5c55823a1bfd';
 
 // Other sites on the same github.io address share this storage, so only touch our own caches.
 const PREFIX = 'learning-app-';
