@@ -3,137 +3,190 @@
   "id": "roman-colosseum",
   "title": "The Roman Colosseum",
   "subtitle": "The giant arena that still stands",
-  "summary": "Step inside the biggest arena of ancient Rome. Find out who built it, who fought there, and how it lasted almost two thousand years.",
+  "summary": "Step inside the biggest arena of ancient Rome. Find out how it was built, what was hidden under the floor, who fought there, and how it lasted almost two thousand years.",
   "cover": "images/cover.jpg",
   "coverAlt": "The tall stone Colosseum under a blue sky, with one side higher than the other. Old columns and dark green trees stand in front.",
   "accent": "#9a4a1c",
   "collection": "Ancient Rome",
   "tags": ["history", "buildings"],
-  "readingLevel": { "grade": 2, "stretch": true },
+  "readingLevel": {"grade": 2, "stretch": true},
   "chapters": [
     {
       "id": "a-gift-for-rome",
       "title": "A Gift for Rome",
       "hook": "What would you build in the middle of a city if you ruled a huge empire?",
       "blocks": [
-        { "type": "text", "body": "Almost two thousand years ago, Rome had a ruler named [[vespasian|Vespasian]]. He was the [[emperor]]. An earlier emperor named Nero had built a grand palace for himself. It even had its own lake!" },
-        { "type": "text", "body": "Vespasian had a different idea. He drained the lake and filled it in. On that spot he began to build a giant [[amphitheater]]. This place would be for the people of Rome to enjoy." },
-        { "type": "image", "src": "images/arches.jpg", "alt": "Rows of tall stone arches curve around the outside of the Colosseum, with blue sky showing through", "caption": "Workers fitted the big outer stones together without any glue or cement. Iron clamps held them in place." },
-        { "type": "heading", "text": "Who Did the Work?" },
-        { "type": "text", "body": "Skilled builders, painters, and artists worked on it. Historians think that many of the other workers were [[enslaved]] people. Some had been captured in a war. They did hard, heavy work and had no choice." },
-        { "type": "text", "body": "The job took about eight years. Vespasian died before it was done, so his son [[titus|Titus]] finished it. In the year 80, Titus opened it with a huge party. The shows went on for about one hundred days!" },
-        { "type": "stats", "title": "How Big Is It?", "items": [
-          { "note": "about", "value": "50,000", "label": "people could watch a show" },
-          { "value": "80", "label": "arches at the bottom were doors" }
-        ], "bars": { "title": "How long is it?", "unit": "feet", "items": [
-          { "label": "Colosseum", "value": 620 }, { "label": "American football field", "value": 360 }
-        ] } },
-        { "type": "callout", "kind": "didYouKnow", "body": "The name probably comes from a giant statue that stood close by. It was called a *colossus*." },
-        { "type": "quiz", "questions": [
-          { "prompt": "What was there before the Colosseum?", "choices": ["A lake", "A farm", "A school"], "answer": 0, "explanation": "It was part of Nero’s palace. Vespasian had it filled in." },
-          { "prompt": "Who finished the building?", "choices": ["Nero", "Vespasian", "Titus"], "answer": 2, "explanation": "Titus finished the job that his father had started." }
-        ] }
+        {"type": "text", "body": "Almost two thousand years ago, Rome had a ruler named [[vespasian|Vespasian]]. He was the [[emperor]]. An earlier emperor named Nero had built a grand palace for himself. It even had its own lake!"},
+        {"type": "text", "body": "Vespasian had a different idea. He drained the lake and filled it in. On that spot he began to build a giant [[amphitheater]]. This place would be for the people of Rome to enjoy."},
+        {"type": "image", "src": "images/arches.jpg", "alt": "Rows of tall stone arches curve around the outside of the Colosseum, with blue sky showing through", "caption": "Workers fitted the big outer stones together without any glue or cement. Iron clamps held them in place."},
+        {"type": "heading", "text": "Who Did the Work?"},
+        {"type": "text", "body": "Skilled builders, painters, and artists worked on it. Historians think that many of the other workers were [[enslaved]] people. Some had been captured in a war. They did hard, heavy work and had no choice."},
+        {"type": "text", "body": "The job took about eight years. Vespasian died before it was done, so his son [[titus|Titus]] finished it. In the year 80, Titus opened it with a huge party. The shows went on for about one hundred days!"},
+        {"type": "stats", "title": "How Big Is It?", "items": [{"note": "about", "value": "50,000", "label": "people could watch a show"}, {"value": "80", "label": "arches at the bottom were doors"}], "bars": {"title": "How long is it?", "unit": "feet", "items": [{"label": "Colosseum", "value": 620}, {"label": "American football field", "value": 360}]}},
+        {"type": "callout", "kind": "didYouKnow", "body": "The name probably comes from a giant statue that stood close by. It was called a *colossus*."},
+        {"type": "quiz", "questions": [{"prompt": "What was there before the Colosseum?", "choices": ["A lake", "A farm", "A school"], "answer": 0, "explanation": "It was part of Nero’s palace. Vespasian had it filled in."}, {"prompt": "Who finished the building?", "choices": ["Nero", "Vespasian", "Titus"], "answer": 2, "explanation": "Titus finished the job that his father had started."}]}
       ],
       "takeaway": "Vespasian and Titus built a giant arena for the people of Rome."
+    },
+    {
+      "id": "building-a-giant",
+      "title": "Building a Giant",
+      "hook": "How do you build something as tall as a twelve-story building with no trucks and no power tools?",
+      "blocks": [
+        {"type": "text", "body": "First, you need stone. Lots of it! The outer wall is made of a pale, hard stone called [[travertine]]. Workers cut it from the ground near a town about sixteen miles from Rome. They used enough to fill forty big Olympic swimming pools."},
+        {"type": "text", "body": "But stone is very heavy. How do you hold it up over a doorway? The Romans had a favorite trick. They used the [[arch]]."},
+        {"type": "hotspots", "src": "images/arch.svg", "alt": "A drawing of a stone arch. Wedge-shaped stones curve over the opening, and the top stone is orange. Arrows show the weight moving down both sides.", "caption": "Tap the numbers to see how an arch stays up.", "spots": [{"x": 50, "y": 40, "label": "The Wooden Helper", "body": "While they built an arch, workers held up the stones with a wooden frame. Later they took the frame away."}, {"x": 50, "y": 14, "label": "The Keystone", "body": "This is the last stone to go in. It locks all the others in place."}, {"x": 20, "y": 28, "label": "Wedge Stones", "body": "Each stone is wider at the top. The stones push on each other, so they cannot fall."}, {"x": 24, "y": 72, "label": "Strong Legs", "body": "The arrows show where the weight goes. It moves around the curve and down into the ground."}]},
+        {"type": "text", "body": "The Colosseum has rows and rows of arches, one on top of another. Arches need less stone than a solid wall. They also let in light, air, and people!"},
+        {"type": "heading", "text": "A Secret Recipe"},
+        {"type": "text", "body": "The Romans were also great at making [[concrete]]. They mixed lime, water, and bits of rock with ash from volcanoes. It set as hard as stone. They used it deep in the ground and in the curved ceilings of the halls."},
+        {"type": "flipcards", "title": "What Is It Made Of?", "cards": [{"front": "Travertine", "back": "Hard, pale stone for the outer wall."}, {"front": "Tuff", "back": "Lighter rock that came from volcanoes."}, {"front": "Concrete", "back": "A wet mix that dries as hard as rock."}, {"front": "Iron", "back": "Clamps that held the big stones together."}]},
+        {"type": "callout", "kind": "think", "body": "Look for arches near your home. Can you find one on a bridge, a church, or a tunnel?"},
+        {"type": "quiz", "questions": [{"prompt": "What does the keystone do?", "choices": ["It opens the door", "It locks the arch together", "It makes the arch pretty"], "answer": 1, "explanation": "It is the last stone, and it holds the others in place."}, {"prompt": "What special thing went into Roman concrete?", "choices": ["Volcano ash", "Sugar", "Seashells"], "answer": 0, "explanation": "Ash from volcanoes helped make it very strong."}]}
+      ],
+      "takeaway": "Arches and concrete helped the Romans build something huge that would last."
     },
     {
       "id": "a-very-clever-building",
       "title": "A Very Clever Building",
       "hook": "How do you get fifty thousand people to their seats without a big mess?",
       "blocks": [
-        { "type": "text", "body": "The Romans had a smart plan. Most of the doors had a number carved above them. People may have carried tickets made from bits of clay pots. The ticket told them which door to use and where to sit." },
-        { "type": "text", "body": "Wide halls and stairs ran under the seats. A whole crowd could leave in just a few minutes. Big sports stadiums still use the same idea today." },
-        { "type": "hotspots", "src": "images/cutaway.svg", "alt": "A drawing of the Colosseum cut in half. It shows arches, sloping seats full of people, a cloth roof, two fighters on the sand, and dark rooms below with crates on ropes.", "caption": "Imagine we could slice the building in half! Tap the numbers.", "spots": [
-          { "x": 24, "y": 11, "label": "Shade From the Sun", "body": "Sailors pulled ropes to open a giant [[awning]]. The middle stayed open to the sky." },
-          { "x": 80, "y": 30, "label": "High Seats", "body": "Poor people, most women, and enslaved people sat at the very top. They were the farthest from the show." },
-          { "x": 66, "y": 51, "label": "The Best Seats", "body": "The emperor and other powerful men sat down low, close to the action." },
-          { "x": 38, "y": 69, "label": "The Sand", "body": "The floor was made of wood with sand on top. The Latin word for sand gave us the word [[arena]]." },
-          { "x": 40, "y": 90, "label": "Secret Rooms", "body": "People and animals waited here in the dark until it was time to go up." }
-        ] },
-        { "type": "heading", "text": "The Secret Under the Floor" },
-        { "type": "text", "body": "A few years after the opening, the next emperor added something new. Workers dug two levels of tunnels and cages under the floor. This dark, hidden place is called the [[hypogeum]]." },
-        { "type": "image", "src": "images/underground.jpg", "alt": "Looking down on rows of old stone and brick walls with narrow paths between them", "caption": "The wooden floor is gone now, so you can look right down into the tunnels." },
-        { "type": "text", "body": "Workers used ropes to pull up lifts from below. A door in the floor swung open. Then a lion or even a make-believe forest could seem to pop up out of the sand!" },
-        { "type": "callout", "kind": "think", "body": "How would you feel if you were in the crowd and a lion suddenly appeared?" },
-        { "type": "quiz", "questions": [
-          { "prompt": "Why did the doors have numbers?", "choices": ["To count the workers", "To help people find their seats", "To show who won"], "answer": 1, "explanation": "The numbers helped a huge crowd get in and out quickly." },
-          { "prompt": "What was the hypogeum?", "choices": ["The cloth roof", "The emperor’s seat", "Tunnels under the floor"], "answer": 2, "explanation": "People and animals waited there before a show." }
-        ] }
+        {"type": "text", "body": "The Romans had a smart plan. Most of the doors had a number carved above them. People may have carried tickets made from bits of clay pots. The ticket told them which door to use and where to sit."},
+        {"type": "text", "body": "Wide halls and stairs ran under the seats. A whole crowd could leave in just a few minutes. Big sports stadiums still use the same idea today."},
+        {"type": "hotspots", "src": "images/cutaway.svg", "alt": "A drawing of the Colosseum cut in half. It shows arches, sloping seats full of people, a cloth roof, two fighters on the sand, and dark rooms below with crates on ropes.", "caption": "Imagine we could slice the building in half! Tap the numbers.", "spots": [{"x": 24, "y": 11, "label": "Shade From the Sun", "body": "A giant [[awning]] kept the hot sun off the crowd. The middle stayed open to the sky."}, {"x": 83, "y": 28, "label": "High Seats", "body": "Poor people, most women, and enslaved people sat at the very top. They were the farthest from the show."}, {"x": 65, "y": 53, "label": "The Best Seats", "body": "The emperor and other powerful men sat down low, close to the action."}, {"x": 38, "y": 69, "label": "The Sand", "body": "The floor was made of wood with sand on top. The Latin word for sand gave us the word [[arena]]."}, {"x": 57, "y": 90, "label": "Secret Rooms", "body": "There are hidden rooms under the floor! You will explore them soon."}]},
+        {"type": "text", "body": "Your seat showed how important you were. The emperor and other powerful men sat close to the sand. Rich people sat behind them. Then came everyone else, row after row, all the way to the top. It was a long climb up there!"},
+        {"type": "heading", "text": "The Biggest Umbrella in Rome"},
+        {"type": "text", "body": "Rome gets very hot in summer. So the builders put tall wooden poles all around the top of the wall. Sailors from the Roman navy tied ropes to the poles and pulled out a huge cloth cover. Why sailors? They knew all about ropes and sails!"},
+        {"type": "image", "src": "images/awning-model.jpg", "alt": "A small model of the Colosseum. Red cloth strips on many strings cover the top, with an open space in the middle.", "caption": "This model shows how the awning may have looked. Nobody knows for sure how it worked."},
+        {"type": "quiz", "questions": [{"prompt": "Why did the doors have numbers?", "choices": ["To count the workers", "To help people find their seats", "To show who won"], "answer": 1, "explanation": "The numbers helped a huge crowd get in and out quickly."}, {"prompt": "Who worked the giant awning?", "choices": ["Sailors", "Gladiators", "Cooks"], "answer": 0, "explanation": "They were good with ropes and sails."}]}
       ],
-      "takeaway": "Doors, stairs, and secret lifts made the Colosseum work like a giant machine."
+      "takeaway": "Numbers, stairs, and a giant awning kept a huge crowd happy."
+    },
+    {
+      "id": "a-day-at-the-games",
+      "title": "A Day at the Games",
+      "hook": "Imagine it is a hot morning in Rome. You climb the stairs, step into the sun, and hear a crowd roar. What will you see?",
+      "blocks": [
+        {"type": "text", "body": "A day at the games was long. Many poor people got in for free! The emperor or another rich person paid for it all. Sometimes there was even free food. Why would they do that? They wanted the people to like them."},
+        {"type": "flipcards", "title": "What Happens When?", "cards": [{"front": "Morning", "back": "Animals! Some did tricks. Others were hunted."}, {"front": "Midday", "back": "A break, with acrobats and magicians."}, {"front": "Afternoon", "back": "The big event: gladiators!"}]},
+        {"type": "text", "body": "Some days, workers turned the sand into a make-believe forest. They planted real trees and bushes. Then wild beasts crept out from the leaves. Many people in the crowd had never seen a lion before."},
+        {"type": "heading", "text": "Catch a Prize!"},
+        {"type": "text", "body": "At the first games, Emperor Titus tossed little wooden balls into the crowd. Each ball had a mark on it. If you caught one, you could trade it for a prize. It might be food, or clothes, or a silver cup. It might even be a horse!"},
+        {"type": "callout", "kind": "think", "body": "What prize would you put on a wooden ball?"},
+        {"type": "text", "body": "The games were exciting, but they were also cruel. People and animals were hurt and killed while the crowd cheered. Today we would never allow it. Back then, most Romans thought it was normal."},
+        {"type": "callout", "kind": "careful", "body": "Were there ship battles in the Colosseum? Roman writers say the arena was filled with water for boats. Historians still argue about whether that could be true."},
+        {"type": "quiz", "questions": [{"prompt": "Why did emperors pay for the games?", "choices": ["They wanted people to like them", "They had to", "They were bored"], "answer": 0, "explanation": "Free shows made an emperor popular."}, {"prompt": "What could you do with a wooden ball?", "choices": ["Throw it at a lion", "Trade it for a prize", "Sit on it"], "answer": 1, "explanation": "The mark on the ball told you what you had won."}]}
+      ],
+      "takeaway": "The games were full of surprises, but they were cruel too."
+    },
+    {
+      "id": "the-secret-under-the-floor",
+      "title": "The Secret Under the Floor",
+      "hook": "How could a lion pop up out of the ground?",
+      "blocks": [
+        {"type": "text", "body": "When the Colosseum first opened, there was just a floor. A few years later, the next [[emperor]] had a new idea. His name was [[domitian|Domitian]]. He told workers to dig two levels of tunnels and rooms under the sand. This dark, hidden place is called the [[hypogeum]]."},
+        {"type": "image", "src": "images/underground.jpg", "alt": "Looking down on rows of old stone and brick walls with narrow paths between them", "caption": "The wooden floor is gone now, so you can look right down into the tunnels."},
+        {"type": "text", "body": "It must have been hot, noisy, and smelly down there. Workers rushed around in the light of oil lamps. Animals growled in their cages. Gladiators waited for their turn. Above their heads, they could hear thousands of people stamping and shouting."},
+        {"type": "heading", "text": "Going Up!"},
+        {"type": "text", "body": "Now for the trick. A lion walked into a cage at the bottom. Workers pushed a big wooden wheel around and around. The wheel wound up a rope, and the rope lifted the cage. At the top, a door in the floor swung open. Surprise!"},
+        {"type": "image", "src": "images/lift-model.jpg", "alt": "A wooden model of rooms under the arena. A tree and a bear stand on small lifts, and ropes run to a big wooden winding wheel.", "caption": "This model is on display inside the real Colosseum. Can you find the bear and the tree?"},
+        {"type": "stats", "title": "Under the Sand", "items": [{"value": "80", "label": "shafts led up to the arena"}, {"value": "2", "label": "levels of tunnels were hidden below"}]},
+        {"type": "callout", "kind": "didYouKnow", "body": "One tunnel went all the way to the gladiator school next door. Gladiators could walk to work under the street!"},
+        {"type": "callout", "kind": "think", "body": "If you ran the show, what would you lift up through the floor?"},
+        {"type": "quiz", "questions": [{"prompt": "What was the hypogeum?", "choices": ["The cloth roof", "The emperor’s seat", "Rooms under the floor"], "answer": 2, "explanation": "People and animals waited there before a show."}, {"prompt": "How did the lions get up to the sand?", "choices": ["They climbed stairs", "A lift pulled up their cage", "They jumped"], "answer": 1, "explanation": "Workers turned a wheel that wound up the rope."}]}
+      ],
+      "takeaway": "Under the sand, workers used ropes and wheels to make amazing surprises."
+    },
+    {
+      "id": "life-of-a-gladiator",
+      "title": "Life of a Gladiator",
+      "hook": "What would you eat for breakfast if you were a gladiator?",
+      "blocks": [
+        {"type": "text", "body": "Beans! Gladiators also ate barley, oatmeal, and dried fruit. They ate so much barley that people called them “barley eaters.” It was cheap food, but it helped to make them strong."},
+        {"type": "text", "body": "A [[gladiator]] was a trained fighter. Most gladiators were [[enslaved]] and had no choice. Others picked this life because they needed money. A few were women. They all lived and trained at special schools."},
+        {"type": "image", "src": "images/gladiator-school.jpg", "alt": "Low, broken brick walls and green grass sit below the level of a busy city street", "caption": "These walls were part of the biggest gladiator school in Rome. It was right next to the Colosseum."},
+        {"type": "heading", "text": "Time to Train"},
+        {"type": "text", "body": "The school had its own small arena. Teachers showed the men how to move, block, and strike. They most likely used wooden swords, so nobody would be badly hurt. Fans came just to watch them practice! There was room for about three thousand people."},
+        {"type": "hotspots", "src": "images/gladiators.svg", "alt": "A drawing of two gladiators on the sand. One has a net and a tall three-pointed fork. The other has a round helmet, a big red shield, and a short sword.", "caption": "Tap the numbers to meet the net man and the chaser.", "spots": [{"x": 9, "y": 41, "label": "The Net", "body": "The net man tried to throw this over the other fighter. Then he could not move!"}, {"x": 43, "y": 12, "label": "The Trident", "body": "This long fork has three points. It kept the chaser far away."}, {"x": 25, "y": 12, "label": "No Helmet", "body": "The net man had very little armor. He had to be quick on his feet."}, {"x": 73, "y": 9, "label": "A Smooth Helmet", "body": "The chaser’s round helmet had nothing for a net to catch on. But its tiny eye holes made it hard to see."}, {"x": 57, "y": 73, "label": "A Big Shield", "body": "He could hide behind this. It was heavy, so he got tired."}]},
+        {"type": "image", "src": "images/helmet.jpg", "alt": "A real bronze helmet with two small round eye holes and a tall, thin crest on top", "caption": "This is a real chaser’s helmet. It was found in the city of Pompeii."},
+        {"type": "text", "body": "Good gladiators cost a lot to train, so their owners took care of them. They had doctors and even got massages. A young man named [[galen|Galen]] was a gladiator doctor in another city. Later he became one of the most famous doctors in history!"},
+        {"type": "callout", "kind": "careful", "body": "Have you heard of Spartacus? He was a real gladiator, but he never fought here. He died more than one hundred years before the Colosseum was built."},
+        {"type": "quiz", "questions": [{"prompt": "Why did the net man need to be fast?", "choices": ["He was late", "He had little armor", "He had a heavy shield"], "answer": 1, "explanation": "He had no helmet or big shield, so he had to stay out of the way."}, {"prompt": "Why was the chaser’s helmet smooth?", "choices": ["So a net would slide off", "So it would look new", "So it would float"], "answer": 0, "explanation": "A net could not catch on a smooth, round helmet."}]}
+      ],
+      "takeaway": "Gladiators trained hard, and most of them did not choose that life."
     },
     {
       "id": "gladiators-and-wild-animals",
-      "title": "Gladiators and Wild Animals",
+      "title": "Famous Fights and Wild Animals",
       "hook": "Can a fight have two winners? Once, in the Colosseum, it did!",
       "blocks": [
-        { "type": "text", "body": "A [[gladiator]] was a trained fighter. Most gladiators were enslaved and were forced to fight. Others chose to fight for money. They lived at special schools and trained hard. They ate so much barley that people called them “barley eaters.”" },
-        { "type": "flipcards", "title": "What Did They Carry?", "cards": [
-          { "front": "The net man", "back": "A net, a long fork, and no helmet. He had to be fast!" },
-          { "front": "The chaser", "back": "A big shield, a short sword, and a smooth, round helmet." },
-          { "front": "The hunter", "back": "A spear. He faced wild animals, not other people." }
-        ] },
-        { "type": "text", "body": "The fights were real, and they were dangerous. Some gladiators were hurt, and some were killed. But many fights ended with both men alive. A fighter could hold up one finger to say, “I give up.”" },
-        { "type": "image", "src": "images/mosaic.jpg", "alt": "An old picture made of tiny stones. It shows gladiators with helmets and shields. One has dropped his shield and holds up a finger. A man in a white robe stands beside him.", "caption": "This [[mosaic]] is about 1,800 years old. Can you find the fighter who is giving up?" },
-        { "type": "heading", "text": "The Day Two Men Won" },
-        { "type": "text", "body": "When the Colosseum opened, two gladiators named [[priscus|Priscus]] and [[verus|Verus]] fought each other. They were both so good that nobody could win. At last they gave up at the same moment. The crowd cheered for them both. Titus said they had both won, and he gave each man a wooden sword. It meant he was free!" },
-        { "type": "callout", "kind": "didYouKnow", "body": "A poet named Martial wrote about this fight. His poem is the only one we have that tells the story of a whole gladiator fight." },
-        { "type": "text", "body": "There were animal shows too. Lions, bears, elephants, and a rhino came from far away. Hunters fought them, and thousands of animals died. Today, most people think that was cruel." },
-        { "type": "quiz", "questions": [
-          { "prompt": "What did the wooden sword mean?", "choices": ["The man was free", "The man had lost", "The man must train more"], "answer": 0, "explanation": "A gladiator who got a wooden sword did not have to fight anymore." },
-          { "prompt": "Why did the net man need to be fast?", "choices": ["He was late", "He had little armor", "He had a heavy shield"], "answer": 1, "explanation": "He had no helmet or big shield, so he had to stay out of the way." }
-        ] }
+        {"type": "text", "body": "The fights were real, and they were dangerous. Some gladiators were hurt, and some were killed. But many fights ended with both men alive. A fighter could hold up one finger to say, “I give up.”"},
+        {"type": "image", "src": "images/mosaic.jpg", "alt": "An old picture made of tiny stones. It shows gladiators with helmets and shields. One has dropped his shield and holds up a finger. A man in a white robe stands beside him.", "caption": "This [[mosaic]] is about 1,800 years old. Can you find the fighter who is giving up?"},
+        {"type": "heading", "text": "The Day Two Men Won"},
+        {"type": "text", "body": "On the day the Colosseum opened, two gladiators named [[priscus|Priscus]] and [[verus|Verus]] fought each other. They were both so good that nobody could win. At last they gave up at the same moment. The crowd cheered for them both! [[titus|Titus]] said they had both won. He gave each man a wooden sword. It meant he was free."},
+        {"type": "text", "body": "How do we know? A poet named Martial wrote about it. His poem is the only one we have that tells the story of a whole gladiator fight."},
+        {"type": "heading", "text": "The Emperor Who Wanted to Win"},
+        {"type": "text", "body": "About one hundred years later, an emperor named [[commodus|Commodus]] liked to dress up and fight as a gladiator. He won every time. Of course he did! Nobody dared to beat the emperor."},
+        {"type": "callout", "kind": "didYouKnow", "body": "One day Commodus killed an ostrich and shook his sword at the [[senator|senators]]. He looked so silly that they wanted to laugh. But that was dangerous! One of them, named Dio, chewed on leaves from his crown to hide his smile. The others copied him. We know because Dio wrote it down."},
+        {"type": "text", "body": "There were animal shows too. Lions, bears, elephants, and a rhino came from far away. The rhino once tossed a bear into the air with its horn! Hunters fought the animals, and thousands of them died. Today, most people think that was cruel."},
+        {"type": "quiz", "questions": [{"prompt": "What did the wooden sword mean?", "choices": ["The man was free", "The man had lost", "The man must train more"], "answer": 0, "explanation": "A gladiator who got a wooden sword did not have to fight anymore."}, {"prompt": "Why did Dio chew on leaves?", "choices": ["He was hungry", "To hide that he was laughing", "They were medicine"], "answer": 1, "explanation": "Laughing at the emperor could get him into big trouble."}]}
       ],
-      "takeaway": "Gladiators were skilled fighters, but most of them did not choose that life."
+      "takeaway": "We know these stories because people who were alive then wrote them down."
     },
     {
       "id": "still-standing",
       "title": "Still Standing",
       "hook": "The shows stopped long ago. So what do you do with a giant, empty arena?",
       "blocks": [
-        { "type": "text", "body": "The shows cost a lot of money, and later emperors did not want gladiators to fight. The fights ended about sixteen hundred years ago. Animal shows went on for almost one hundred years more. Then the great building grew quiet." },
-        { "type": "text", "body": "But people did not leave it empty! Families made homes under the old arches. Others opened workshops there. Later, a rich family even turned it into a castle." },
-        { "type": "timeline", "title": "The Long Life of the Colosseum", "events": [
-          { "year": 72, "date": "About 72 CE", "label": "Building starts", "body": "Vespasian picks the spot where Nero’s lake used to be." },
-          { "year": 80, "date": "80 CE", "label": "Opening day", "body": "Titus opens the arena with about one hundred days of shows." },
-          { "year": 217, "date": "217 CE", "label": "A big fire", "body": "The wooden top part burns. One Roman writer said lightning started it. Repairs take more than twenty years." },
-          { "year": 435, "date": "About 435 CE", "label": "The last gladiators", "body": "This is the last gladiator fight that anyone wrote about." },
-          { "year": 1200, "date": "About 1200 CE", "label": "A castle", "body": "The Frangipani family adds strong walls and uses it as a fort." },
-          { "year": 1349, "date": "1349 CE", "label": "The great earthquake", "body": "The ground shakes, and the outer wall on the south side falls down." },
-          { "year": 2016, "date": "2016 CE", "label": "Clean again", "body": "Workers finish washing away years of dirt from the outside walls." }
-        ] },
-        { "type": "heading", "text": "Where Did the Stones Go?" },
-        { "type": "text", "body": "After the earthquake, big piles of stone lay on the ground. People took the stones and used them to build homes for the rich, churches, and even hospitals. So parts of the Colosseum are still hiding in other buildings in Rome!" },
-        { "type": "callout", "kind": "careful", "body": "The walls are full of small holes. They are not from battles. People dug out the iron clamps to use the metal again." },
-        { "type": "text", "body": "Today the Colosseum is one of the most famous [[ruins]] in the world. Millions of people visit it each year. They walk through the same arches that the Romans used so long ago." },
-        { "type": "quiz", "questions": [
-          { "prompt": "What made the south wall fall?", "choices": ["A flood", "An earthquake", "A battle"], "answer": 1, "explanation": "The great earthquake of 1349 knocked it down." },
-          { "prompt": "Why are there holes in the walls?", "choices": ["Birds made them", "Swords hit them", "People took the iron out"], "answer": 2, "explanation": "Iron was useful, so people dug it out of the stone." }
-        ] }
+        {"type": "text", "body": "The shows cost a lot of money, and later emperors did not want gladiators to fight. The fights ended about sixteen hundred years ago. Animal shows went on for almost one hundred years more. Then the great building grew quiet."},
+        {"type": "text", "body": "But people did not leave it empty! Families made homes under the old arches. Others opened workshops there. Later, a rich family even turned it into a castle."},
+        {"type": "timeline", "title": "The Long Life of the Colosseum", "events": [{"year": 72, "date": "About 72 CE", "label": "Building starts", "body": "Vespasian picks the spot where Nero’s lake used to be."}, {"year": 80, "date": "80 CE", "label": "Opening day", "body": "Titus opens the arena with about one hundred days of shows."}, {"year": 217, "date": "217 CE", "label": "A big fire", "body": "The wooden top part burns. One Roman writer said lightning started it. Repairs take more than twenty years."}, {"year": 435, "date": "About 435 CE", "label": "The last gladiators", "body": "This is the last gladiator fight that anyone wrote about."}, {"year": 1200, "date": "About 1200 CE", "label": "A castle", "body": "The Frangipani family adds strong walls and uses it as a fort."}, {"year": 1349, "date": "1349 CE", "label": "The great earthquake", "body": "The ground shakes, and the outer wall on the south side falls down."}, {"year": 2016, "date": "2016 CE", "label": "Clean again", "body": "Workers finish washing away years of dirt from the outside walls."}]},
+        {"type": "heading", "text": "Where Did the Stones Go?"},
+        {"type": "text", "body": "After the earthquake, big piles of stone lay on the ground. People took the stones and used them to build homes for the rich, churches, and even hospitals. So parts of the Colosseum are still hiding in other buildings in Rome!"},
+        {"type": "compare", "before": {"src": "images/then.svg", "label": "Then"}, "after": {"src": "images/now.svg", "label": "Now"}, "alt": "Two drawings of the Colosseum from the same spot. Then, it was whole, with statues in the arches and an awning on top. Now, one side is much lower and the walls have small holes.", "caption": "Slide the line to travel through almost two thousand years."},
+        {"type": "text", "body": "Plants moved in too. Seeds blew into the cracks and grew. In 1855, a doctor counted more than four hundred kinds of plants in the [[ruins]]! Some may have come as seeds stuck to the fur of the animals from long ago."},
+        {"type": "callout", "kind": "careful", "body": "The walls are full of small holes. They are not from battles. People dug out the iron clamps to use the metal again."},
+        {"type": "text", "body": "Today the Colosseum is one of the most famous places in the world. Millions of people visit it each year. They walk through the same arches that the Romans used so long ago."},
+        {"type": "quiz", "questions": [{"prompt": "What made the south wall fall?", "choices": ["A flood", "An earthquake", "A battle"], "answer": 1, "explanation": "The great earthquake of 1349 knocked it down."}, {"prompt": "Why are there holes in the walls?", "choices": ["Birds made them", "Swords hit them", "People took the iron out"], "answer": 2, "explanation": "Iron was useful, so people dug it out of the stone."}]}
       ],
       "takeaway": "Fire, earthquakes, and people changed the Colosseum, but it is still standing."
     }
   ],
   "glossary": {
-    "amphitheater": { "term": "amphitheater", "definition": "A big round or oval building with seats all around the middle, where people watch shows.", "aliases": ["amphitheaters"] },
-    "arena": { "term": "arena", "definition": "The flat space in the middle where a show or game takes place.", "aliases": ["arenas"] },
-    "awning": { "term": "awning", "definition": "A big cloth cover that gives shade from the sun.", "aliases": ["awnings"] },
-    "emperor": { "term": "emperor", "definition": "A man who rules over many lands, a bit like a king.", "aliases": ["emperors"] },
-    "enslaved": { "term": "enslaved", "definition": "Forced to work for someone else with no pay and no freedom." },
-    "gladiator": { "term": "gladiator", "definition": "A trained fighter who fought in shows in ancient Rome.", "aliases": ["gladiators"] },
-    "hypogeum": { "term": "hypogeum", "definition": "The tunnels and rooms under the floor of the Colosseum.", "say": "hy-puh-JEE-um" },
-    "mosaic": { "term": "mosaic", "definition": "A picture made from many tiny pieces of stone or glass.", "aliases": ["mosaics"] },
-    "ruins": { "term": "ruins", "definition": "What is left of a very old building after parts of it have fallen down." },
-    "priscus": { "term": "Priscus", "definition": "A gladiator who fought on the day the Colosseum opened.", "say": "PRIS-kus" },
-    "titus": { "term": "Titus", "definition": "The emperor who finished the Colosseum. He was the son of Vespasian.", "say": "TY-tus" },
-    "verus": { "term": "Verus", "definition": "The gladiator who fought Priscus. They both won!", "say": "VEER-us" },
-    "vespasian": { "term": "Vespasian", "definition": "The emperor who started to build the Colosseum.", "say": "ves-PAY-zhun" }
+    "amphitheater": {"term": "amphitheater", "definition": "A big round or oval building with seats all around the middle, where people watch shows.", "aliases": ["amphitheaters"]},
+    "arena": {"term": "arena", "definition": "The flat space in the middle where a show or game takes place.", "aliases": ["arenas"]},
+    "awning": {"term": "awning", "definition": "A big cloth cover that gives shade from the sun.", "aliases": ["awnings"]},
+    "emperor": {"term": "emperor", "definition": "A man who rules over many lands, a bit like a king.", "aliases": ["emperors"]},
+    "enslaved": {"term": "enslaved", "definition": "Forced to work for someone else with no pay and no freedom."},
+    "gladiator": {"term": "gladiator", "definition": "A trained fighter who fought in shows in ancient Rome.", "aliases": ["gladiators"]},
+    "hypogeum": {"term": "hypogeum", "definition": "The tunnels and rooms under the floor of the Colosseum.", "say": "hy-puh-JEE-um"},
+    "mosaic": {"term": "mosaic", "definition": "A picture made from many tiny pieces of stone or glass.", "aliases": ["mosaics"]},
+    "ruins": {"term": "ruins", "definition": "What is left of a very old building after parts of it have fallen down."},
+    "priscus": {"term": "Priscus", "definition": "A gladiator who fought on the day the Colosseum opened.", "say": "PRIS-kus"},
+    "titus": {"term": "Titus", "definition": "The emperor who finished the Colosseum. He was the son of Vespasian.", "say": "TY-tus"},
+    "verus": {"term": "Verus", "definition": "The gladiator who fought Priscus. They both won!", "say": "VEER-us"},
+    "vespasian": {"term": "Vespasian", "definition": "The emperor who started to build the Colosseum.", "say": "ves-PAY-zhun"},
+    "arch": {"term": "arch", "definition": "A curved shape that holds up the weight above an opening.", "aliases": ["arches"]},
+    "concrete": {"term": "concrete", "definition": "A wet mix of small stones and other things that dries as hard as rock."},
+    "travertine": {"term": "travertine", "definition": "A pale, hard stone used for buildings.", "say": "TRAV-er-teen"},
+    "trident": {"term": "trident", "definition": "A long fork with three sharp points.", "aliases": ["tridents"]},
+    "senator": {"term": "senator", "definition": "A powerful man who helped to rule Rome.", "aliases": ["senators"]},
+    "domitian": {"term": "Domitian", "definition": "The emperor who came after Titus. They were brothers.", "say": "duh-MISH-un"},
+    "commodus": {"term": "Commodus", "definition": "An emperor who liked to fight as a gladiator.", "say": "KOM-uh-dus"},
+    "galen": {"term": "Galen", "definition": "A doctor who took care of gladiators and wrote many books.", "say": "GAY-len"}
   },
   "credits": [
-    { "file": "images/cover.jpg", "title": "Colosseum of Rome and Roman forum", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg" },
-    { "file": "images/arches.jpg", "title": "Rome Colosseum exterior 2", "author": "Nicholas Hartmann", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg" },
-    { "file": "images/underground.jpg", "title": "Hypogeum of the Colosseum seen from above, Rome", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg" },
-    { "file": "images/mosaic.jpg", "title": "Gladiators from the Zliten mosaic", "author": "Unknown Roman artist", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Gladiators_from_the_Zliten_mosaic_3.JPG" },
-    { "file": "images/cutaway.svg", "title": "The Colosseum cut in half", "author": "Learning App (original)", "license": "CC0", "source": "original" }
+    {"file": "images/cover.jpg", "title": "Colosseum of Rome and Roman forum", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg"},
+    {"file": "images/arches.jpg", "title": "Rome Colosseum exterior 2", "author": "Nicholas Hartmann", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg"},
+    {"file": "images/underground.jpg", "title": "Hypogeum of the Colosseum seen from above, Rome", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg"},
+    {"file": "images/mosaic.jpg", "title": "Gladiators from the Zliten mosaic", "author": "Unknown Roman artist", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Gladiators_from_the_Zliten_mosaic_3.JPG"},
+    {"file": "images/cutaway.svg", "title": "The Colosseum cut in half", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/awning-model.jpg", "title": "Model of the Flavian Amphitheater with its awning", "author": "Tecnoco73", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Anfiteatro_Flavio_con_velarium.jpg"},
+    {"file": "images/lift-model.jpg", "title": "Model of the Colosseum hypogeum", "author": "Rabax63", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:KolosseumModell1.jpg"},
+    {"file": "images/helmet.jpg", "title": "Helmet of a secutor, National Archaeological Museum, Naples", "author": "Dorieo", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Casco_de_un_secutor._Museo_Arqueol%C3%B3gico_Nacional_de_N%C3%A1poles.jpg"},
+    {"file": "images/gladiator-school.jpg", "title": "Eastern end of Ludus Magnus", "author": "Ethan Doyle White", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Eastern_end_of_Ludus_Magnus.jpg"},
+    {"file": "images/arch.svg", "title": "How an arch works", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/gladiators.svg", "title": "The net man and the chaser", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/then.svg", "title": "The Colosseum when it was new", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/now.svg", "title": "The Colosseum today", "author": "Learning App (original)", "license": "CC0", "source": "original"}
   ]
 }

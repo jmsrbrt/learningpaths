@@ -1,6 +1,6 @@
 # Sources: The Roman Colosseum
 
-Short practice-run topic: 4 chapters instead of 5-7.
+Full topic, 8 chapters. It grew from a 4-chapter version; those four chapter ids are unchanged.
 
 ## Where the facts come from
 
@@ -12,6 +12,14 @@ Short practice-run topic: 4 chapters instead of 5-7.
 - **[PC]** Parco archeologico del Colosseo (official site): https://colosseo.it/en/area/the-colosseum/
 - **[D]** Cassius Dio, Roman History 66.25, Project Gutenberg: https://www.gutenberg.org/ebooks/10890
 - **[S]** Suetonius, Titus 7, Project Gutenberg: https://www.gutenberg.org/ebooks/6400
+- **[D72]** Cassius Dio, Roman History 72.21 (Dio was there), same Gutenberg book
+- **[L]** Wikipedia, Ludus Magnus: https://en.wikipedia.org/wiki/Ludus_Magnus
+- **[AR]** Wikipedia, Arch: https://en.wikipedia.org/wiki/Arch
+- **[RC]** Wikipedia, Roman concrete: https://en.wikipedia.org/wiki/Roman_concrete
+- **[TR]** Wikipedia, Travertine: https://en.wikipedia.org/wiki/Travertine
+- **[CO]** Wikipedia, Commodus: https://en.wikipedia.org/wiki/Commodus
+- **[GA]** Wikipedia, Galen: https://en.wikipedia.org/wiki/Galen
+- **[SP]** Wikipedia, Spartacus: https://en.wikipedia.org/wiki/Spartacus
 - **[F]** Wikipedia, American football field: https://en.wikipedia.org/wiki/American_football_field
 
 World History Encyclopedia, Smithsonian, Britannica, and the Khan Academy page could not be opened by the research tools. Many facts therefore rest on Wikipedia alone (marked [W] only). They are worth a spot check.
@@ -47,6 +55,30 @@ World History Encyclopedia, Smithsonian, Britannica, and the Khan Academy page c
 | Clamps removed, leaving holes | W |
 | Facade cleaning finished in 2016 | W |
 | Zliten mosaic about 200 CE, found in Libya | Wikimedia Commons file page |
+| About as tall as a 12-story building | NG |
+| Travertine from near Tivoli, about 16 miles away | TR, W |
+| Over 100,000 cubic meters of travertine, or about 40 Olympic pools of 2,500 cubic meters | W, our arithmetic |
+| Wedge stones, keystone, wooden support frame | AR |
+| Concrete with lime and volcanic ash, in foundations and vaults | RC, W |
+| Poles and sailors for the awning; exact workings unknown | W |
+| Morning animals, afternoon gladiators | WI. The midday executions are left out |
+| Acrobats and magicians in the breaks | W |
+| Many poor citizens had free seats; others paid | WG. NG says entry was free |
+| Free food at times | NG |
+| Forests planted in the arena | W |
+| Wooden prize balls | D |
+| 80 shafts, two levels, tunnel to the school | W, L |
+| Winding wheels and ropes | The model on display in the Colosseum (see Images), W |
+| Heat, noise, smell, and lamps below | Our inference; the text says "must have been" |
+| Barley, beans, oatmeal, dried fruit; doctors and massage; wooden practice swords ("probably") | WG |
+| School arena with about 3,000 seats | L |
+| Some women fought | WG |
+| Galen treated gladiators in Pergamon | GA |
+| Spartacus died in 71 BCE | SP |
+| Commodus fought as a gladiator; opponents gave in | CO |
+| The ostrich and the laurel leaves | D72 |
+| A rhino tossed a bear | WI, quoting Martial |
+| 418 kinds of plants listed in 1855; seeds may have come with animals | W |
 
 ## Where sources disagree
 
@@ -54,7 +86,7 @@ World History Encyclopedia, Smithsonian, Britannica, and the Khan Academy page c
 - **Height:** 48 m (W) or 50 m (NG); other sources say 45 m. We leave height out.
 - **Capacity:** 50,000 to 87,000. We use the modern estimate, with "about".
 - **End of gladiator fights:** banned in 399, 404, and 438; last mentioned about 435. We use the last mention.
-- **Sea battles in the arena:** Dio describes them, but historians doubt them. Left out.
+- **Sea battles in the arena:** Dio describes them, but historians doubt them. We say so in a callout.
 - **Christian martyrs:** no firm evidence ties them to this building (W). Left out.
 
 ## Framing
@@ -63,11 +95,15 @@ Gladiator and animal deaths are stated plainly, in one sentence each, with no de
 
 ## Outline
 
-1. **A Gift for Rome:** who built it and why. Photo, stats, quiz.
-2. **A Very Clever Building:** how it worked. Cutaway hotspots, photo, quiz.
-3. **Gladiators and Wild Animals:** who fought, and one famous fight. Flip cards, mosaic, quiz.
-4. **Still Standing:** what happened next. Timeline, quiz.
+1. A Gift for Rome: who built it and why
+2. Building a Giant: stone, arches, concrete (hotspots, cards)
+3. A Very Clever Building: doors, seats, awning (hotspots)
+4. A Day at the Games: what the crowd saw (cards)
+5. The Secret Under the Floor: tunnels and lifts (stats)
+6. Life of a Gladiator: food, training, equipment (hotspots)
+7. Famous Fights and Wild Animals: Priscus and Verus, Commodus
+8. Still Standing: what happened next (timeline, then-and-now slider)
 
 ## Images
 
-Addresses and licenses are in the `credits` list in `topic.json`. The cutaway is an original drawing: it is simplified and not to scale.
+Addresses and licenses are in the `credits` list in `topic.json`. The drawings are original: simplified and not to scale.
