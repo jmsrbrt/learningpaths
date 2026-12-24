@@ -128,3 +128,5 @@ Gladiator and animal deaths are stated plainly, in one sentence each, with no de
 ## Images
 
 Addresses and licenses are in the `credits` list in `topic.json`. The drawings are original: simplified and not to scale.
+
+Seven scenes were made by the owner with ChatGPT: `construction`, `opening-day`, `prize-balls`, `lift-at-work`, `training`, `dio-laurel`, and `overgrown`. They are artists' impressions, not evidence. Each was checked against the facts above for the main details (building shape, clothes, tools, wooden swords, no injuries). Small details, such as the exact look of the crane, the awning's stripes, and the way the lift ropes run, are imagined.
