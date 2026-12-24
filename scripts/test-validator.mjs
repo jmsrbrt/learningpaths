@@ -46,6 +46,7 @@ const places = {
   'the validator': Object.keys(BLOCKS),
   'registry.js': registry,
   'the demo topic': JSON.parse(demo).chapters.flatMap(({ blocks }) => blocks.map(({ type }) => type)),
+  'topic.schema.md': [...read('site/schema/topic.schema.md').split('## Blocks')[1].matchAll(/^\| `(\w+)` \|/gm)].map((m) => m[1]),
   'content-schema.md': [...read('.claude/skills/new-topic/references/content-schema.md').matchAll(/^### `(\w+)`/gm)].map((m) => m[1]),
 };
 for (const type of new Set(Object.values(places).flat())) {
