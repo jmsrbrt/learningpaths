@@ -55,7 +55,7 @@ site/                      # everything here is published
 ## Data-driven components
 
 - A topic is `topic.json` (see `new-topic/references/content-schema.md`).
-- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` (built in `topic.js`) provides: `topic`, `asset(path)`, `inline(text)` (tappable words and glossary terms; use it for all topic text outside links and buttons), `listenButton(node)` (play button, or null without speech), and `stopSpeech()` (call before removing text that may be being read). Taps are handled once per page by `ctx.enableWords`, so blocks need no word listeners.
+- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` (built in `topic.js`) provides: `topic`, `asset(path)`, `inline(text)` (tappable words and glossary terms; use it for all topic text outside links and buttons), `label(text)` (the same for text inside a button, where the tap belongs to the button), `listenButton(node)` (play button, or null without speech), `readAloud(node)` (call from a tap), and `stopSpeech()` (call before removing text that may be being read). Taps are handled once per page by `ctx.enableWords`, so blocks need no word listeners.
 - Unknown block types render nothing and log a console warning; validation fails them at build time.
 - Every renderer must: be keyboard operable, expose labels for screen readers, respect `prefers-reduced-motion`, use design tokens, and work in a narrow viewport first.
 - Design tokens (colors, type scale, spacing, radius) live in `tokens.css`. A topic can set only `accent` color and cover; it cannot inject CSS.

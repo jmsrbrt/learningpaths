@@ -26,6 +26,7 @@
           { "x": 71, "y": 66, "label": "Fish", "body": "Fish breathe under the water with gills. Some hide in the shade of a [[lily-pad|lily pad]].", "image": "images/lily-pad.svg", "imageAlt": "A pink flower and a flat green leaf on the water" },
           { "x": 45, "y": 92, "label": "Mud", "body": "Worms and tiny bugs live down here in the soft mud." }
         ] },
+        { "type": "compare", "before": { "src": "images/pond-summer.svg", "label": "Summer" }, "after": { "src": "images/pond-winter.svg", "label": "Winter" }, "alt": "The same pond in summer, with green leaves and lily pads, and in winter, with snow and ice", "caption": "Slide the line to see the pond change." },
         { "type": "timeline", "title": "Ponds Through Time", "events": [
           { "year": -1350, "date": "About 1350 BCE", "label": "Garden ponds in Egypt", "body": "Rich families in Egypt had ponds in their gardens. Fish and ducks swam in them." },
           { "year": -50, "date": "About 50 BCE", "label": "Roman fish ponds", "body": "Some rich Romans built ponds by the sea. They kept fish in them to eat." },
@@ -46,8 +47,19 @@
         { "type": "image", "src": "images/tadpole-and-frog.svg", "alt": "A dark tadpole with a long tail next to a green frog with four legs", "caption": "A tadpole has a tail for swimming. A grown frog has legs for jumping." },
         { "type": "heading", "text": "A Big Change" },
         { "type": "text", "body": "A tadpole breathes under the water. It eats and grows. First it grows back legs. Then it grows front legs, and its tail shrinks away." },
+        { "type": "stats", "title": "Frog Numbers", "items": [
+          { "note": "up to", "value": "20,000", "label": "eggs from one bullfrog at a time" },
+          { "value": "4", "label": "legs on a grown frog" }
+        ], "bars": { "title": "How many eggs at one time?", "unit": "eggs", "items": [
+          { "label": "Wood frog", "value": 1000 }, { "label": "Green frog", "value": 4000 }, { "label": "Bullfrog", "value": 20000 }
+        ] } },
         { "type": "callout", "kind": "careful", "body": "A tadpole looks a bit like a fish, but it is not a fish. It is a baby frog!" },
         { "type": "text", "body": "Now it is a little frog! It can climb out of the water and breathe air. This big change has a big name. It is called [[metamorphosis]]." },
+        { "type": "flipcards", "title": "Egg, Tadpole, Frog", "cards": [
+          { "front": "Egg", "back": "A dark dot in clear jelly." },
+          { "front": "Tadpole", "back": "It has a tail and swims." },
+          { "front": "Frog", "back": "It has four legs and can jump." }
+        ] },
         { "type": "callout", "kind": "didYouKnow", "body": "Frogs do not need to sip water. They soak it up through their skin." }
       ],
       "takeaway": "A tadpole changes its whole body to become a frog."
@@ -62,6 +74,8 @@
     { "file": "images/cover.svg", "title": "Frog in a pond", "author": "Learning App (original)", "license": "CC0", "source": "original" },
     { "file": "images/lily-pad.svg", "title": "Lily pad", "author": "Learning App (original)", "license": "CC0", "source": "original" },
     { "file": "images/pond-edge.svg", "title": "The edge of a pond", "author": "Learning App (original)", "license": "CC0", "source": "original" },
+    { "file": "images/pond-summer.svg", "title": "A pond in summer", "author": "Learning App (original)", "license": "CC0", "source": "original" },
+    { "file": "images/pond-winter.svg", "title": "A pond in winter", "author": "Learning App (original)", "license": "CC0", "source": "original" },
     { "file": "images/tadpole-and-frog.svg", "title": "Tadpole and frog", "author": "Learning App (original)", "license": "CC0", "source": "original" }
   ]
 }

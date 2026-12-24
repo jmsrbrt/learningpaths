@@ -5,21 +5,48 @@ import { join, resolve, sep } from 'node:path';
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const BACKGROUNDS = ['#fff8ec', '#ffffff']; // --color-bg of each theme
 
-// Required string fields of each block type. Add an entry with each new component.
+// Field rules for each block type. Add an entry with each new component.
+//   strings   required text          images    required strings that are image paths
+//   numbers   numbers above 0        percents  numbers from 0 to 100
+//   optional  text that may be left out
+//   picture   true if an optional image + imageAlt pair is allowed
+//   oneOf     { field: [allowed values] }
+//   objects   { field: rules }, add `isOptional: true` inside if it may be left out
+//   lists     { field: { min, max, ...rules for each item } }
+//   check     for list items: (item, previousItem) => problem or null
+const IMAGE = { strings: ['src', 'label'], images: ['src'] };
 const BLOCKS = {
   text: { strings: ['body'] },
   heading: { strings: ['text'] },
-  image: { strings: ['src', 'alt'], images: ['src'] },
+  image: { strings: ['src', 'alt'], images: ['src'], optional: ['caption'] },
   callout: { strings: ['body'], oneOf: { kind: ['didYouKnow', 'think', 'careful'] } },
   hotspots: {
     strings: ['src', 'alt'],
     images: ['src'],
-    // Lists of objects inside the block. Every `percents` field is a number from 0 to 100.
-    lists: { spots: { min: 3, max: 7, strings: ['label', 'body'], percents: ['x', 'y'] } },
+    optional: ['caption'],
+    lists: { spots: { min: 3, max: 7, strings: ['label', 'body'], percents: ['x', 'y'], picture: true } },
   },
   timeline: {
     strings: ['title'],
-    lists: { events: { min: 4, max: 9, strings: ['date', 'label', 'body'], check: checkEvent } },
+    lists: {
+      events: { min: 4, max: 9, strings: ['date', 'label', 'body'], picture: true, check: checkEvent },
+    },
+  },
+  compare: { strings: ['alt'], optional: ['caption'], objects: { before: IMAGE, after: IMAGE } },
+  stats: {
+    strings: ['title'],
+    lists: { items: { min: 2, max: 4, strings: ['value', 'label'], optional: ['note'] } },
+    objects: {
+      bars: {
+        isOptional: true,
+        strings: ['title', 'unit'],
+        lists: { items: { min: 2, max: 5, strings: ['label'], numbers: ['value'] } },
+      },
+    },
+  },
+  flipcards: {
+    strings: ['title'],
+    lists: { cards: { min: 3, max: 6, strings: ['front', 'back'] } },
   },
 };
 
@@ -75,6 +102,48 @@ export function validateTopic(folder, slug) {
     }
   };
 
+  const checkFields = (object, rules, at) => {
+    for (const field of rules.strings ?? []) needText(object, field, at);
+    for (const field of rules.optional ?? []) {
+      if (object?.[field] !== undefined) needText(object, field, at);
+    }
+    for (const field of rules.images ?? []) checkImage(object?.[field], at);
+    for (const field of rules.numbers ?? []) {
+      if (!(Number.isFinite(object?.[field]) && object[field] > 0)) {
+        errors.push(`${at}: "${field}" must be a number above 0`);
+      }
+    }
+    for (const field of rules.percents ?? []) {
+      const value = object?.[field];
+      if (!(Number.isFinite(value) && value >= 0 && value <= 100)) {
+        errors.push(`${at}: "${field}" must be a number from 0 to 100`);
+      }
+    }
+    if (rules.picture && object?.image !== undefined) {
+      needText(object, 'image', at);
+      needText(object, 'imageAlt', at);
+      checkImage(object.image, at);
+    }
+    for (const [field, values] of Object.entries(rules.oneOf ?? {})) {
+      if (!values.includes(object?.[field])) errors.push(`${at}: "${field}" must be one of ${values.join(', ')}`);
+    }
+    for (const [field, inner] of Object.entries(rules.objects ?? {})) {
+      if (object?.[field] !== undefined || !inner.isOptional) checkFields(object?.[field], inner, `${at}, ${field}`);
+    }
+    for (const [field, list] of Object.entries(rules.lists ?? {})) {
+      const items = Array.isArray(object?.[field]) ? object[field] : [];
+      if (items.length < list.min || items.length > list.max) {
+        errors.push(`${at}: "${field}" needs ${list.min}-${list.max} items`);
+      }
+      items.forEach((item, k) => {
+        const itemAt = `${at}, ${field}[${k}]`;
+        checkFields(item, list, itemAt);
+        const problem = list.check?.(item, items[k - 1]);
+        if (problem) errors.push(`${itemAt}: ${problem}`);
+      });
+    }
+  };
+
   if (topic.schemaVersion !== 1) errors.push('schemaVersion must be 1');
   if (topic.id !== slug) errors.push(`id "${topic.id}" must match the folder name`);
   if (slug !== '_demo' && !ID.test(slug)) errors.push('folder name must be lowercase-hyphenated');
@@ -127,34 +196,7 @@ export function validateTopic(folder, slug) {
         errors.push(`${at}: unknown block type`);
         return;
       }
-      for (const field of rules.strings) needText(block, field, at);
-      for (const field of rules.images ?? []) checkImage(block[field], at);
-      for (const [field, values] of Object.entries(rules.oneOf ?? {})) {
-        if (!values.includes(block[field])) errors.push(`${at}: "${field}" must be one of ${values.join(', ')}`);
-      }
-      for (const [field, list] of Object.entries(rules.lists ?? {})) {
-        const items = Array.isArray(block[field]) ? block[field] : [];
-        if (items.length < list.min || items.length > list.max) {
-          errors.push(`${at}: "${field}" needs ${list.min}-${list.max} items`);
-        }
-        items.forEach((item, k) => {
-          const itemAt = `${at}, ${field}[${k}]`;
-          for (const name of list.strings) needText(item, name, itemAt);
-          for (const name of list.percents ?? []) {
-            const value = item?.[name];
-            if (!(typeof value === 'number' && value >= 0 && value <= 100)) {
-              errors.push(`${itemAt}: "${name}" must be a number from 0 to 100`);
-            }
-          }
-          const problem = list.check?.(item, items[k - 1]);
-          if (problem) errors.push(`${itemAt}: ${problem}`);
-          if (item?.image !== undefined) {
-            needText(item, 'image', itemAt);
-            needText(item, 'imageAlt', itemAt);
-            checkImage(item.image, itemAt);
-          }
-        });
-      }
+      checkFields(block, rules, at);
     });
   });
 

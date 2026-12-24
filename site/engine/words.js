@@ -31,7 +31,7 @@ function splitSentences(text) {
 
 // Read an element aloud, marking the current word. Voices that do not report
 // word positions get the whole sentence marked instead.
-function readAloud(node, onEnd) {
+export function readAloud(node, onEnd) {
   const range = document.createRange();
   range.setStart(node, 0);
   const words = [...node.querySelectorAll('.word')].map((word) => {
@@ -53,7 +53,7 @@ function readAloud(node, onEnd) {
     },
     onEnd() {
       highlight([]);
-      onEnd();
+      onEnd?.();
     },
   });
 }
@@ -77,7 +77,7 @@ export function listenButton(node) {
   return button;
 }
 
-// Word support for one topic: { inline, enableWords }.
+// Word support for one topic: { inline, label, enableWords }.
 export function createWords(glossary = {}, asset) {
   const lookup = new Map();
   for (const entry of Object.values(glossary)) {
@@ -87,7 +87,7 @@ export function createWords(glossary = {}, asset) {
 
   // Turn topic text into DOM nodes with tappable words.
   // Supports [[key]], [[key|display]], **bold**, *italic*.
-  function inline(source) {
+  function inline(source, { cards = true } = {}) {
     const out = document.createDocumentFragment();
     let end = 0;
     for (const match of source.matchAll(MARKUP)) {
@@ -96,17 +96,20 @@ export function createWords(glossary = {}, asset) {
       if (key) {
         const entry = Object.hasOwn(glossary, key) ? glossary[key] : null;
         const label = display ?? entry?.term ?? key;
-        if (entry) {
+        if (entry && cards) {
           const term = el('span', { class: 'word term', role: 'button', tabindex: 0, text: label });
           terms.set(term, entry);
           out.append(term);
         } else appendWords(out, label);
-      } else out.append(el(bold ? 'strong' : 'em', {}, inline(bold ?? italic)));
+      } else out.append(el(bold ? 'strong' : 'em', {}, inline(bold ?? italic, { cards })));
       end = match.index + whole.length;
     }
     appendWords(out, source.slice(end));
     return out;
   }
+
+  // Text for inside a button: read aloud like any other, but a tap goes to the button.
+  const label = (source) => inline(source, { cards: false });
 
   // Make the words inside `node` respond to taps. Plain words are not tab stops, since
   // that would bury keyboard users; the listen button covers them.
@@ -120,7 +123,7 @@ export function createWords(glossary = {}, asset) {
     };
     node.addEventListener('click', ({ target }) => {
       const word = target.closest('.word');
-      if (word) activate(word);
+      if (word && !word.closest('button')) activate(word);
     });
     node.addEventListener('keydown', (event) => {
       if ((event.key !== 'Enter' && event.key !== ' ') || !event.target.matches('.term')) return;
@@ -129,5 +132,5 @@ export function createWords(glossary = {}, asset) {
     });
   }
 
-  return { inline, enableWords };
+  return { inline, label, enableWords };
 }
