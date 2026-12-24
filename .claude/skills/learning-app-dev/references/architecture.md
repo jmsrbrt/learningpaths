@@ -56,7 +56,7 @@ site/                      # everything here is published
 ## Data-driven components
 
 - A topic is `topic.json` (see `new-topic/references/content-schema.md`).
-- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` (built in `topic.js`) provides: `topic`, `asset(path)`, `inline(text)` (tappable words and glossary terms; use it for all topic text outside links and buttons), `label(text)` (the same for text inside a button, where the tap belongs to the button), `listenButton(node)` (play button, or null without speech), `readAloud(node)` (call only from a tap), and `stopSpeech()` (call before removing text that may be being read). A block that completes a chapter fires a bubbling `chapterdone` event; `reader.js` saves it. Taps are handled once per page by `ctx.enableWords`, so blocks need no word listeners.
+- `registry.js` maps `block.type` to a renderer `(block, ctx) => HTMLElement`. `ctx` (built in `topic.js`) provides: `topic`, `asset(path)`, `inline(text)` (tappable words and glossary terms; use it for all topic text outside links and buttons), `label(text)` (the same for text inside a button, where the tap belongs to the button), `listenButton(node)` (play button, or null without speech; hidden while the setting is off), `readAloud(node)` (call only from a tap; silent while the setting is off), and `stopSpeech()` (call before removing text that may be being read). A block that completes a chapter fires a bubbling `chapterdone` event; `reader.js` saves it. Taps are handled once per page by `ctx.enableWords`, so blocks need no word listeners.
 - Unknown block types render nothing and log a console warning; validation fails them at build time.
 - Every renderer must: be keyboard operable, expose labels for screen readers, respect `prefers-reduced-motion`, use design tokens, and work in a narrow viewport first.
 - Design tokens (colors, type scale, spacing, radius) live in `tokens.css`. A topic can set only `accent` color and cover; it cannot inject CSS.
@@ -66,7 +66,7 @@ site/                      # everything here is published
 - **Tokenizer:** body text is split into word spans at render time. Punctuation is not part of the word. Tapping a word: highlight, speak it, and if the word (or its lemma, via `glossary.aliases`) is in the topic glossary, open the glossary card.
 - **Glossary markup in text:** `[[key]]` or `[[key|display text]]`. Marked words get a subtle underline and open the card on tap.
 - **Card:** word, kid-friendly definition, optional image, "hear it again" button. Dismiss by tapping outside or a close button.
-- **Read aloud:** per-paragraph "play" button, and a "read this page" mode that highlights the current word if boundary events are available (fallback: highlight by sentence).
+- **Read aloud (off by default):** the app is meant to build reading skill, so reading whole sections is a setting, "Read whole sections aloud". When on, each section has a listen button that highlights the current word (or the sentence, if the voice sends no boundary events), and quiz feedback and flipped cards are read out. When off, only single tapped words and glossary cards speak. Do not add other ways to have long text read out while it is off.
 - **Speech settings:** rate default about 0.85, adjustable (slow/normal). Voice picker prefers an enhanced en-US voice if present.
 
 ## iOS / Safari gotchas to check on every relevant change
