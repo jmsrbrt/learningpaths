@@ -10,7 +10,7 @@ Target reader: an early-2nd-grade reader who is a bit ahead. Text should be read
 - Define a word the first time it appears in a chapter, in the glossary, and use it naturally afterward.
 - Active voice, present or simple past tense. Avoid idioms and sarcasm.
 - Numbers: use numerals for big values in stats blocks; in text, write numbers as a child would read them ("about fifty thousand").
-- Names and foreign terms: add a `say` pronunciation hint in the glossary.
+- Names and foreign terms: add a `say` pronunciation hint in the glossary. Give hard names of people their own entry ("The emperor who started to build the Colosseum"), beyond the 3-4 new words per chapter.
 
 ## Voice and structure
 
