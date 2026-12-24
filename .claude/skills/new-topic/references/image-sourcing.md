@@ -16,7 +16,7 @@ You cannot generate raster images in this environment.
 For every image you could not source or draw, do all of the following:
 
 1. **Create a placeholder at the final path.** Reference the image in `topic.json` by its intended final name, saved as `.png` (what OpenAI and Gemini produce), for example `images/arena-crowd.png`. Create a valid placeholder PNG at that exact path (a flat neutral gray 3:2 or the requested ratio; generate it with Python's standard library, no installs) so the app and validator work before the real image exists. The owner replaces it by uploading a file with the same name over it.
-2. **Add a `credits` entry** with `"license": "placeholder"`, `"author": "pending"`. The validator reports these as warnings listing every pending image; the owner's upload plus changing the entry to `"author": "Owner-generated (<tool name>)", "license": "owner"` clears it.
+2. **Add a `credits` entry** with `"license": "placeholder"`, `"author": "pending"` (no `source` needed yet). The validator reports these as warnings listing every pending image; the owner's upload plus changing the entry to `"author": "Owner-generated (<tool name>)", "license": "owner", "source": "original"` clears it.
 3. **Write `site/topics/<slug>/IMAGE-PROMPTS.md`** (not published; excluded from the offline cache). Structure:
 
 ```
@@ -51,7 +51,7 @@ palette, line quality, lighting, level of detail, friendly and child-appropriate
 
 ## Verifying a license
 
-Open the file's source page (not just a search snippet). Confirm the license text and author on that page. For Wikimedia Commons, use the file page's "Licensing" section and the "Permission/Author" fields. Record the file page URL as `source`. If the license is unclear, skip the image.
+Open the file's source page (not just a search snippet). Confirm the license text and author on that page. For Wikimedia Commons, use the file page's "Licensing" section and the "Permission/Author" fields. Record the file page URL as `source`. The validator accepts `CC0`, `Public domain`, `CC BY 4.0`, and `CC BY-SA 4.0` (or other version numbers) written exactly like that; CC BY and CC BY-SA also need `licenseUrl`. If the license is unclear, skip the image.
 
 ## Do not use
 
@@ -64,7 +64,7 @@ Open the file's source page (not just a search snippet). Confirm the license tex
 
 - Location: `site/topics/<slug>/images/`, glossary art in `images/glossary/`.
 - Names: lowercase-hyphenated, descriptive (`arena-floor-cutaway.svg`).
-- Photos: convert to WebP (or JPEG if WebP is not possible), longest edge at most 1200px, quality about 80, target under 200 KB. On macOS, `sips` can resize and convert (`sips -Z 1200 in.jpg --out out.jpg`); use any tool already installed, and do not add dependencies to the repo.
+- Photos: convert to WebP (or JPEG if WebP is not possible), longest edge at most 1200px, quality about 80, target under 200 KB (the validator warns above 200 KB and fails above 500 KB). On macOS, `sips` can resize and convert (`sips -Z 1200 in.jpg --out out.jpg`); use any tool already installed, and do not add dependencies to the repo.
 - Cover image: 1200x800 or similar 3:2, reads well when shrunk to a card.
 - Every file in `images/` must be referenced by the topic and have a `credits` entry. Delete unused images.
 - Every use has alt text describing what is visible, written for a listener who cannot see it.

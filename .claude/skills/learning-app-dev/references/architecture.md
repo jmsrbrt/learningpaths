@@ -12,6 +12,9 @@ README.md
 scripts/
   validate.mjs             # schema + integrity + readability + license checks
   validate-topic.mjs       # per-topic schema checks used by validate.mjs (block field rules live here)
+  validate.config.json     # limits for sizes, reading level, and chapter shape
+  readability.mjs          # reading-grade estimate
+  test-validator.mjs       # checks the validator against scripts/fixtures/
   build-index.mjs          # writes site/topics/index.json, site/precache.json, and the VERSION line in site/sw.js
   serve.mjs                # static server with LAN access for phone testing
 site/                      # everything here is published
@@ -91,23 +94,31 @@ site/                      # everything here is published
 
 ## Validation (`scripts/validate.mjs`)
 
-Fail the build (exit 1) on:
+`validate.mjs` checks the site; `validate-topic.mjs` checks one topic; `readability.mjs` estimates grades. Limits are in `scripts/validate.config.json`.
 
-- Invalid JSON, wrong `schemaVersion`, unknown block types, missing required fields.
-- Missing image files, missing `alt` text, image over size budget, absolute paths.
-- Any image file lacking a matching entry in `credits` (file, source URL, license, author).
-- Credits with `"license": "placeholder"` are allowed but reported as warnings (list of pending images); `"license": "owner"` is valid for owner-generated images.
-- Glossary keys referenced in text but not defined (and defined but never used: warn).
-- Quiz `answer` index out of range.
-- Timeline events not in chronological order.
-- Hotspot coordinates outside 0-100.
-- Readability: compute Flesch-Kincaid grade per `text` block and per chapter. Warn when a chapter averages outside grade 1.5-4.5 or a sentence exceeds 25 words. (Thresholds are configurable in `scripts/validate.config.json`.)
+**Errors (exit 1):**
 
-Print a clear summary: errors, warnings, per-topic stats (chapters, words, images, size).
+- Invalid JSON, wrong `schemaVersion`, unknown block types, missing required fields, unknown (misspelled) fields.
+- Absolute or external paths, missing files, images outside `images/`, missing alt text.
+- An image with no `credits` entry, a credit with no file, a license not on the allowed list, CC BY without `licenseUrl`, a `source` that is neither a web address nor `"original"`.
+- An image over 500 KB, a topic over 8 MB, the site over 40 MB, an SVG with scripts, web references, or no `viewBox`.
+- Glossary terms used but not defined, broken `[[...]]` or `*` markup, HTML in text.
+- Quiz `answer` out of range, timeline out of order or disagreeing about BCE, hotspots outside 0-100.
+- No `SOURCES.md` (except the demo).
+
+**Warnings (reported, do not fail):**
+
+- Placeholder images still waiting for the real one, images over 200 KB, unused images, unused glossary entries.
+- A chapter outside grade 1.5-4.5, or a sentence over 25 words. Glossary terms and names count as two syllables at most, since the app helps with those.
+- Chapter shape: 4-10 blocks, 150-300 words (hook, text, callouts, and takeaway), at most 2 callouts and 1 quiz, no two interactive blocks of one type in a row. The demo is not judged on level or shape.
+
+It also prints chapters, words, images, size, and the hardest text block of each chapter.
+
+`test-validator.mjs` breaks a copy of the demo in each way listed in `scripts/fixtures/cases.mjs` and checks that it is caught. It also checks that every block type appears in the validator, registry, demo, and docs. Add a case with every new rule.
 
 ## CI
 
-`.github/workflows/deploy.yml`: on push to `main`, run `validate.mjs` and `build-index.mjs` (fail if the generated files are out of date), then deploy `site/` with `actions/upload-pages-artifact` and `actions/deploy-pages`. A second workflow or job runs validation on pull requests.
+`.github/workflows/deploy.yml`: on push to `main`, run `validate.mjs` and `build-index.mjs` (fail if the generated files are out of date), then deploy `site/` with `actions/upload-pages-artifact` and `actions/deploy-pages`. A second workflow runs the same checks plus `test-validator.mjs` on pull requests.
 
 ## Reserved for later (do not build now)
 
