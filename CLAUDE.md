@@ -45,6 +45,7 @@ AI Q&A and voice input/interaction. Leave the architecture open to it (component
 
 ```
 node scripts/validate.mjs            # validate all topics + site integrity
-node scripts/build-index.mjs         # regenerate topics index + service-worker precache list (--check: only report if out of date)
+node scripts/build-index.mjs         # regenerate topics index, precache list, and sw.js version; run after ANY change in site/ (--check: only report if out of date)
 node scripts/serve.mjs               # local preview at http://localhost:8080 (also reachable on LAN for phone testing)
+node scripts/serve.mjs --offline     # same with offline support on, at http://localhost:8081 (run build-index first)
 ```
