@@ -39,18 +39,30 @@ Warm, hand-painted children's picture book illustration, soft watercolor and gou
 
 ## 5. Practice at the gladiator school
 
-- Save as: `training.png` (chapter 6, after "Time to Train")
+- Save as: `training.png` (chapter 7, after "Time to Train")
 - Prompt: A small open-air training arena surrounded by columns. Gladiators practice with wooden swords and woven shields against wooden posts while a teacher watches. A few fans sit on steps.
 - Must be right: wooden swords, no injuries, no medieval armor.
 
 ## 6. Dio tries not to laugh
 
-- Save as: `dio-laurel.png` (chapter 7, after the callout about Commodus)
+- Save as: `dio-laurel.png` (chapter 9, after the callout about Commodus)
 - Prompt: A row of Roman senators in white togas with leaf crowns sit in the front row of the arena, cheeks full, chewing leaves and trying hard not to laugh. One looks sideways at the others. Funny and gentle.
 - Must be right: togas with a wide purple stripe on the tunic, laurel leaf crowns, no ostrich and no sword in view.
 
 ## 7. The overgrown Colosseum
 
-- Save as: `overgrown.png` (chapter 8, after the text about plants)
+- Save as: `overgrown.png` (chapter 10, after the text about plants)
 - Prompt: The ruined Colosseum around 1850, with bushes, vines, and wildflowers growing from every ledge. A doctor in a dark coat and hat kneels to draw a flower in a notebook.
 - Must be right: broken outer wall with one side higher, 1850s clothes, no cars or modern buildings.
+
+## 8. A hare in the lion's mouth
+
+- Save as: `hare-and-lion.png` (chapter 6, after the text about tricks)
+- Prompt: On the sunny sand of the Colosseum, a huge calm lion with a big mane holds its mouth open while a small brown hare hops playfully out between its teeth. The crowd in the stands leans forward in surprise. Funny and gentle.
+- Must be right: a hare with long ears, not a white rabbit; no blood; Roman clothes in the crowd.
+
+## 9. The animal band
+
+- Save as: `animal-band.png` (chapter 8, after the callout about the band)
+- Prompt: Roman musicians in funny costumes on the arena sand: one dressed as a bear plays a double flute, and one dressed as a chicken blows a big curved horn. The crowd laughs.
+- Must be right: clearly people in costumes, a large curved Roman horn, no modern instruments.
