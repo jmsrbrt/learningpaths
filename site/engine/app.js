@@ -1,6 +1,7 @@
 import { closeCard } from './card.js';
 import { el } from './dom.js';
 import { libraryPage } from './library.js';
+import { initOffline } from './offline.js';
 import { chapterPage, topicPage } from './reader.js';
 import { initSettings } from './settings.js';
 import { stop } from './speech.js';
@@ -90,3 +91,4 @@ history.scrollRestoration = 'manual';
 initSettings(document.getElementById('settings'), document.getElementById('open-settings'));
 addEventListener('hashchange', route);
 route();
+initOffline();

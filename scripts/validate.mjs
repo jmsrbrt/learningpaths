@@ -22,6 +22,7 @@ const files = readdirSync(ROOT, { recursive: true, withFileTypes: true })
 const REFERENCES = {
   '.html': [/\s(?:src|href|poster)\s*=\s*["']([^"']*)["']/gi],
   '.css': [/url\(\s*["']?([^"')]+)["']?\s*\)/gi, /@import\s+["']([^"']+)["']/gi],
+  '.webmanifest': [/"src"\s*:\s*"([^"]*)"/g],
   '.js': [
     /\b(?:import|export)\s[^'";]*?\bfrom\s*["']([^"']+)["']/g,
     /\bimport\s*\(?\s*["']([^"']+)["']/g,

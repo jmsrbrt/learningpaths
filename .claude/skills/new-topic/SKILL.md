@@ -55,7 +55,7 @@ Do not ask clarifying questions for ordinary topics. Choose the most sensible ki
 
 - Copy text from sources. Paraphrase and simplify in your own words.
 - Use unlicensed or unattributed images, or photos of living people.
-- Edit files outside `site/topics/<slug>/` except generated index/precache files.
+- Edit files outside `site/topics/<slug>/` except the files `build-index.mjs` generates (`site/topics/index.json`, `site/precache.json`, and the version line in `site/sw.js`). If they conflict with `main`, merge and run the script again; do not fix them by hand.
 - Invent facts, quotes, or dates to make a story nicer.
 - Add scripts, links to external sites inside the reader, or any network dependency.
 - Commit to `main` or merge the PR.

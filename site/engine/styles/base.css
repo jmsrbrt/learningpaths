@@ -139,6 +139,21 @@ img {
   color: var(--color-accent);
 }
 
+.update {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding:
+    var(--space-xs)
+    calc(var(--space-m) + env(safe-area-inset-right))
+    0
+    calc(var(--space-m) + env(safe-area-inset-left));
+}
+
+/* The back button shows everywhere but the home page. */
+.top-bar:has(#back:not([hidden])) + .update {
+  display: none;
+}
+
 .progress {
   flex: 1;
   height: 0.75rem;

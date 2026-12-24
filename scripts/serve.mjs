@@ -1,6 +1,9 @@
 // Static preview server for site/. No dependencies.
-// Usage: node scripts/serve.mjs [--port 8080] [--base /learningpaths/]
+// Usage: node scripts/serve.mjs [--port 8080] [--base /learningpaths/] [--offline]
 // --base serves the site under a subpath, the way GitHub Pages does.
+// --offline turns on the service worker, on port 8081. It is off otherwise, because
+// it would keep showing saved files instead of your latest edits. The separate port
+// keeps the saved files away from the normal preview.
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
@@ -29,11 +32,12 @@ const TYPES = {
 
 const { values } = parseArgs({
   options: {
-    port: { type: 'string', default: '8080' },
+    port: { type: 'string' },
     base: { type: 'string', default: '/' },
+    offline: { type: 'boolean', default: false },
   },
 });
-const port = Number(values.port);
+const port = Number(values.port ?? (values.offline ? 8081 : 8080));
 if (!Number.isInteger(port) || port < 1 || port > 65535) {
   console.error(`Invalid port: ${values.port}`);
   process.exit(1);
@@ -57,6 +61,8 @@ async function handle(req, res) {
   if (path.includes('\0')) return send(res, 400, 'Bad request');
   if (`${path}/` === base) return send(res, 302, '', { Location: base });
   if (!path.startsWith(base)) return send(res, 404, `Not found. The site is at ${base}`);
+
+  if (path === `${base}sw.js` && !values.offline) return send(res, 404, 'Offline support is off. Use --offline');
 
   let file = resolve(ROOT, `./${path.slice(base.length)}`);
   if (file !== ROOT && !file.startsWith(ROOT + sep)) return send(res, 403, 'Forbidden');
