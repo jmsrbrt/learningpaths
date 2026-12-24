@@ -17,7 +17,7 @@ For every image you could not source or draw, do all of the following:
 
 1. **Create a placeholder at the final path.** Reference the image in `topic.json` by its intended final name, saved as `.png` (what OpenAI and Gemini produce), for example `images/arena-crowd.png`. Create a valid placeholder PNG at that exact path (a flat neutral gray 3:2 or the requested ratio; generate it with Python's standard library, no installs) so the app and validator work before the real image exists. The owner replaces it by uploading a file with the same name over it.
 2. **Add a `credits` entry** with `"license": "placeholder"`, `"author": "pending"` (no `source` needed yet). The validator reports these as warnings listing every pending image; the owner's upload plus changing the entry to `"author": "Owner-generated (<tool name>)", "license": "owner", "source": "original"` clears it.
-3. **Write `site/topics/<slug>/IMAGE-PROMPTS.md`** (not published; excluded from the offline cache). Structure:
+3. **Write `site/topics/<slug>/IMAGE-PROMPTS.md`** (not used by the app or saved offline, but visible in the public repo and site, so keep it free of anything private). Structure:
 
 ```
 # Image prompts for <topic title>

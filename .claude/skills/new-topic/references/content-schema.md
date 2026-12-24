@@ -1,6 +1,6 @@
-# Content schema (draft v1)
+# Content schema (version 1)
 
-This is the contract between topics and the engine. The source of truth is `scripts/validate.mjs` and `site/schema/topic.schema.md`; this file is the authoring-oriented copy. `learning-app-dev` keeps it in sync.
+This is the contract between topics and the engine. The source of truth is `scripts/validate.mjs` and `site/schema/topic.schema.md` (every field, briefly); this file explains how to use each part well. `learning-app-dev` keeps it in sync.
 
 ## Top level: `site/topics/<slug>/topic.json`
 
@@ -157,8 +157,10 @@ Both images should have the same aspect ratio and framing. Use only when a true 
 
 ## Limits and conventions
 
-- Chapter: 4-10 blocks. Never two interactive blocks of the same type back to back.
-- Text per chapter: 150-300 words.
+The validator warns when a chapter breaks the first two.
+
+- Chapter: 4-10 blocks, at most 2 callouts and 1 quiz. Never two interactive blocks of the same type back to back.
+- Text per chapter: 150-300 words, counting the hook, `text` blocks, callouts, and takeaway.
 - Every image has `alt`; decorative images are not allowed in v1.
 - Ids are lowercase-hyphenated and unique within the topic.
 - No raw HTML in any string.
