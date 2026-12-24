@@ -1,0 +1,5 @@
+{
+  "readability": { "minGrade": 1.5, "maxGrade": 4.5, "maxSentenceWords": 25 },
+  "chapter": { "minBlocks": 4, "maxBlocks": 10, "minWords": 150, "maxWords": 300, "maxCallouts": 2, "maxQuizzes": 1 },
+  "size": { "imageWarnKB": 200, "imageMaxKB": 500, "topicMaxMB": 8, "siteMaxMB": 40 }
+}
