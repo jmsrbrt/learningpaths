@@ -1,6 +1,52 @@
 {
   "topics": [
     {
+      "id": "lobsters",
+      "title": "Lobsters",
+      "subtitle": "From the dark sea floor to the dinner plate",
+      "cover": "topics/lobsters/images/cover.jpg",
+      "accent": "#a33a22",
+      "tags": [
+        "animals",
+        "food",
+        "history"
+      ],
+      "chapters": [
+        {
+          "id": "meet-the-lobster",
+          "title": "Meet the Lobster"
+        },
+        {
+          "id": "growing-up-is-hard",
+          "title": "Growing Up Is Hard"
+        },
+        {
+          "id": "life-on-the-sea-floor",
+          "title": "Life on the Sea Floor"
+        },
+        {
+          "id": "dinner-long-ago",
+          "title": "Dinner Long Ago"
+        },
+        {
+          "id": "from-cheap-to-fancy",
+          "title": "From Cheap to Fancy"
+        },
+        {
+          "id": "a-day-on-a-lobster-boat",
+          "title": "A Day on a Lobster Boat"
+        },
+        {
+          "id": "catch-your-own",
+          "title": "Catch Your Own"
+        },
+        {
+          "id": "in-the-kitchen",
+          "title": "In the Kitchen"
+        }
+      ]
+    },
+    {
       "id": "roman-colosseum",
       "title": "The Roman Colosseum",
       "subtitle": "The giant arena that still stands",
