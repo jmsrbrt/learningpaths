@@ -99,6 +99,63 @@
           "title": "Still Standing"
         }
       ]
+    },
+    {
+      "id": "rubiks-cube",
+      "title": "The Rubik’s Cube",
+      "subtitle": "The little puzzle that the world loves",
+      "cover": "topics/rubiks-cube/images/cover.svg",
+      "accent": "#1f5fae",
+      "tags": [
+        "games",
+        "history"
+      ],
+      "chapters": [
+        {
+          "id": "a-teacher-makes-a-puzzle",
+          "title": "A Teacher Makes a Puzzle"
+        },
+        {
+          "id": "cube-crazy",
+          "title": "The World Goes Cube Crazy"
+        },
+        {
+          "id": "inside-the-cube",
+          "title": "Inside the Cube"
+        },
+        {
+          "id": "how-do-you-solve-it",
+          "title": "How Do You Solve It?"
+        },
+        {
+          "id": "the-first-champions",
+          "title": "The First Champions"
+        },
+        {
+          "id": "superstars-of-the-cube",
+          "title": "Superstars of the Cube"
+        },
+        {
+          "id": "the-biggest-contest",
+          "title": "The Biggest Contest of All"
+        },
+        {
+          "id": "wild-and-wacky-events",
+          "title": "Wild and Wacky Events"
+        },
+        {
+          "id": "your-first-contest",
+          "title": "Your First Contest"
+        },
+        {
+          "id": "ready-set-solve",
+          "title": "Ready, Set, Solve!"
+        },
+        {
+          "id": "tricks-and-trivia",
+          "title": "Tricks and Trivia"
+        }
+      ]
     }
   ]
 }

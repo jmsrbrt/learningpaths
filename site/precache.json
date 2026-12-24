@@ -1,5 +1,5 @@
 {
-  "version": "c1e336620272",
+  "version": "b33db5a1cf18",
   "files": {
     "engine/app.js": "sha256-cfHwmVKqcO4YJU7zkrNmNf42dyQA7Ztw96kXYN4VtY8=",
     "engine/card.js": "sha256-HD8NCNHkXwsTs2MGvFohPof9Tyr16lJsZLOmMjdqtI8=",
@@ -33,7 +33,7 @@
     "icons/icon.svg": "sha256-0X8DVGALzuOSliJSJcNHBwGQPxjki0hoSMsXaA7Nq1Y=",
     "index.html": "sha256-YUMnQX4Q9G/Re6Hxj5ofQJuP/PfuluBiBzvHerKha4c=",
     "manifest.webmanifest": "sha256-vXqowkxSTepp9n+hHzPRAc8o2d8VOsOoTWylgve9WGs=",
-    "topics/index.json": "sha256-DZ5zo36GNUZvHHUdsCeSAHDTL2rTDk/WOSS9vbEn7yc=",
+    "topics/index.json": "sha256-IhlB0zMeOyr/mfSnofPMTE/XSJ8uiGpQiwobTY96svQ=",
     "topics/lobsters/images/blue.jpg": "sha256-4xC+s1cwF6bKnwf27gldnWDcOZHCWSXYdBou42d0skQ=",
     "topics/lobsters/images/body-cooked.svg": "sha256-hMk5YBojedlisD7LiH4MJiEMfVk7AevdhvR4uV6OF6s=",
     "topics/lobsters/images/body.svg": "sha256-YzHXi6Keikg30RXDSzVFL5oOuEalI6jkDa3YPp5/FuA=",
@@ -67,6 +67,19 @@
     "topics/roman-colosseum/images/then.svg": "sha256-ZWqravcS3y4jXF674xUZ4vgegEKTA+v9LuB2w8+r8Uw=",
     "topics/roman-colosseum/images/tiger.jpg": "sha256-HxEKwikMFEiC2CX3iLJeXsB+P23zwOpXaydJAS5TYhI=",
     "topics/roman-colosseum/images/underground.jpg": "sha256-wa5WBkrGIs9hsicJQQoiFh23MDDpIKN2kuOpf+SZ0lw=",
-    "topics/roman-colosseum/topic.json": "sha256-AdbPFBhAiIB2AwlUgzankByslZA+fsOVnPn81CWLmIQ="
+    "topics/roman-colosseum/topic.json": "sha256-AdbPFBhAiIB2AwlUgzankByslZA+fsOVnPn81CWLmIQ=",
+    "topics/rubiks-cube/images/big-cube.jpg": "sha256-JeJg/mJ3w0Eo7bir+8shjCfkvi1JAKR0TXj82kZhkdQ=",
+    "topics/rubiks-cube/images/checkerboard.svg": "sha256-kp79EfZV8QhvP6UfvlkVWVDkL9+T+8uM2dmMW/my/1Y=",
+    "topics/rubiks-cube/images/cover.svg": "sha256-FOo2b0N/4WQSv7fFQRc1by9igCQS81wSjtDRG+LKPO4=",
+    "topics/rubiks-cube/images/cube-1980.jpg": "sha256-EnnUlC7RTDFsbDwRxmq5Xy8dghVO59wE088fLl+MXjc=",
+    "topics/rubiks-cube/images/cube-art.svg": "sha256-CmxRmMma7nT5Osv6OKhf7MpI4Ly51rFXIa0hbse6phY=",
+    "topics/rubiks-cube/images/layers.svg": "sha256-GLRC4YhJyPhmTuXkZFV3lTweVeY51qt0CTdAyEqItuo=",
+    "topics/rubiks-cube/images/parts.svg": "sha256-83YvJl9r16q/wIbnLG66wJbIcdwM2KiHRlNt83VGqng=",
+    "topics/rubiks-cube/images/scrambled.svg": "sha256-f3ZJsL9aOD7+eV/SAWTN1B51tmXcKq0M8y/WjzFXdSc=",
+    "topics/rubiks-cube/images/shapes.jpg": "sha256-xQRbVx1kFGEJgifNlf0FqhDssTlBYY4c/rGn4zZ3gv0=",
+    "topics/rubiks-cube/images/solved.svg": "sha256-FkKH1KcZHgBU2EJTZbS2g7POEHv8wf2qAqWTWPNeAEE=",
+    "topics/rubiks-cube/images/table.svg": "sha256-dJKxeE/3y+cUxYBTN81DOXq8JFB7J5WvISQI+MGbK0c=",
+    "topics/rubiks-cube/images/timer.jpg": "sha256-7S0hFbBGCoN22HyjOe+mgzEqoFzW4lcvnuaQYwlFJzY=",
+    "topics/rubiks-cube/topic.json": "sha256-u/5HVRkiCKCIUdl9xHfcyArhPOKGKvYoXfV7rO1oUp4="
   }
 }
