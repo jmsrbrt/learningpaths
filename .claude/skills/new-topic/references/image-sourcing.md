@@ -64,14 +64,14 @@ Open the file's source page (not just a search snippet). Confirm the license tex
 
 - Location: `site/topics/<slug>/images/`, glossary art in `images/glossary/`.
 - Names: lowercase-hyphenated, descriptive (`arena-floor-cutaway.svg`).
-- Photos: convert to WebP (or JPEG if WebP is not possible), longest edge at most 1200px, quality about 80, target under 200 KB (the validator warns above 200 KB and fails above 500 KB). On macOS, `sips` can resize and convert (`sips -Z 1200 in.jpg --out out.jpg`); use any tool already installed, and do not add dependencies to the repo.
+- Photos: use JPEG, or WebP if a tool for it is installed (macOS `sips` cannot write WebP), longest edge at most 1200px, quality about 80, target under 200 KB (the validator warns above 200 KB and fails above 500 KB). On macOS, `sips` can resize and convert (`sips -Z 1200 in.jpg --out out.jpg`); use any tool already installed, and do not add dependencies to the repo.
 - Cover image: 1200x800 or similar 3:2, reads well when shrunk to a card.
 - Every file in `images/` must be referenced by the topic and have a `credits` entry. Delete unused images.
 - Every use has alt text describing what is visible, written for a listener who cannot see it.
 
 ## Downloading
 
-Use the file's original-resolution or a reasonable thumbnail URL from the source page. Do not scrape in bulk. Keep a note in `SOURCES.md` listing each image's source page.
+Use the file's original-resolution or a reasonable thumbnail URL from the source page. For Wikimedia, `https://commons.wikimedia.org/wiki/Special:FilePath/<File_name>?width=960` gives a phone-sized copy, and the Commons API returns author and license (`prop=imageinfo&iiprop=url|extmetadata`). The images used in related Wikipedia articles are often better than search results. Wait a few seconds between requests, or it starts refusing them. Do not scrape in bulk. Keep a note in `SOURCES.md` listing each image's source page.
 
 ## After the owner uploads generated images
 
