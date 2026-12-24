@@ -101,6 +101,24 @@
       "takeaway": "Under the sand, workers used ropes and wheels to make amazing surprises."
     },
     {
+      "id": "animals-of-the-arena",
+      "title": "Animals From Far Away",
+      "hook": "How do you get an elephant onto a ship?",
+      "blocks": [
+        {"type": "text", "body": "Very carefully! The Romans loved to see animals that they had never seen before. So hunters went to Africa and Asia. They caught lions and leopards. They caught elephants and ostriches. They even caught crocodiles! Then the long trip to Rome began."},
+        {"type": "image", "src": "images/elephant.jpg", "alt": "An old picture made of tiny stones. Men pull and push an elephant up a ramp and onto a ship.", "caption": "This Roman [[mosaic]] is about 1,700 years old. The men are trying to get an elephant onto a ship!"},
+        {"type": "flipcards", "title": "Where Did They Come From?", "cards": [{"front": "Lions", "back": "North Africa and Syria"}, {"front": "Tigers", "back": "Asia, near the Caspian Sea"}, {"front": "Bears", "back": "Many places, even Scotland!"}]},
+        {"type": "text", "body": "Some animals did not have to fight. They did tricks! One elephant walked up to Emperor [[titus|Titus]] and knelt down. One tiger was so tame that it licked its trainer’s hand. A poet wrote that a hare played in a lion’s open mouth. The lion did not bite!"},
+        {"type": "image", "src": "images/tiger.jpg", "alt": "An old picture made of tiny stones. A big orange tiger with black stripes walks past a tree.", "caption": "This tiger is on the floor of the same Roman house as the elephant."},
+        {"type": "text", "body": "One rhino did not do as it was told. It was meant to fight, but it just stood there. Its trainers shook with fear as they poked it. All at once it got angry. It tossed a big bear up into the air with its horn!"},
+        {"type": "heading", "text": "The Hunters"},
+        {"type": "text", "body": "The people who fought animals were not called gladiators. They were hunters, and they had their own place to train. It was called the Morning School, because animal shows came first in the day. The most famous hunter was a young man named [[carpophorus|Carpophorus]]. A few women hunted in the arena too."},
+        {"type": "callout", "kind": "careful", "body": "This part is sad. One Roman writer said that nine thousand animals died in the first games alone. Today, most people think that was very cruel."},
+        {"type": "quiz", "questions": [{"prompt": "Why were these animals so exciting to Romans?", "choices": ["They could talk", "Many people had never seen them", "They were all pets"], "answer": 1, "explanation": "Lions and tigers came from places that were very far away."}, {"prompt": "What did the elephant do for Titus?", "choices": ["It sang", "It ran away", "It knelt down"], "answer": 2, "explanation": "It may have learned to do that from its trainer."}]}
+      ],
+      "takeaway": "Animals came from far away for the shows. Some did tricks, but very many died."
+    },
+    {
       "id": "life-of-a-gladiator",
       "title": "Life of a Gladiator",
       "hook": "What would you eat for breakfast if you were a gladiator?",
@@ -120,8 +138,26 @@
       "takeaway": "Gladiators trained hard, and most of them did not choose that life."
     },
     {
+      "id": "the-crowd-goes-wild",
+      "title": "The Crowd Goes Wild",
+      "hook": "Did gladiators have fans, like sports stars do today?",
+      "blocks": [
+        {"type": "text", "body": "Yes! Many Romans had a favorite kind of [[gladiator]]. Some fans cheered for fighters with big shields. Others cheered for fighters with small shields. Even emperors picked a side. [[titus|Titus]] liked small shields, but his brother [[domitian|Domitian]] liked big ones!"},
+        {"type": "flipcards", "title": "Who Is in the Arena?", "cards": [{"front": "The Net Man", "back": "A net, a long fork, and no helmet"}, {"front": "The Chaser", "back": "A smooth helmet and a big shield"}, {"front": "The Fish Man", "back": "A big shield and a helmet named for a fish"}, {"front": "The Thracian", "back": "A small shield and a curved sword"}, {"front": "The Rider", "back": "He fought on a horse!"}]},
+        {"type": "text", "body": "Signs told people when a show was coming. They told who would fight. They also bragged about nice extras, like shade or a spray of cool water. Left-handed gladiators got a special mention. They were rare, and they were hard to beat!"},
+        {"type": "text", "body": "First came a parade with trumpets. Then the fights began, and a band played along. It even had an organ that ran on water! A [[referee]] stood close by with a long stick. He was often an old gladiator. He could stop a fight and let both men rest."},
+        {"type": "callout", "kind": "didYouKnow", "body": "Someone in Pompeii drew a funny band on a wall. The players are dressed as animals. One is a bear with a flute, and one is a chicken with a horn!"},
+        {"type": "heading", "text": "Amazon and Achillia"},
+        {"type": "text", "body": "Most gladiators were men, but not all. An old stone shows two women named Amazon and Achillia. They fought so well that nobody lost. Both of them walked away."},
+        {"type": "image", "src": "images/amazon.jpg", "alt": "A worn stone carving of two women facing each other. Each one holds a big shield and a sword.", "caption": "This stone was found in the country we now call Turkey. Their names are carved in Greek letters under their feet."},
+        {"type": "text", "body": "A gladiator might fight only two or three times a year. It was still a very risky life. Few of them had more than ten fights. But one man had one hundred fifty! Another lived to be ninety years old."},
+        {"type": "quiz", "questions": [{"prompt": "What did the referee do?", "choices": ["He sold food", "He could stop a fight", "He fed the lions"], "answer": 1, "explanation": "He made sure that the fighters followed the rules."}, {"prompt": "Why were left-handed gladiators hard to beat?", "choices": ["Few fighters were used to them", "They were always taller", "They had two swords"], "answer": 0, "explanation": "Most gladiators had only trained against right-handed fighters."}]}
+      ],
+      "takeaway": "Gladiators were famous. They had fans, rules, and music."
+    },
+    {
       "id": "gladiators-and-wild-animals",
-      "title": "Famous Fights and Wild Animals",
+      "title": "Famous Fights",
       "hook": "Can a fight have two winners? Once, in the Colosseum, it did!",
       "blocks": [
         {"type": "text", "body": "The fights were real, and they were dangerous. Some gladiators were hurt, and some were killed. But many fights ended with both men alive. A fighter could hold up one finger to say, “I give up.”"},
@@ -133,7 +169,6 @@
         {"type": "text", "body": "About one hundred years later, an emperor named [[commodus|Commodus]] liked to dress up and fight as a gladiator. He won every time. Of course he did! Nobody dared to beat the emperor."},
         {"type": "callout", "kind": "didYouKnow", "body": "One day Commodus killed an ostrich and shook his sword at the [[senator|senators]]. He looked so silly that they wanted to laugh. But that was dangerous! One of them, named Dio, chewed on leaves from his crown to hide his smile. The others copied him. We know because Dio wrote it down."},
         {"type": "image", "src": "images/dio-laurel.jpg", "alt": "Four Roman senators in white robes and leaf crowns sit in a row. Their cheeks are puffed out and leaves stick out of their mouths as they try not to laugh.", "caption": "Don’t laugh! An artist imagined how Dio and his friends may have looked."},
-        {"type": "text", "body": "There were animal shows too. Lions, bears, elephants, and a rhino came from far away. The rhino once tossed a bear into the air with its horn! Hunters fought the animals, and thousands of them died. Today, most people think that was cruel."},
         {"type": "quiz", "questions": [{"prompt": "What did the wooden sword mean?", "choices": ["The man was free", "The man had lost", "The man must train more"], "answer": 0, "explanation": "A gladiator who got a wooden sword did not have to fight anymore."}, {"prompt": "Why did Dio chew on leaves?", "choices": ["He was hungry", "To hide that he was laughing", "They were medicine"], "answer": 1, "explanation": "Laughing at the emperor could get him into big trouble."}]}
       ],
       "takeaway": "We know these stories because people who were alive then wrote them down."
@@ -179,7 +214,9 @@
     "senator": {"term": "senator", "definition": "A powerful man who helped to rule Rome.", "aliases": ["senators"]},
     "domitian": {"term": "Domitian", "definition": "The emperor who came after Titus. They were brothers.", "say": "duh-MISH-un"},
     "commodus": {"term": "Commodus", "definition": "An emperor who liked to fight as a gladiator.", "say": "KOM-uh-dus"},
-    "galen": {"term": "Galen", "definition": "A doctor who took care of gladiators and wrote many books.", "say": "GAY-len"}
+    "galen": {"term": "Galen", "definition": "A doctor who took care of gladiators and wrote many books.", "say": "GAY-len"},
+    "referee": {"term": "referee", "definition": "A person who makes sure that everyone follows the rules of a game or fight.", "aliases": ["referees"]},
+    "carpophorus": {"term": "Carpophorus", "definition": "A young man who was famous for fighting wild animals in the Colosseum.", "say": "kar-POFF-or-us"}
   },
   "credits": [
     {"file": "images/cover.jpg", "title": "Colosseum of Rome and Roman forum", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg"},
@@ -195,6 +232,9 @@
     {"file": "images/gladiators.svg", "title": "The net man and the chaser", "author": "Learning App (original)", "license": "CC0", "source": "original"},
     {"file": "images/then.svg", "title": "The Colosseum when it was new", "author": "Learning App (original)", "license": "CC0", "source": "original"},
     {"file": "images/now.svg", "title": "The Colosseum today", "author": "Learning App (original)", "license": "CC0", "source": "original"},
+    {"file": "images/elephant.jpg", "title": "Loading an elephant onto a ship, Villa Romana del Casale", "author": "Codex", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Chargement_%C3%A9l%C3%A9phant.jpg"},
+    {"file": "images/tiger.jpg", "title": "Tiger mosaic, Villa Romana del Casale", "author": "Robur.q", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "source": "https://commons.wikimedia.org/wiki/File:Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG"},
+    {"file": "images/amazon.jpg", "title": "Relief of a battle between Amazon and Achillia", "author": "TimeTravelRome", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "source": "https://commons.wikimedia.org/wiki/File:Relief_depicting_a_battle_scene_between_Amazon_and_Achillia_(51233583658).jpg"},
     {"file": "images/construction.jpg", "title": "Building the Colosseum", "author": "Owner-generated (ChatGPT)", "license": "owner", "source": "original"},
     {"file": "images/opening-day.jpg", "title": "The crowd on opening day", "author": "Owner-generated (ChatGPT)", "license": "owner", "source": "original"},
     {"file": "images/prize-balls.jpg", "title": "Catch a prize", "author": "Owner-generated (ChatGPT)", "license": "owner", "source": "original"},

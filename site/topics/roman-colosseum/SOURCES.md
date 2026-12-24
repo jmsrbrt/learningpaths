@@ -1,6 +1,6 @@
 # Sources: The Roman Colosseum
 
-Full topic, 8 chapters. It grew from a 4-chapter version; those four chapter ids are unchanged.
+Full topic, 10 chapters. It grew from a 4-chapter version; published chapter ids are never changed.
 
 ## Where the facts come from
 
@@ -20,6 +20,9 @@ Full topic, 8 chapters. It grew from a 4-chapter version; those four chapter ids
 - **[CO]** Wikipedia, Commodus: https://en.wikipedia.org/wiki/Commodus
 - **[GA]** Wikipedia, Galen: https://en.wikipedia.org/wiki/Galen
 - **[SP]** Wikipedia, Spartacus: https://en.wikipedia.org/wiki/Spartacus
+- **[V]** Wikipedia, Venatio: https://en.wikipedia.org/wiki/Venatio and Bestiarius: https://en.wikipedia.org/wiki/Bestiarius
+- **[M]** Wikipedia, Murmillo: https://en.wikipedia.org/wiki/Murmillo and Thraex: https://en.wikipedia.org/wiki/Thraex
+- **[VC]** Wikipedia, Villa Romana del Casale: https://en.wikipedia.org/wiki/Villa_Romana_del_Casale
 - **[F]** Wikipedia, American football field: https://en.wikipedia.org/wiki/American_football_field
 
 World History Encyclopedia, Smithsonian, Britannica, and the Khan Academy page could not be opened by the research tools. Many facts therefore rest on Wikipedia alone (marked [W] only). They are worth a spot check.
@@ -79,6 +82,22 @@ World History Encyclopedia, Smithsonian, Britannica, and the Khan Academy page c
 | The ostrich and the laurel leaves | D72 |
 | A rhino tossed a bear | WI, quoting Martial |
 | 418 kinds of plants listed in 1855; seeds may have come with animals | W |
+| Animals used: lions, leopards, elephants, ostriches, crocodiles; brought mainly from Africa and the Middle East | W, V |
+| Lions from North Africa and Syria; Caspian tigers | V, W |
+| Bears from Scotland | WI: Martial names a "Caledonian" bear. "Many places" is our wording |
+| Kneeling elephant, tame tiger that licked its trainer, hare in the lion's mouth, unwilling rhino | WI, quoting Martial. The text leaves out that the tiger killed a lion |
+| Morning School for animal fighters | W |
+| Carpophorus; women hunters | WI |
+| 9,000 animals died in the first games | WI, D. Suetonius and Eutropius say 5,000 |
+| Elephant and tiger mosaics, early 300s CE, Sicily (not made for the Colosseum) | VC |
+| Fans of big and small shields; Titus and Domitian took sides | WG |
+| Fish Man (murmillo, named for a sea fish) and Thracian | M |
+| Fighters on horseback | WG |
+| Signs, water sprinklers, left-handed fighters | WG |
+| Parade, trumpets, water organ, referees with staffs, rests | WG |
+| Animal costume band drawn at Pompeii | WG |
+| Amazon and Achillia fought to a draw; stone from Halicarnassus, now in Turkey | WG |
+| 2-3 fights a year, few past 10, one with 150, one who lived to 90 | WG |
 
 ## Where sources disagree
 
@@ -100,9 +119,11 @@ Gladiator and animal deaths are stated plainly, in one sentence each, with no de
 3. A Very Clever Building: doors, seats, awning (hotspots)
 4. A Day at the Games: what the crowd saw (cards)
 5. The Secret Under the Floor: tunnels and lifts (stats)
-6. Life of a Gladiator: food, training, equipment (hotspots)
-7. Famous Fights and Wild Animals: Priscus and Verus, Commodus
-8. Still Standing: what happened next (timeline, then-and-now slider)
+6. Animals From Far Away: the trip to Rome, tricks, hunters (cards)
+7. Life of a Gladiator: food, training, equipment (hotspots)
+8. The Crowd Goes Wild: fans, referees, music, women gladiators (cards)
+9. Famous Fights: Priscus and Verus, Commodus
+10. Still Standing: what happened next (timeline, then-and-now slider)
 
 ## Images
 
