@@ -36,7 +36,7 @@ Read `CLAUDE.md` first for ground rules. Then read as needed:
 ## Standards to hold
 
 - **Child-first UX.** Large type, large tap targets, generous spacing, no timers, no failure states that feel punishing, gentle motion only. Reading is the main activity; interactions support it.
-- **Reading support is a core feature, not an extra.** Tap any word to hear it. Marked glossary terms show a kid-friendly card, read aloud. Keep this working through every change.
+- **Reading support is a core feature, not an extra.** Tap any word to hear it. Reading whole sections aloud is a setting that is off by default, so children do the reading. Marked glossary terms show a kid-friendly card, read aloud. Keep this working through every change.
 - **Data-driven.** Components render from topic JSON. No topic-specific strings or logic in `site/engine/`.
 - **Reproducible.** A new topic should need zero engine edits. If a change makes topics harder to author, reconsider it.
 - **Small and boring.** No new tooling or dependencies unless the owner asks. If you believe one is needed, propose it in the PR description and wait.

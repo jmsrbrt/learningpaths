@@ -1,10 +1,11 @@
 import { el } from './dom.js';
-import { canSpeak, listVoices, onVoicesChanged, setSpeech, speak } from './speech.js';
+import { canSpeak, listVoices, onVoicesChanged, setSpeech, speak, stop } from './speech.js';
 import { load, save } from './storage.js';
 
 const OPTIONS = {
   textSize: { values: ['small', 'medium', 'large', 'huge'], fallback: 'medium' },
   theme: { values: ['warm', 'light'], fallback: 'warm' },
+  readAloud: { values: ['off', 'on'], fallback: 'off' }, // off, so children read for themselves
   speed: { values: ['slow', 'normal'], fallback: 'slow' },
 };
 
@@ -16,8 +17,9 @@ function read() {
   return { ...settings, voice: typeof saved.voice === 'string' ? saved.voice : '' };
 }
 
-function apply({ textSize, theme, speed, voice }) {
-  Object.assign(document.documentElement.dataset, { textSize, theme });
+function apply({ textSize, theme, readAloud, speed, voice }) {
+  Object.assign(document.documentElement.dataset, { textSize, theme, readAloud });
+  if (readAloud === 'off') stop();
   setSpeech({ speed, voice });
   const background = getComputedStyle(document.documentElement).getPropertyValue('--color-bg').trim();
   document.querySelector('meta[name="theme-color"]').content = background;

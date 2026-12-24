@@ -29,9 +29,17 @@ function splitSentences(text) {
   return [...new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text)];
 }
 
+// Reading whole sections is a setting. Single words and glossary cards always speak.
+const sectionsOn = () => document.documentElement.dataset.readAloud === 'on';
+
 // Read an element aloud, marking the current word. Voices that do not report
 // word positions get the whole sentence marked instead.
 export function readAloud(node, onEnd) {
+  if (!sectionsOn()) {
+    stop();
+    onEnd?.();
+    return;
+  }
   const range = document.createRange();
   range.setStart(node, 0);
   const words = [...node.querySelectorAll('.word')].map((word) => {
@@ -59,6 +67,7 @@ export function readAloud(node, onEnd) {
 }
 
 // A play/stop button that reads `node` aloud. Returns null when the device cannot speak.
+// CSS hides it while the "read whole sections" setting is off.
 export function listenButton(node) {
   if (!canSpeak) return null;
   const button = el('button', { class: 'listen', type: 'button', 'aria-label': 'Listen' });

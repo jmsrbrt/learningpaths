@@ -140,7 +140,7 @@ Both images should have the same aspect ratio and framing. Use only when a true 
 ```json
 { "type": "flipcards", "title": "Who was who?", "cards": [ { "front": "Emperor", "back": "The ruler of Rome." } ] }
 ```
-3-6 cards, short text (`back` under about 12 words). `title` is required. Tapping a card flips it and reads that side aloud. Glossary markup shows as plain text here, because the whole card is one button.
+3-6 cards, short text (`back` under about 12 words). `title` is required. Tapping a card flips it, so its words cannot be tapped to hear them: keep them easy to read. (The same goes for quiz choices.) If the reader turned on "Read whole sections aloud", the new side is read out. Glossary markup shows as plain text here, because the whole card is one button.
 
 ### `quiz`
 ```json

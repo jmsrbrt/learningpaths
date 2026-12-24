@@ -141,6 +141,10 @@
   touch-action: manipulation;
 }
 
+:root[data-read-aloud="off"] .listen {
+  display: none;
+}
+
 .listen::before {
   width: 1.125rem;
   height: 1.125rem;
