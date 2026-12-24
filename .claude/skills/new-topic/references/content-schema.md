@@ -25,7 +25,7 @@ This is the contract between topics and the engine. The source of truth is `scri
 
 Paths are relative to the topic folder. `id` equals the folder slug and never changes after publishing.
 
-`collection` (optional) groups topics into a learning path in the library. Before choosing one, list the `collection` values already used in `site/topics/*/topic.json` and reuse a matching one; create a new name only if none fits. `tags` (optional) are 1-4 lowercase words for filtering.
+`collection` (optional) groups topics into a learning path in the library. Before choosing one, list the `collection` values already used in `site/topics/*/topic.json` and reuse a matching one; create a new name only if none fits. `tags` (optional) are 1-4 lowercase words for filtering; reuse existing ones so the home page filter stays short. The home page shows the cover, `title`, and `subtitle`. Run `node scripts/build-index.mjs` after changing any of these or the chapter list; CI fails if the index is out of date.
 
 ## Chapter
 

@@ -37,6 +37,14 @@ export function loadProgress(topic) {
   };
 }
 
+// Where to start or carry on: the open chapter, else the first unfinished one, else the first.
+export function nextChapter(topic) {
+  const { done, last } = loadProgress(topic);
+  return topic.chapters.find(({ id }) => id === last && !done.includes(id))
+    ?? topic.chapters.find(({ id }) => !done.includes(id))
+    ?? topic.chapters[0];
+}
+
 export function saveProgress(topic, changes) {
   save(`progress:${topic.id}`, { ...loadProgress(topic), ...changes });
 }

@@ -1,0 +1,25 @@
+{
+  "topics": [
+    {
+      "id": "_demo",
+      "title": "Life at the Pond",
+      "subtitle": "A short story for trying out the app",
+      "cover": "topics/_demo/images/cover.svg",
+      "accent": "#2b6e4f",
+      "tags": [
+        "nature",
+        "animals"
+      ],
+      "chapters": [
+        {
+          "id": "still-water",
+          "title": "Still Water"
+        },
+        {
+          "id": "from-egg-to-frog",
+          "title": "From Egg to Frog"
+        }
+      ]
+    }
+  ]
+}

@@ -171,6 +171,14 @@ export function validateTopic(folder, slug) {
     }
   }
 
+  for (const field of ['subtitle', 'collection']) {
+    if (topic[field] !== undefined) needText(topic, field, 'topic');
+  }
+  if (topic.tags !== undefined && !(Array.isArray(topic.tags) && topic.tags.length <= 4
+    && topic.tags.every((tag) => isText(tag) && tag === tag.toLowerCase()))) {
+    errors.push('tags must be a list of up to 4 lowercase words');
+  }
+
   (Array.isArray(topic.credits) ? topic.credits : []).forEach((credit, i) => {
     for (const field of ['file', 'author', 'license', 'source']) needText(credit, field, `credits[${i}]`);
   });

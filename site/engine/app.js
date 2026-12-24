@@ -1,5 +1,6 @@
 import { closeCard } from './card.js';
 import { el } from './dom.js';
+import { libraryPage } from './library.js';
 import { chapterPage, topicPage } from './reader.js';
 import { initSettings } from './settings.js';
 import { stop } from './speech.js';
@@ -14,10 +15,6 @@ function setProgress(fraction) {
   const percent = Math.round(fraction * 100);
   bar.setAttribute('aria-valuenow', percent);
   bar.firstElementChild.style.width = `${percent}%`;
-}
-
-function homePage() {
-  return { node: document.getElementById('home').content.cloneNode(true) };
 }
 
 function errorPage() {
@@ -35,7 +32,7 @@ function errorPage() {
 // Routes: #/ (home), #/t/<slug> (topic), #/t/<slug>/<chapter>
 async function buildPage(signal) {
   const [section, slug, chapterId, ...rest] = location.hash.replace(/^#?\/?/, '').split('/');
-  if (!section) return homePage();
+  if (!section) return libraryPage(appTitle);
   if (section !== 't' || !/^[a-z0-9_][a-z0-9-]*$/.test(slug ?? '') || rest.length) {
     throw new Error(`Unknown route ${location.hash}`);
   }

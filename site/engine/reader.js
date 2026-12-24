@@ -1,6 +1,7 @@
 import { el } from './dom.js';
 import { renderBlock } from './registry.js';
-import { loadProgress, saveProgress } from './topic.js';
+import { save } from './storage.js';
+import { loadProgress, nextChapter, saveProgress } from './topic.js';
 
 const chapterHref = (topic, chapter) => `#/t/${topic.id}/${chapter.id}`;
 
@@ -10,9 +11,7 @@ export function topicPage({ topic, ctx }) {
   const { chapters } = topic;
   const { done, last } = loadProgress(topic);
   const finished = done.length === chapters.length;
-  const next = chapters.find((chapter) => chapter.id === last && !done.includes(last))
-    ?? chapters.find((chapter) => !done.includes(chapter.id))
-    ?? chapters[0];
+  const next = nextChapter(topic);
   const label = finished ? 'Read it again' : last ? 'Keep reading' : 'Start reading';
 
   const node = el('div', { class: 'topic' },
@@ -83,6 +82,7 @@ export function chapterPage({ topic, ctx }, chapterId, { signal, setProgress }) 
   function mounted() {
     let block = resumeAt;
     saveProgress(topic, { last: chapter.id, block });
+    save('recent', topic.id); // for "Keep reading" on the home page
 
     const update = () => {
       if (signal.aborted) return;
