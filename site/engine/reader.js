@@ -5,6 +5,18 @@ import { loadProgress, nextChapter, saveProgress } from './topic.js';
 
 const chapterHref = (topic, chapter) => `#/t/${topic.id}/${chapter.id}`;
 
+// Who made each picture. Open licenses ask for this, so it is written for grown-ups.
+function pictureCredits({ credits }) {
+  if (!Array.isArray(credits) || !credits.length) return null;
+  return el('details', { class: 'credits' },
+    el('summary', { text: 'Picture credits' }),
+    el('p', { text: 'Some pictures were resized or cropped.' }),
+    el('ul', {}, ...credits.map(({ file, title, author, license, licenseUrl, source }) => el('li', {
+      text: [`${title ?? file}, by ${author}`, license, licenseUrl, source !== 'original' && source]
+        .filter(Boolean).join('. '),
+    }))));
+}
+
 // Pages return { node, title, back, mounted?() }. `signal` aborts when the page is left.
 
 export function topicPage({ topic, ctx }) {
@@ -27,7 +39,8 @@ export function topicPage({ topic, ctx }) {
         el('span', { class: 'chapter-number', 'aria-hidden': 'true', text: isDone ? '✓' : i + 1 }),
         el('span', { text: chapter.title }),
         isDone && el('span', { class: 'visually-hidden', text: '(finished)' })));
-    })));
+    })),
+    pictureCredits(topic));
   ctx.enableWords(node);
   return { node, title: topic.title, back: { href: '#/', label: 'All stories' } };
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3973cdd0e93f",
+  "version": "601212afe039",
   "files": {
     "engine/app.js": "sha256-cfHwmVKqcO4YJU7zkrNmNf42dyQA7Ztw96kXYN4VtY8=",
     "engine/card.js": "sha256-HD8NCNHkXwsTs2MGvFohPof9Tyr16lJsZLOmMjdqtI8=",
@@ -17,13 +17,13 @@
     "engine/dom.js": "sha256-JT2JE6igziiOQKEjbss7+ChgYfxvBYwHA1+MNEiqNKk=",
     "engine/library.js": "sha256-jxpT8eMg8uOslnj86DS8drLLWOUfoh4HR21N86+yqeo=",
     "engine/offline.js": "sha256-pyIPBBoPztQcGB6jtgPmtZUqPcbrmVHZ3ph7B73HnGQ=",
-    "engine/reader.js": "sha256-NbyOOCU7Vtk+PvNOShaW7C0H5vkGCc7kP0f76UPhNmc=",
+    "engine/reader.js": "sha256-27KUkUOnQfzyeFlr0EzO9Vc+w8wSxBSbW9ebhHxC2a4=",
     "engine/registry.js": "sha256-w9WCdTop3H0L5y5XgQXm2uqAg8pxRK6YZhjJBvdrsO8=",
     "engine/settings.js": "sha256-HkeP8KTlMF2Nd3x1lKlZTJhXgA9aB3kPE7LsjXktjBw=",
     "engine/speech.js": "sha256-9vuL4lkJ1zqNdRoBnlJSB/nlevWSX4+npamWpt8ZhOg=",
     "engine/storage.js": "sha256-hFzCUKCno6FD1SGN01Dqh7YNeOSPV3kC58FiOMI8yLw=",
     "engine/styles/base.css": "sha256-W+I3eSKk7tDVoQJo/T7C0C6jYvj+/tQhfw+4m3ueX90=",
-    "engine/styles/components.css": "sha256-34O1QnMRMh5lxDDOftsnd1h6qG7m+ccgPAm/2y0ruF4=",
+    "engine/styles/components.css": "sha256-7NaphdRrl94mb2FJMNVCS9yMe8ESbjrs2rJ5jmQjAR0=",
     "engine/styles/tokens.css": "sha256-H2RN5NrjXyZ89ocxyB1+Z+XATTgw+yfiBFnOE4xU+OA=",
     "engine/topic.js": "sha256-Z0GxH6EUSixcGvRsP+ptQ7JN316QKKrXBOsRYP3kM/I=",
     "engine/words.js": "sha256-xoWRXGQbt95Wv+yZx5VZGftzOFfRQDbQmK3X4HNQRyY=",
