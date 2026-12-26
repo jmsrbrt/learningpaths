@@ -24,6 +24,16 @@ Checked December 26, 2026. Records, license rules, and season dates can change, 
 - **[MNC]** Minnesota DNR, checking ice: https://www.dnr.state.mn.us/safety/ice/check-ice-thickness.html
 - **[MNS]** Minnesota DNR, ice safety: https://www.dnr.state.mn.us/safety/ice/index.html
 - **[TW-...]** Travel Wisconsin (the state tourism office) lake guides: https://www.travelwisconsin.com/stories/ followed by the page name in the map table
+- **[MNP]** Minnesota DNR, northern pike through the ice: https://www.dnr.state.mn.us/gofishing/ice-fishing-northern-pike.html
+- **[MNPE]** Minnesota DNR, perch through the ice: https://www.dnr.state.mn.us/gofishing/ice-fishing-perch.html
+- **[NWS]** National Weather Service, wind chill: https://www.weather.gov/safety/cold-wind-chill-chart
+- **[NOAA]** NOAA Fisheries, catch and release: https://www.fisheries.noaa.gov/national/resources-fishing/catch-and-release-best-practices
+- **[KFW]** Keep Fish Wet, handling principles: https://www.keepfishwet.org/principles
+- **[NGS]** National Geographic, ice: https://education.nationalgeographic.org/resource/ice
+- **[WST]** Wikipedia, Lake stratification: https://en.wikipedia.org/wiki/Lake_stratification
+- **[WLL]** Wikipedia, Lateral line: https://en.wikipedia.org/wiki/Lateral_line
+- **[WWA]** Wikipedia, Walleye: https://en.wikipedia.org/wiki/Walleye
+- **[WYP]** Wikipedia, Yellow perch: https://en.wikipedia.org/wiki/Yellow_perch
 - **[WIF]** Wikipedia, Ice fishing: https://en.wikipedia.org/wiki/Ice_fishing
 - **[WLW]** Wikipedia, Lake Winnebago: https://en.wikipedia.org/wiki/Lake_Winnebago
 - **[WLO]** Wikipedia, Lake Onalaska: https://en.wikipedia.org/wiki/Lake_Onalaska
@@ -59,6 +69,23 @@ Checked December 26, 2026. Records, license rules, and season dates can change, 
 | 10,000 cars, plowed roads, bridged cracks; spearing banned 1915 to 1931 | WLW (Wikipedia alone) |
 | Shanties with beds, bathrooms, TV; Brainerd, Minnesota contest with over 15,000 people | WIF (Wikipedia alone) |
 | Olaus Magnus's book, 1555 | WOM, and the picture's own page |
+| Fresh water is heaviest at about 39 degrees, so colder water stays on top | WST (Wikipedia alone) |
+| Water spreads out as it freezes, so ice is lighter and floats | NGS |
+| Snow slows the growth of ice; old, partly thawed ice can be weak even at a foot thick | MNS |
+| Early morning and sunset are good times | MNL |
+| Fish feel movement with the lateral line | WLL (Wikipedia alone) |
+| Walleye eyes reflect light and see well in dim water | WWA (Wikipedia alone) |
+| Perch swim in schools of about 50 to 200 | WYP (Wikipedia alone) |
+| Hat, scarf, mittens warmer than gloves, three layers, wool socks, room for toes, sunscreen | MNK |
+| 0 degrees with a 15 mph wind feels like 19 below; skin can freeze in 30 minutes | NWS |
+| Clip-on weight finds the bottom, bobber stop sets the depth; loose line means bottom | MNB, MNPE |
+| Hole under 6 inches wide around kids | MNK |
+| Big jigging motions attract far fish, small ones tempt near fish, too much scares them | MNB |
+| Do not run to a flag; pike take a minnow sideways, then turn it; hand over hand; pliers; keep fingers out | MNP |
+| Snow maze, tic-tac-toe, coin flip for turns, pike patties | KID |
+| Wet hands protect slime; under 60 seconds out of water | KFW, NOAA |
+| About 9 percent of Lake Winnebago spearers succeed ("about one in ten") | SP |
+| Ojibwe people of northern Ontario were among the first to rely on ice fishing for food | WIF (Wikipedia alone) |
 
 ## Map spots
 
@@ -79,17 +106,23 @@ Checked December 26, 2026. Records, license rules, and season dates can change, 
 - Wikipedia also mentions a 240 pound Winnebago sturgeon that was tagged and released in 2012. It was not a harvest, so it is not in the record list and not in the story.
 - "As much as a can of soda" for 12 ounces is a rough comparison. A door is taken as 80 inches, a common size.
 - How a tip-up is built, ice picks worn at the neck, and choosing a small lake near home are common practice, not from one source.
+- Keeping the line tight, easing off when a fish pulls hard, and holding a released fish in the water are common practice, not from one source.
+- The perch in the ruler picture is drawn 9 inches long as a reading exercise. It is not a record.
 
 ## Outline
 
 1. **A Door in the Ice**: how it differs from summer fishing. Tap picture of the scene.
-2. **Life Under the Lid**: why fish do not freeze, and which fish to look for. Cards, depth bars.
-3. **Safe Ice First**: checking ice. Thickness bars, safety cards.
-4. **Start Small**: the least gear you need. Tap picture of the kit.
-5. **Your First Day on the Ice**: jigging and tip-ups. Tap picture of a tip-up.
-6. **The Wisconsin Ice Map**: seven spots to tap, four more on cards.
-7. **Winter Giants**: record fish. Size picture, numbers.
-8. **Frozen Fun Facts**: towns on ice, history. Timeline.
+2. **How a Lake Gets a Lid**: why ice forms on top. Tap picture of the layers, home experiment.
+3. **Life Under the Lid**: which fish to look for and how they sense food. Cards, walleye tap picture, depth bars.
+4. **Safe Ice First**: checking ice. Thickness bars, safety cards.
+5. **Start Small**: the least gear you need. Tap picture of the kit.
+6. **Dress Like an Onion**: layers and wind chill. Tap picture of the clothes, numbers.
+7. **Drill, Scoop, Drop**: making a hole and finding the bottom. Tap picture of four steps, depth puzzle.
+8. **Two Ways to Fish**: jigging and tip-ups. Tap picture of a tip-up.
+9. **Fish On!**: landing, handling, measuring, keeping or releasing. Cards, ruler to read.
+10. **The Wisconsin Ice Map**: seven spots to tap, four more on cards.
+11. **Winter Giants**: record fish. Size picture, numbers.
+12. **Frozen Fun Facts**: towns on ice, history. Timeline.
 
 ## Pictures
 
