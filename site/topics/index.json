@@ -1,48 +1,47 @@
 {
   "topics": [
     {
-      "id": "lobsters",
-      "title": "Lobsters",
-      "subtitle": "From the dark sea floor to the dinner plate",
-      "cover": "topics/lobsters/images/cover.jpg",
-      "accent": "#a33a22",
+      "id": "ice-fishing",
+      "title": "Ice Fishing",
+      "subtitle": "How to catch a fish through a frozen lake",
+      "cover": "topics/ice-fishing/images/cover.jpg",
+      "accent": "#1f6f94",
       "tags": [
-        "animals",
-        "food",
-        "history"
+        "nature",
+        "sports"
       ],
       "chapters": [
         {
-          "id": "meet-the-lobster",
-          "title": "Meet the Lobster"
+          "id": "a-door-in-the-ice",
+          "title": "A Door in the Ice"
         },
         {
-          "id": "growing-up-is-hard",
-          "title": "Growing Up Is Hard"
+          "id": "life-under-the-lid",
+          "title": "Life Under the Lid"
         },
         {
-          "id": "life-on-the-sea-floor",
-          "title": "Life on the Sea Floor"
+          "id": "safe-ice-first",
+          "title": "Safe Ice First"
         },
         {
-          "id": "dinner-long-ago",
-          "title": "Dinner Long Ago"
+          "id": "start-small",
+          "title": "Start Small"
         },
         {
-          "id": "from-cheap-to-fancy",
-          "title": "From Cheap to Fancy"
+          "id": "your-first-day",
+          "title": "Your First Day on the Ice"
         },
         {
-          "id": "a-day-on-a-lobster-boat",
-          "title": "A Day on a Lobster Boat"
+          "id": "wisconsin-ice-map",
+          "title": "The Wisconsin Ice Map"
         },
         {
-          "id": "catch-your-own",
-          "title": "Catch Your Own"
+          "id": "winter-giants",
+          "title": "Winter Giants"
         },
         {
-          "id": "in-the-kitchen",
-          "title": "In the Kitchen"
+          "id": "frozen-fun-facts",
+          "title": "Frozen Fun Facts"
         }
       ]
     },

@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-fishing",
+  "title": "Ice Fishing",
+  "subtitle": "How to catch a fish through a frozen lake",
+  "summary": "Learn how to start ice fishing with just a little gear. Look under the ice, explore a map of Wisconsin lakes, and meet a record fish as long as a door is tall.",
+  "cover": "images/cover.jpg",
+  "coverAlt": "A short fishing rod with a yellow reel stands beside a round hole in snowy ice.",
+  "accent": "#1f6f94",
+  "tags": [
+    "nature",
+    "sports"
+  ],
+  "readingLevel": {
+    "grade": 2,
+    "stretch": true
+  },
+  "chapters": [
+    {
+      "id": "a-door-in-the-ice",
+      "title": "A Door in the Ice",
+      "hook": "How do you catch a fish when the whole lake has a lid on it?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "In winter, a frozen lake can look empty. Snow covers it like a blanket. But fish are swimming right under your boots! To catch one, people cut a small hole in the ice and drop in a line. This is called [[ice-fishing]]."
+        },
+        {
+          "type": "heading",
+          "text": "What Is Different?"
+        },
+        {
+          "type": "text",
+          "body": "In summer, you [[cast]]. You swing a long rod and throw your line far out over the water. In winter, there is no need to throw, because you are already standing above the fish! Your line goes straight down, so your rod can be very short."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/under-ice.svg",
+          "alt": "A side view of a frozen lake. A person in a red coat sits on an orange bucket and holds a short rod over a hole. Under the ice are weeds, two small blue fish, and a long green fish.",
+          "caption": "Tap the dots to look above and below the ice.",
+          "spots": [
+            {
+              "x": 47,
+              "y": 13,
+              "label": "A Tiny Rod",
+              "body": "A long rod would push you far back from the hole. A short one lets you sit close and watch."
+            },
+            {
+              "x": 47,
+              "y": 43,
+              "label": "The Hole",
+              "body": "Many holes are 5 to 8 inches wide. A fish has to fit through it!"
+            },
+            {
+              "x": 80,
+              "y": 42,
+              "label": "The Ice",
+              "body": "The ice is your floor. It is also the roof of the fish’s world."
+            },
+            {
+              "x": 53,
+              "y": 76,
+              "label": "The Bait",
+              "body": "A bright little hook with a bug snack hangs near the fish. A small wiggle makes it look alive."
+            },
+            {
+              "x": 17,
+              "y": 68,
+              "label": "Green Weeds",
+              "body": "Small fish find food and places to hide in weeds. Big hungry fish know that too."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "body": "In summer, a boat can carry you to a new spot, but in winter you walk. Each new hole is like a new cast. If nothing bites after five or ten minutes, try a different hole."
+        },
+        {
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "A frozen lake is a quiet place. There are no waves and no boats. Fish get used to the hush, and a loud noise can scare them away. Good ice fishers tiptoe!"
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Why can an ice fishing rod be so short?",
+              "choices": [
+                "The fish are all tiny",
+                "You drop the line straight down",
+                "Long rods freeze and snap"
+              ],
+              "answer": 1,
+              "explanation": "You stand right above the fish, so there is no need to throw the line far."
+            },
+            {
+              "prompt": "What can you do if no fish bite?",
+              "choices": [
+                "Move to another hole",
+                "Stomp on the ice",
+                "Sing a loud song"
+              ],
+              "answer": 0,
+              "explanation": "A new hole is like a new cast. Loud noises can scare the fish."
+            }
+          ]
+        }
+      ],
+      "takeaway": "In ice fishing, you make a small hole and drop your line straight down."
+    },
+    {
+      "id": "life-under-the-lid",
+      "title": "Life Under the Lid",
+      "hook": "If a lake freezes, why don’t the fish freeze too?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Ice does something surprising. It floats! That is why a lake freezes from the top down. The ice then works like the lid on a lunch box, and it helps protect the water below from the freezing air."
+        },
+        {
+          "type": "text",
+          "body": "Even in very cold places, a deep lake does not freeze all the way to the bottom. Fish spend the whole winter in the water under the ice. They are [[cold-blooded]], so their bodies slow down when the water gets cold. They still get hungry, but they may not want to chase a fast snack."
+        },
+        {
+          "type": "image",
+          "src": "images/bluegill.jpg",
+          "alt": "A round, flat fish with a dark spot behind its eye, swimming in clear water.",
+          "caption": "A bluegill. Look for the dark spot near its gill. That is one way to know it."
+        },
+        {
+          "type": "heading",
+          "text": "Who Is Down There?"
+        },
+        {
+          "type": "flipcards",
+          "title": "Meet four winter fish",
+          "cards": [
+            {
+              "front": "Bluegill",
+              "back": "Small and round. It eats little bugs near weeds."
+            },
+            {
+              "front": "Yellow perch",
+              "back": "Gold with dark stripes. It can swim quite deep."
+            },
+            {
+              "front": "Walleye",
+              "back": "It has sharp teeth. It often bites when light is low."
+            },
+            {
+              "front": "Northern pike",
+              "back": "Long and toothy. It hunts in weeds all day."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "body": "The [[bluegill]] and the [[yellow-perch]] are the fish people catch most in a Wisconsin winter. The [[walleye]] and the [[northern-pike]] are bigger, and they hunt other fish. Each kind likes a different part of the lake, so it helps to know who you are looking for."
+        },
+        {
+          "type": "stats",
+          "title": "How deep should you try?",
+          "items": [
+            {
+              "value": "4 to 8 feet",
+              "label": "is a good depth for bluegill",
+              "note": "about"
+            },
+            {
+              "value": "35 feet",
+              "label": "is a good depth for perch",
+              "note": "about"
+            }
+          ],
+          "bars": {
+            "title": "Good depths to try",
+            "unit": "feet deep",
+            "items": [
+              {
+                "label": "Bluegill",
+                "value": 8
+              },
+              {
+                "label": "Northern pike",
+                "value": 12
+              },
+              {
+                "label": "Yellow perch",
+                "value": 35
+              }
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Where does ice form on a lake?",
+              "choices": [
+                "At the bottom",
+                "On the top",
+                "Only in the middle"
+              ],
+              "answer": 1,
+              "explanation": "Ice floats, so it makes a lid on top. The fish live in the water below."
+            },
+            {
+              "prompt": "Where would you look for a bluegill?",
+              "choices": [
+                "Near green weeds",
+                "On top of the snow",
+                "In very deep, empty water"
+              ],
+              "answer": 0,
+              "explanation": "Bluegills find food and hiding spots near weeds."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Ice floats on top, and fish keep living in the water below."
+    },
+    {
+      "id": "safe-ice-first",
+      "title": "Safe Ice First",
+      "hook": "What is the first thing a good ice fisher checks? It is not the fish!",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Before anyone starts fishing, someone must check the ice. This is a job for a grown-up who understands ice and has the right tools. Kids should **never** walk on a frozen lake alone, because no ice is ever 100 percent safe."
+        },
+        {
+          "type": "text",
+          "body": "The grown-up begins near the shore, makes a small hole, and measures the ice. Then they walk a little farther and measure again. They keep checking all the way out, because ice can be thick in one place and thin just a few steps away!"
+        },
+        {
+          "type": "stats",
+          "title": "How thick is thick enough?",
+          "items": [
+            {
+              "value": "4 inches",
+              "label": "of new, clear ice is the least you need to walk on",
+              "note": "at least"
+            },
+            {
+              "value": "Half",
+              "label": "as strong as clear ice is what white, snowy ice can be",
+              "note": "only about"
+            }
+          ],
+          "bars": {
+            "title": "Clear ice needed",
+            "unit": "inches",
+            "items": [
+              {
+                "label": "Walking",
+                "value": 4
+              },
+              {
+                "label": "Snowmobile",
+                "value": 5
+              },
+              {
+                "label": "Small car",
+                "value": 9
+              },
+              {
+                "label": "Heavy truck",
+                "value": 16
+              }
+            ]
+          }
+        },
+        {
+          "type": "heading",
+          "text": "Places to Stay Away From"
+        },
+        {
+          "type": "text",
+          "body": "Moving water makes weak ice, so stay away from streams, bridges, and springs. Ice can also be weaker close to the shore. The beginning and the end of winter are extra risky times. The people at a local [[bait]] shop can often tell you how the ice is doing."
+        },
+        {
+          "type": "flipcards",
+          "title": "Pack to stay safe",
+          "cards": [
+            {
+              "front": "Ice picks",
+              "back": "Two spikes that help a person climb out of a hole."
+            },
+            {
+              "front": "A buddy",
+              "back": "Never go alone. Two can help each other."
+            },
+            {
+              "front": "A phone",
+              "back": "Keep it dry and warm. Tell someone your plan."
+            },
+            {
+              "front": "Dry clothes",
+              "back": "Bring extra socks and mittens in a bag."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "careful",
+          "body": "Boom! Crack! A frozen lake can make loud noises. The ice is growing and shrinking as the temperature changes. A noise can’t tell you if the ice is safe or not, so keep on measuring."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Who should check the ice?",
+              "choices": [
+                "The smallest kid",
+                "A dog",
+                "A grown-up who knows ice"
+              ],
+              "answer": 2,
+              "explanation": "It takes tools and practice to check ice, so an expert grown-up does it."
+            },
+            {
+              "prompt": "Why check in more than one place?",
+              "choices": [
+                "Ice can be thick here and thin there",
+                "To make more snow",
+                "To wake up the fish"
+              ],
+              "answer": 0,
+              "explanation": "One lake can have both thick and thin ice, even a few steps apart."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Go with a grown-up who knows ice, and check it again and again."
+    },
+    {
+      "id": "start-small",
+      "title": "Start Small",
+      "hook": "Do you need a truck full of fancy gear? Nope! You may have half of it at home.",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Stores sell all kinds of ice fishing gear, and some of it costs a lot of money. The good news is that a beginner needs only a few simple things. Try the sport first, and then decide if you want to buy more."
+        },
+        {
+          "type": "image",
+          "src": "images/gear-on-ice.jpg",
+          "alt": "A blue folding chair, a tall red hand drill, a small grill, skis, and a bag of buns sit on a snowy, frozen lake.",
+          "caption": "This group brought a chair, a tall hand auger, and even a grill for lunch!"
+        },
+        {
+          "type": "hotspots",
+          "src": "images/starter-kit.svg",
+          "alt": "Six cards show things to pack. The top row has a bucket, a short rod, and a box of tiny hooks. The bottom row has a big spoon with holes, a hat with mittens, and two ice picks.",
+          "caption": "Tap each dot to pack your starter kit.",
+          "spots": [
+            {
+              "x": 6,
+              "y": 12,
+              "label": "A Bucket",
+              "body": "It carries your gear out. Then flip it over, and it is a chair!"
+            },
+            {
+              "x": 39,
+              "y": 12,
+              "label": "A Short Rod",
+              "body": "This is the main thing to buy. A small reel from a summer rod can work too."
+            },
+            {
+              "x": 71,
+              "y": 12,
+              "label": "Tiny Hooks and Bait",
+              "body": "A small box of [[jig|jigs]] and a cup of wax worms are enough for a first trip."
+            },
+            {
+              "x": 6,
+              "y": 61,
+              "label": "A Big Spoon With Holes",
+              "body": "Use it to scoop slush and ice bits out of the hole."
+            },
+            {
+              "x": 39,
+              "y": 61,
+              "label": "Warm Clothes",
+              "body": "Wear layers, a hat, and mittens. Boots that keep water out matter a lot."
+            },
+            {
+              "x": 71,
+              "y": 61,
+              "label": "Ice Picks",
+              "body": "Wear them around your neck. They are for safety, not for fishing."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Borrow the Big Stuff"
+        },
+        {
+          "type": "text",
+          "body": "The big thing you need is a way to make a hole. Most people use an [[auger]], which is a giant drill for ice. An auger can cost a lot, so go with a friend who already has one. You can also wait to buy a [[shanty]] or a fish finder."
+        },
+        {
+          "type": "text",
+          "body": "Some Wisconsin parks and nature offices lend fishing gear for free. A few even lend ice fishing poles. You can also make a [[jiggle-stick]] at home."
+        },
+        {
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "In Wisconsin, kids 15 and under can fish without a [[license]]. Grown-ups need one. But on Free Fishing Weekend in January, nobody does! It is the third full weekend of the month."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Which thing should a beginner borrow?",
+              "choices": [
+                "Mittens",
+                "An auger",
+                "A bucket"
+              ],
+              "answer": 1,
+              "explanation": "An auger costs more than the other things, so share one with a friend at first."
+            },
+            {
+              "prompt": "What can a bucket do on the ice?",
+              "choices": [
+                "Melt the snow",
+                "Call the fish",
+                "Carry gear and be a seat"
+              ],
+              "answer": 2,
+              "explanation": "One bucket does two jobs, so you have less to buy."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Use what you have, borrow the big things, and buy very little."
+    },
+    {
+      "id": "your-first-day",
+      "title": "Your First Day on the Ice",
+      "hook": "The ice is safe and the hole is ready. Now what?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "There are two good ways for a beginner to start. The first is called jigging. Put a wax worm on a tiny [[jig]] and let it sink until it is just above the bottom. Then gently lift the tip of your rod and let it drop again. Wiggle a little, and then wait."
+        },
+        {
+          "type": "text",
+          "body": "If the line twitches or suddenly goes loose, a fish may be nibbling! Lift the rod with a quick little tug, and then reel in slowly. A [[bluegill]] has a small mouth, so tiny hooks and thin line work best. If nothing happens, try fishing a little higher in the water."
+        },
+        {
+          "type": "heading",
+          "text": "Flag Up!"
+        },
+        {
+          "type": "text",
+          "body": "The second way is to use a [[tip-up]], which does the waiting for you! It sits over the hole and holds a line with a small fish as bait. Meanwhile, you can play tag, go skating, or sip hot cocoa. When a hungry fish pulls the line, a flag pops up, and everybody runs!"
+        },
+        {
+          "type": "hotspots",
+          "src": "images/tip-up.svg",
+          "alt": "A side view of a wooden tip-up over a hole in the ice. Its orange flag is up. Under the ice, a line runs from a spool to a small silver fish, and a long green pike is close by.",
+          "caption": "Tap the dots to see how a tip-up works.",
+          "spots": [
+            {
+              "x": 71,
+              "y": 10,
+              "label": "The Flag",
+              "body": "It stays bent down until a fish pulls. Then it springs up so you can see it from far away."
+            },
+            {
+              "x": 27,
+              "y": 40,
+              "label": "The Crossbar",
+              "body": "It lies across the hole so the tip-up can’t fall in."
+            },
+            {
+              "x": 43,
+              "y": 66,
+              "label": "The Spool",
+              "body": "The line is wound up here. It sits under the water, so it won’t freeze."
+            },
+            {
+              "x": 23,
+              "y": 85,
+              "label": "The Bait",
+              "body": "A small fish called a minnow swims on the hook. A few lakes do not allow minnows, so check first."
+            },
+            {
+              "x": 72,
+              "y": 71,
+              "label": "The Pike",
+              "body": "A [[northern-pike]] can bite at any time of day. That makes it a great fish for kids."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "think",
+          "body": "Two hours is plenty of time for a first trip, and it is fine to stop when you get cold. What game would you play while you wait for a flag?"
+        },
+        {
+          "type": "text",
+          "body": "When you catch one, be gentle with it. Wisconsin has rules about which fish you can keep and how many, so ask a grown-up to look them up. You can also slip your fish back into the water and let it swim home."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "What makes the flag pop up?",
+              "choices": [
+                "The wind",
+                "A fish pulls the line",
+                "The sun comes out"
+              ],
+              "answer": 1,
+              "explanation": "The fish turns the spool under the ice, and that sets the flag free."
+            },
+            {
+              "prompt": "Which bait is best for a bluegill?",
+              "choices": [
+                "A tiny jig with a wax worm",
+                "A whole sandwich",
+                "A very big fish"
+              ],
+              "answer": 0,
+              "explanation": "A bluegill has a small mouth, so it likes a small snack."
+            },
+            {
+              "prompt": "What is good about a tip-up?",
+              "choices": [
+                "It keeps you warm",
+                "It makes the ice thick",
+                "You can play while it fishes"
+              ],
+              "answer": 2,
+              "explanation": "The flag tells you when to run, so you don’t have to watch the hole."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Wiggle a jig for bluegills, or set a tip-up and run when the flag flies."
+    },
+    {
+      "id": "wisconsin-ice-map",
+      "title": "The Wisconsin Ice Map",
+      "hook": "Wisconsin has thousands of lakes. Which one would you pick?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "People travel from all over the country to go ice fishing in Wisconsin. Each lake has its own favorite fish and its own kind of fun. Travel guides and state fish experts have written about good spots. Seven of them are on this map."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/map.svg",
+          "alt": "A map of Wisconsin with Lake Superior at the top and Lake Michigan on the right side. Lakes and rivers are blue.",
+          "caption": "Tap a number to visit a frozen lake.",
+          "spots": [
+            {
+              "x": 34.3,
+              "y": 11.3,
+              "label": "Chequamegon Bay",
+              "body": "Say it like this: shuh-WAH-muh-gun. This bay is part of Lake Superior. Try for walleye near Ashland and Washburn. People catch [[whitefish]] here too."
+            },
+            {
+              "x": 53.2,
+              "y": 25,
+              "label": "Trout Lake and Arbor Vitae",
+              "body": "These lakes are near Minocqua, in the north woods. Trout Lake has whitefish and cisco. Big Arbor Vitae has perch."
+            },
+            {
+              "x": 27.6,
+              "y": 44.2,
+              "label": "Lake Wissota",
+              "body": "This lake is by Chippewa Falls. In winter, people set tip-ups for walleye here. The part called Little Lake Wissota is a favorite."
+            },
+            {
+              "x": 84.8,
+              "y": 44.7,
+              "label": "Green Bay and Sturgeon Bay",
+              "body": "This water is part of Lake Michigan. It is known for whitefish in winter. You may catch perch and walleye too. Go with a guide, because big ice can crack and move."
+            },
+            {
+              "x": 71.7,
+              "y": 62,
+              "label": "Lake Winnebago",
+              "body": "This is the biggest lake inside Wisconsin. Try for walleye, perch, and white bass. In February, people come here for giant [[sturgeon]]."
+            },
+            {
+              "x": 28.5,
+              "y": 63.7,
+              "label": "Lake Onalaska",
+              "body": "This wide lake is part of the Mississippi River. In winter, dozens of fishing tents pop up on it. Bluegill, crappie, and pike live here."
+            },
+            {
+              "x": 56.8,
+              "y": 79.9,
+              "label": "The Madison Lakes",
+              "body": "Lake Mendota and Lake Monona sit right beside the city. Look for bluegills near the weeds. You can see the city while you fish!"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "careful",
+          "body": "This map shows where people like to fish. It does **not** show where the ice is safe. Ice changes every day. Always ask a local bait shop before you go."
+        },
+        {
+          "type": "flipcards",
+          "title": "More lakes to look up",
+          "cards": [
+            {
+              "front": "Fox Lake",
+              "back": "Some call it one of the best ice fishing lakes."
+            },
+            {
+              "front": "Big Green Lake",
+              "back": "Lake trout swim in its very deep water."
+            },
+            {
+              "front": "Lake Puckaway",
+              "back": "Pike of 20 pounds or more live here."
+            },
+            {
+              "front": "Shawano Lake",
+              "back": "Crappies bite here all winter long."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "How to Choose"
+        },
+        {
+          "type": "text",
+          "body": "For your first trip, the best lake may be a small one that is close to home. Pick a place with a park nearby, so you do not have to walk very far. Look for other people who are fishing too. A group of ice houses can be a clue that the fish are close, and friendly neighbors may share a tip!"
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "What does the map *not* tell you?",
+              "choices": [
+                "The names of lakes",
+                "Which fish live there",
+                "If the ice is safe today"
+              ],
+              "answer": 2,
+              "explanation": "Ice changes all the time, so you must check it each time you go."
+            },
+            {
+              "prompt": "Which is the biggest lake inside Wisconsin?",
+              "choices": [
+                "Lake Winnebago",
+                "Lake Onalaska",
+                "Lake Wissota"
+              ],
+              "answer": 0,
+              "explanation": "Lake Winnebago is the biggest. Lakes Superior and Michigan are bigger, but other states share them."
+            },
+            {
+              "prompt": "What makes a good first lake?",
+              "choices": [
+                "It is far away",
+                "It is close, with a short walk",
+                "It has no people"
+              ],
+              "answer": 1,
+              "explanation": "A short trip is easy to do, and other people can share tips."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Wisconsin has great ice fishing from top to bottom, but check the ice first."
+    },
+    {
+      "id": "winter-giants",
+      "title": "Winter Giants",
+      "hook": "What if the fish under your hole was longer than your front door is tall?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "On February 13, 2010, someone brought up a huge fish from under the ice of Lake Winnebago. It was a lake [[sturgeon]]. It weighed 212 pounds and was 7 feet long! It is still the biggest sturgeon in Wisconsin’s record book."
+        },
+        {
+          "type": "image",
+          "src": "images/sturgeon-size.svg",
+          "alt": "A drawing that compares sizes. A door is 80 inches tall. A gray sturgeon is a bit longer than the door is tall. A bluegill is tiny next to it.",
+          "caption": "The record sturgeon, the record bluegill, and a door, all drawn to the same scale."
+        },
+        {
+          "type": "text",
+          "body": "Nobody caught it with a hook. On Lake Winnebago, people hunt sturgeon with a [[spear]]. They sit in a dark [[shanty]] and stare down through a big hole, and most of them go home without a fish. The season is short, and the state counts every sturgeon. When the limit is reached, everyone has to stop."
+        },
+        {
+          "type": "image",
+          "src": "images/sturgeon.jpg",
+          "alt": "Three big gray fish with pointed noses swim side by side over rocks in shallow water.",
+          "caption": "Lake sturgeon. In spring, they swim to shallow, rocky places to lay their eggs."
+        },
+        {
+          "type": "stats",
+          "title": "Records set in winter",
+          "items": [
+            {
+              "value": "212 pounds",
+              "label": "was the weight of the record sturgeon from Lake Winnebago",
+              "note": "over"
+            },
+            {
+              "value": "18 pounds",
+              "label": "was the weight of the record burbot from Lake Superior",
+              "note": "over"
+            },
+            {
+              "value": "5.5 ounces",
+              "label": "was the weight of the record smelt from Green Bay",
+              "note": "just"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Record Book Detectives"
+        },
+        {
+          "type": "text",
+          "body": "The state’s book lists a record [[burbot]] from February 2002. It lists a record smelt from February 2022, and a little fish called a creek chub from January 2018. Were they caught through the ice? The book does not say. But look at the months! What do you think?"
+        },
+        {
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "A record does not have to be huge. The record creek chub weighed just 12 ounces. That is about as much as a can of soda!"
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "How was the record sturgeon caught?",
+              "choices": [
+                "With a net",
+                "With a spear",
+                "With a tip-up"
+              ],
+              "answer": 1,
+              "explanation": "On Lake Winnebago, people use spears to catch sturgeon through the ice."
+            },
+            {
+              "prompt": "What clue hints that the burbot was caught in the cold?",
+              "choices": [
+                "It was caught in February",
+                "It was wearing a hat",
+                "It was very small"
+              ],
+              "answer": 0,
+              "explanation": "February is a cold month. It is a good clue, but it is not proof."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Wisconsin’s record sturgeon weighed over 212 pounds and came up through the ice."
+    },
+    {
+      "id": "frozen-fun-facts",
+      "title": "Frozen Fun Facts",
+      "hook": "Would you drive a car across a lake? In Wisconsin, thousands of people do!",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "In a cold winter, Lake Winnebago can turn into a town. As many as 10,000 cars may park on the ice! People plow roads across the lake, and they even put little bridges over the cracks."
+        },
+        {
+          "type": "image",
+          "src": "images/shanties.jpg",
+          "alt": "A blue shed and a yellow shed stand on wooden runners on a wide, snowy lake.",
+          "caption": "Shanties on Lake Winnebago. See the wooden runners? They let each one slide like a sled."
+        },
+        {
+          "type": "text",
+          "body": "Some shanties are just a tent. Others have beds, a bathroom, and a TV! In Minnesota, one contest draws more than 15,000 people. They all fish on the same frozen lake!"
+        },
+        {
+          "type": "heading",
+          "text": "A Very Old Idea"
+        },
+        {
+          "type": "image",
+          "src": "images/old-ice-fishing.jpg",
+          "alt": "An old black and white print. Two people pull a net full of fish from the ice while two riders on horses pull ropes.",
+          "caption": "This picture is from a book printed in 1555. Horses help pull a net out from under the ice."
+        },
+        {
+          "type": "timeline",
+          "title": "Fishing Through the Ice",
+          "events": [
+            {
+              "year": 1555,
+              "date": "1555",
+              "label": "Horses on the ice",
+              "body": "A book by Olaus Magnus shows people in northern Europe fishing under ice with a net."
+            },
+            {
+              "year": 1915,
+              "date": "1915",
+              "label": "No more spearing",
+              "body": "Wisconsin stops all sturgeon spearing. The ban lasts for more than 15 years."
+            },
+            {
+              "year": 1932,
+              "date": "1932",
+              "label": "Spearing comes back",
+              "body": "A new season opens on Lake Winnebago, with rules to protect the fish."
+            },
+            {
+              "year": 2010,
+              "date": "2010",
+              "label": "The giant",
+              "body": "The 212 pound record sturgeon comes up through the ice."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "Sturgeon have been around since the time of the dinosaurs. They have no teeth. They suck up food from the mud like a vacuum!"
+        },
+        {
+          "type": "text",
+          "body": "Now you know how to get started. Find a grown-up who understands ice, and pack a bucket, a short rod, and some hot cocoa. Then listen for the best words of the whole winter: *Flag up!*"
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Why do shanties have runners?",
+              "choices": [
+                "To scare fish",
+                "To slide over the snow",
+                "To melt the ice"
+              ],
+              "answer": 1,
+              "explanation": "Runners let people pull a shanty across the lake like a sled."
+            },
+            {
+              "prompt": "What do the horses do in the picture from 1555?",
+              "choices": [
+                "Help pull a net",
+                "Eat the fish",
+                "Race on the ice"
+              ],
+              "answer": 0,
+              "explanation": "The riders and horses pull the net out from under the ice."
+            }
+          ]
+        }
+      ],
+      "takeaway": "People have fished through ice for hundreds of years, and it is still a party."
+    }
+  ],
+  "glossary": {
+    "ice-fishing": {
+      "term": "ice fishing",
+      "definition": "Catching fish through a hole in the ice on a frozen lake."
+    },
+    "cast": {
+      "term": "cast",
+      "definition": "To swing a rod so the line flies out over the water.",
+      "aliases": [
+        "casts",
+        "casting"
+      ]
+    },
+    "cold-blooded": {
+      "term": "cold-blooded",
+      "definition": "Having a body that gets as warm or as cold as the water or air around it."
+    },
+    "bluegill": {
+      "term": "bluegill",
+      "definition": "A small, round fish with a dark spot by its gill. It is a great first fish to catch.",
+      "aliases": [
+        "bluegills"
+      ]
+    },
+    "yellow-perch": {
+      "term": "yellow perch",
+      "definition": "A gold fish with dark stripes down its sides.",
+      "aliases": [
+        "perch"
+      ]
+    },
+    "walleye": {
+      "term": "walleye",
+      "definition": "A fish with big, shiny eyes that help it see when it is dark.",
+      "say": "WALL-eye",
+      "aliases": [
+        "walleyes"
+      ]
+    },
+    "northern-pike": {
+      "term": "northern pike",
+      "definition": "A long green fish with lots of sharp teeth.",
+      "aliases": [
+        "pike"
+      ]
+    },
+    "bait": {
+      "term": "bait",
+      "definition": "Food on a hook that makes a fish want to bite."
+    },
+    "jig": {
+      "term": "jig",
+      "definition": "A tiny hook with a bright, heavy bead on it. To jig is to wiggle it up and down.",
+      "aliases": [
+        "jigs",
+        "jigging"
+      ]
+    },
+    "auger": {
+      "term": "auger",
+      "definition": "A big drill that makes a round hole in ice.",
+      "say": "AW-ger",
+      "aliases": [
+        "augers"
+      ]
+    },
+    "shanty": {
+      "term": "shanty",
+      "definition": "A little hut on the ice that keeps out the wind.",
+      "aliases": [
+        "shanties"
+      ]
+    },
+    "jiggle-stick": {
+      "term": "jiggle stick",
+      "definition": "A very short, simple fishing pole. You move it by hand to make the bait dance."
+    },
+    "license": {
+      "term": "license",
+      "definition": "A paper or card that says you are allowed to do something.",
+      "aliases": [
+        "licenses"
+      ]
+    },
+    "tip-up": {
+      "term": "tip-up",
+      "definition": "A tool that sits over a hole and pops up a flag when a fish pulls the line.",
+      "aliases": [
+        "tip-ups"
+      ]
+    },
+    "whitefish": {
+      "term": "whitefish",
+      "definition": "A silver fish that lives in cold, deep lakes."
+    },
+    "sturgeon": {
+      "term": "sturgeon",
+      "definition": "A huge, very old kind of fish with bony bumps on its body. It can live for more than 50 years.",
+      "say": "STUR-jun"
+    },
+    "spear": {
+      "term": "spear",
+      "definition": "A long pole with sharp points at the end.",
+      "aliases": [
+        "spears",
+        "spearing"
+      ]
+    },
+    "burbot": {
+      "term": "burbot",
+      "definition": "A long, slippery fish that likes cold, deep water.",
+      "say": "BUR-but"
+    }
+  },
+  "credits": [
+    {
+      "file": "images/cover.jpg",
+      "title": "Ice fishing at Kenai Refuge (rod and hole)",
+      "author": "Lisa Hupp, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ice_fishing_at_Kenai_Refuge_(51080298906).jpg"
+    },
+    {
+      "file": "images/gear-on-ice.jpg",
+      "title": "Ice fishing at Kenai Refuge (gear)",
+      "author": "Lisa Hupp, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ice_fishing_at_Kenai_Refuge_(51011115670).jpg"
+    },
+    {
+      "file": "images/bluegill.jpg",
+      "title": "Bluegill",
+      "author": "Scott Harden",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bluegill_(fish).jpg"
+    },
+    {
+      "file": "images/sturgeon.jpg",
+      "title": "Lake sturgeon",
+      "author": "Eric Engbretson, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakesturgeon_public_U.S.Fish%26Wildlife.jpg"
+    },
+    {
+      "file": "images/shanties.jpg",
+      "title": "Ice shanties for sturgeon spearing, Lake Winnebago",
+      "author": "Royal Broil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:IceShantiesForSturgeonSpearingLakeWinnebago.jpg"
+    },
+    {
+      "file": "images/old-ice-fishing.jpg",
+      "title": "On ice fishing, from a book printed in 1555",
+      "author": "Olaus Magnus",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_ice_fishing.jpg"
+    },
+    {
+      "file": "images/under-ice.svg",
+      "title": "Under the ice",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/starter-kit.svg",
+      "title": "Starter kit",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/tip-up.svg",
+      "title": "How a tip-up works",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/map.svg",
+      "title": "Wisconsin ice fishing map (outlines from Natural Earth, public domain)",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/sturgeon-size.svg",
+      "title": "How big is a record sturgeon?",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    }
+  ]
+}

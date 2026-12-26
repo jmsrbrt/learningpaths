@@ -9,13 +9,13 @@ import { BLOCKS, validateTopic } from './validate-topic.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = (path) => readFileSync(join(root, path), 'utf8');
-const demo = read('site/topics/_demo/topic.json');
+const demo = read('scripts/fixtures/_demo/topic.json');
 const scratch = mkdtempSync(join(tmpdir(), 'validator-'));
 const failures = [];
 
 function run({ change, files = {}, noSources }, i) {
   const folder = join(scratch, String(i), 'sample');
-  cpSync(join(root, 'site/topics/_demo'), folder, { recursive: true });
+  cpSync(join(root, 'scripts/fixtures/_demo'), folder, { recursive: true });
   const topic = { ...JSON.parse(demo), id: 'sample' };
   change?.(topic);
   writeFileSync(join(folder, 'topic.json'), JSON.stringify(topic));

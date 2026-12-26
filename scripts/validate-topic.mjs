@@ -226,7 +226,7 @@ export function validateTopic(folder, slug) {
   onlyFields(topic, FIELDS.topic, 'topic');
   if (topic.schemaVersion !== 1) errors.push('schemaVersion must be 1');
   if (topic.id !== slug) errors.push(`id "${topic.id}" must match the folder name`);
-  if (slug !== '_demo' && !ID.test(slug)) errors.push('folder name must be lowercase-hyphenated');
+  if (!ID.test(slug)) errors.push('folder name must be lowercase-hyphenated');
   for (const field of ['title', 'summary', 'cover', 'coverAlt']) needText(topic, field, 'topic');
   checkImage(topic.cover, 'cover');
   if (topic.accent !== undefined) {
@@ -355,16 +355,15 @@ export function validateTopic(folder, slug) {
       const seen = [term, ...aliases].some((name) => all.includes(` ${name.toLowerCase()} `));
       if (!marked.has(key) && !seen) warnings.push(`glossary "${key}" is never used`);
     }
-    const chapters = topic.chapters.map((chapter) => checkWriting(chapter, glossary, slug === '_demo', warnings));
-    if (slug !== '_demo' && !existsSync(join(folder, 'SOURCES.md'))) errors.push('missing SOURCES.md');
+    const chapters = topic.chapters.map((chapter) => checkWriting(chapter, glossary, warnings));
+    if (!existsSync(join(folder, 'SOURCES.md'))) errors.push('missing SOURCES.md');
     result.stats = { chapters, words: chapters.reduce((sum, { words }) => sum + words, 0), images: images.length, bytes };
   }
   return result;
 }
 
-// Reading level and shape of one chapter. The demo only shows what the blocks do, so it is
-// measured but not judged on either.
-function checkWriting({ id, hook, blocks, takeaway }, glossary, isDemo, warnings) {
+// Reading level and shape of one chapter.
+function checkWriting({ id, hook, blocks, takeaway }, glossary, warnings) {
   const where = `chapter ${id}`;
   const warn = (text) => warnings.push(`${where}: ${text}`);
   const limits = { ...CONFIG.readability, ...CONFIG.chapter };
@@ -372,7 +371,7 @@ function checkWriting({ id, hook, blocks, takeaway }, glossary, isDemo, warnings
   const prose = [hook, ...blocks.filter(({ type }) => type === 'text' || type === 'callout').map(({ body }) => body), takeaway]
     .filter(Boolean);
   const { words, grade } = measure(prose, glossary);
-  if (!isDemo && (grade < limits.minGrade || grade > limits.maxGrade)) {
+  if (grade < limits.minGrade || grade > limits.maxGrade) {
     warn(`reading level is about grade ${grade.toFixed(1)} (aim for ${limits.minGrade}-${limits.maxGrade})`);
   }
   const everything = stringsIn({ hook, blocks, takeaway }).map(({ text }) => text);
@@ -381,20 +380,18 @@ function checkWriting({ id, hook, blocks, takeaway }, glossary, isDemo, warnings
       warn(`${sentence.words.length}-word sentence: "${sentence.text.slice(0, 60)}..."`);
     }
   }
-  if (!isDemo) {
-    const count = (type) => blocks.filter((block) => block.type === type).length;
-    if (blocks.length < limits.minBlocks || blocks.length > limits.maxBlocks) {
-      warn(`${blocks.length} blocks (aim for ${limits.minBlocks}-${limits.maxBlocks})`);
-    }
-    if (words < limits.minWords || words > limits.maxWords) {
-      warn(`${words} words of text (aim for ${limits.minWords}-${limits.maxWords})`);
-    }
-    if (count('callout') > limits.maxCallouts) warn(`more than ${limits.maxCallouts} callouts`);
-    if (count('quiz') > limits.maxQuizzes) warn(`more than ${limits.maxQuizzes} quiz`);
-    blocks.forEach(({ type }, i) => {
-      if (INTERACTIVE.includes(type) && blocks[i + 1]?.type === type) warn(`two ${type} blocks in a row`);
-    });
+  const count = (type) => blocks.filter((block) => block.type === type).length;
+  if (blocks.length < limits.minBlocks || blocks.length > limits.maxBlocks) {
+    warn(`${blocks.length} blocks (aim for ${limits.minBlocks}-${limits.maxBlocks})`);
   }
+  if (words < limits.minWords || words > limits.maxWords) {
+    warn(`${words} words of text (aim for ${limits.minWords}-${limits.maxWords})`);
+  }
+  if (count('callout') > limits.maxCallouts) warn(`more than ${limits.maxCallouts} callouts`);
+  if (count('quiz') > limits.maxQuizzes) warn(`more than ${limits.maxQuizzes} quiz`);
+  blocks.forEach(({ type }, i) => {
+    if (INTERACTIVE.includes(type) && blocks[i + 1]?.type === type) warn(`two ${type} blocks in a row`);
+  });
   const hardest = blocks.filter(({ type }) => type === 'text')
     .map(({ body }) => ({ body, grade: measure([body], glossary).grade }))
     .sort((a, b) => b.grade - a.grade)[0];
