@@ -1,6 +1,51 @@
 {
   "topics": [
     {
+      "id": "ice-fishing",
+      "title": "Ice Fishing",
+      "subtitle": "How to catch a fish through a frozen lake",
+      "cover": "topics/ice-fishing/images/cover.jpg",
+      "accent": "#1f6f94",
+      "tags": [
+        "nature",
+        "sports"
+      ],
+      "chapters": [
+        {
+          "id": "a-door-in-the-ice",
+          "title": "A Door in the Ice"
+        },
+        {
+          "id": "life-under-the-lid",
+          "title": "Life Under the Lid"
+        },
+        {
+          "id": "safe-ice-first",
+          "title": "Safe Ice First"
+        },
+        {
+          "id": "start-small",
+          "title": "Start Small"
+        },
+        {
+          "id": "your-first-day",
+          "title": "Your First Day on the Ice"
+        },
+        {
+          "id": "wisconsin-ice-map",
+          "title": "The Wisconsin Ice Map"
+        },
+        {
+          "id": "winter-giants",
+          "title": "Winter Giants"
+        },
+        {
+          "id": "frozen-fun-facts",
+          "title": "Frozen Fun Facts"
+        }
+      ]
+    },
+    {
       "id": "roman-colosseum",
       "title": "The Roman Colosseum",
       "subtitle": "The giant arena that still stands",
