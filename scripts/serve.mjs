@@ -4,6 +4,7 @@
 // --offline turns on the service worker, on port 8081. It is off otherwise, because
 // it would keep showing saved files instead of your latest edits. The separate port
 // keeps the saved files away from the normal preview.
+// The demo topic is not published, but the preview shows it at #/t/_demo.
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
@@ -13,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
 const ROOT = resolve(fileURLToPath(new URL('../site', import.meta.url)));
+const DEMO = resolve(fileURLToPath(new URL('./fixtures/_demo', import.meta.url)));
+const DEMO_PATH = 'topics/_demo/';
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -64,8 +67,10 @@ async function handle(req, res) {
 
   if (path === `${base}sw.js` && !values.offline) return send(res, 404, 'Offline support is off. Use --offline');
 
-  let file = resolve(ROOT, `./${path.slice(base.length)}`);
-  if (file !== ROOT && !file.startsWith(ROOT + sep)) return send(res, 403, 'Forbidden');
+  const local = path.slice(base.length);
+  const [folder, name] = local.startsWith(DEMO_PATH) ? [DEMO, local.slice(DEMO_PATH.length)] : [ROOT, local];
+  let file = resolve(folder, `./${name}`);
+  if (file !== folder && !file.startsWith(folder + sep)) return send(res, 403, 'Forbidden');
 
   let info = await stat(file).catch(() => null);
   if (info?.isDirectory()) {
