@@ -18,10 +18,8 @@ const slugs = readdirSync(topicsDir, { withFileTypes: true })
   .filter((entry) => entry.isDirectory() && existsSync(join(topicsDir, entry.name, 'topic.json')))
   .map((entry) => entry.name)
   .sort();
-// The demo is only listed until there is a real topic.
-const real = slugs.filter((slug) => slug !== '_demo');
 
-const listed = (real.length ? real : slugs).map((slug) => (
+const listed = slugs.map((slug) => (
   { slug, topic: JSON.parse(readFileSync(join(topicsDir, slug, 'topic.json'), 'utf8')) }));
 
 const topics = listed.map(({ slug, topic }) => {

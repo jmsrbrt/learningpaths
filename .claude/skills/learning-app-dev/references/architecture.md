@@ -15,6 +15,9 @@ scripts/
   validate.config.json     # limits for sizes, reading level, and chapter shape
   readability.mjs          # reading-grade estimate
   test-validator.mjs       # checks the validator against scripts/fixtures/
+  fixtures/
+    cases.mjs              # ways to break the demo that must be caught
+    _demo/                 # small topic exercising every block type; not published
   build-index.mjs          # writes site/topics/index.json, site/precache.json, and the VERSION line in site/sw.js
   serve.mjs                # static server with LAN access for phone testing
 site/                      # everything here is published
@@ -41,7 +44,6 @@ site/                      # everything here is published
     styles/                # tokens.css, base.css, components.css
   topics/
     index.json             # generated list of topics for the library
-    _demo/                 # small topic exercising every block type
     <slug>/
       topic.json
       images/
@@ -90,7 +92,7 @@ site/                      # everything here is published
 - `manifest.webmanifest`: name, short_name, start_url `./`, scope `./`, display `standalone`, theme/background colors, icons (192, 512, maskable, apple-touch-icon 180).
 - `sw.js`: precache the shell plus everything in `precache.json`; cache-first for same-origin GETs with network fallback; versioned cache name `learning-app-<VERSION>`. `build-index.mjs` derives `VERSION` from the checksums in `precache.json` and writes it into `sw.js`, because browsers only notice an update when `sw.js` itself changes. Never edit it by hand. Each download is checked against its checksum, and unchanged files are copied from the old cache. Old caches are deleted on activate, but only ones starting with `learning-app-`: other sites on the same `github.io` address share the storage.
 - `serve.mjs` refuses `sw.js` unless run with `--offline` (port 8081), so the normal preview always shows the latest edits. Service workers need HTTPS or `localhost`, so a phone on the LAN preview never gets offline support; test that on the published site.
-- `build-index.mjs` must exclude `SOURCES.md`, `IMAGE-PROMPTS.md`, `_demo` (listed only while there are no other topics), and anything not referenced by a topic.
+- `build-index.mjs` must exclude `SOURCES.md`, `IMAGE-PROMPTS.md`, and anything not referenced by a topic.
 
 ## Validation (`scripts/validate.mjs`)
 
@@ -104,17 +106,17 @@ site/                      # everything here is published
 - An image over 500 KB, a topic over 8 MB, the site over 40 MB, an SVG with scripts, web references, or no `viewBox`.
 - Glossary terms used but not defined, broken `[[...]]` or `*` markup, HTML in text.
 - Quiz `answer` out of range, timeline out of order or disagreeing about BCE, hotspots outside 0-100.
-- No `SOURCES.md` (except the demo).
+- No `SOURCES.md`.
 
 **Warnings (reported, do not fail):**
 
 - Placeholder images still waiting for the real one, images over 200 KB, unused images, unused glossary entries.
 - A chapter outside grade 1.5-4.5, or a sentence over 25 words. Glossary terms and names count as two syllables at most, since the app helps with those.
-- Chapter shape: 4-10 blocks, 150-300 words (hook, text, callouts, and takeaway), at most 2 callouts and 1 quiz, no two interactive blocks of one type in a row. The demo is not judged on level or shape.
+- Chapter shape: 4-10 blocks, 150-300 words (hook, text, callouts, and takeaway), at most 2 callouts and 1 quiz, no two interactive blocks of one type in a row.
 
 It also prints chapters, words, images, size, and the hardest text block of each chapter.
 
-`test-validator.mjs` breaks a copy of the demo in each way listed in `scripts/fixtures/cases.mjs` and checks that it is caught. It also checks that every block type appears in the validator, registry, demo, and docs. Add a case with every new rule.
+The demo topic lives in `scripts/fixtures/_demo/`, outside the published site. `serve.mjs` shows it at `#/t/_demo`. `test-validator.mjs` breaks a copy of it in each way listed in `scripts/fixtures/cases.mjs` and checks that it is caught. It also checks that every block type appears in the validator, registry, demo, and docs. Add a case with every new rule.
 
 ## CI
 

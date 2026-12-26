@@ -44,7 +44,7 @@ Read `CLAUDE.md` first for ground rules. Then read as needed:
 
 ## Handling common request types
 
-- **New component/block type:** add renderer in `site/engine/components/`, register in the block registry, add schema entry, add a sample in the demo topic (`site/topics/_demo/`), update validator and the `new-topic` schema reference, add authoring guidance there (when to use it, limits, example).
+- **New component/block type:** add renderer in `site/engine/components/`, register in the block registry, add schema entry, add a sample in the demo topic (`scripts/fixtures/_demo/`; not published, preview it with `serve.mjs` at `#/t/_demo`), update validator and the `new-topic` schema reference, add authoring guidance there (when to use it, limits, example).
 - **Style or layout change:** change CSS variables/tokens first; avoid one-off overrides. Check at 320, 390, and 768px widths and in landscape.
 - **Behavior bug:** reproduce first (write the steps in the PR), fix, and add a validator check or demo-topic case if it can recur.
 - **Tooling or workflow change:** update `CLAUDE.md` and keep the quick commands accurate.
