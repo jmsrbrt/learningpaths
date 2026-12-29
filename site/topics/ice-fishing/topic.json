@@ -3,7 +3,7 @@
   "id": "ice-fishing",
   "title": "Ice Fishing",
   "subtitle": "How to catch a fish through a frozen lake",
-  "summary": "Learn how to start ice fishing with just a little gear. Look under the ice, explore a map of Wisconsin lakes, and meet a record fish as long as a door is tall.",
+  "summary": "Learn how to ice fish, step by step. Find out why lakes freeze from the top, drill a hole, find the bottom, and land a fish. Then explore a map of Wisconsin lakes and meet a giant.",
   "cover": "images/cover.jpg",
   "coverAlt": "A short fishing rod with a yellow reel stands beside a round hole in snowy ice.",
   "accent": "#1f6f94",
@@ -23,7 +23,7 @@
       "blocks": [
         {
           "type": "text",
-          "body": "In winter, a frozen lake can look empty. Snow covers it like a blanket. But fish are swimming right under your boots! To catch one, people cut a small hole in the ice and drop in a line. This is called [[ice-fishing]]."
+          "body": "In winter, a frozen lake can look empty. Snow covers it like a blanket, and nothing seems to move. But fish are swimming right under your boots! To catch one, people cut a small hole in the ice and drop in a line. This is called [[ice-fishing]]."
         },
         {
           "type": "heading",
@@ -73,7 +73,11 @@
         },
         {
           "type": "text",
-          "body": "In summer, a boat can carry you to a new spot, but in winter you walk. Each new hole is like a new cast. If nothing bites after five or ten minutes, try a different hole."
+          "body": "In summer, a boat can carry you to a new spot, but in winter you walk. Each new hole is like a new cast. If nothing bites after five or ten minutes, pick up your bucket and try a different hole. Moving around is not giving up. It is how good ice fishers search the lake!"
+        },
+        {
+          "type": "text",
+          "body": "The best times to search are often early in the morning and near sunset. That is when many fish swim around looking for food. So an ice fisher might eat breakfast in the dark, just to be ready when the sun comes up."
         },
         {
           "type": "callout",
@@ -109,27 +113,121 @@
       "takeaway": "In ice fishing, you make a small hole and drop your line straight down."
     },
     {
-      "id": "life-under-the-lid",
-      "title": "Life Under the Lid",
-      "hook": "If a lake freezes, why don’t the fish freeze too?",
+      "id": "how-a-lake-gets-a-lid",
+      "title": "How a Lake Gets a Lid",
+      "hook": "Why does a lake freeze at the top and not at the bottom?",
       "blocks": [
         {
           "type": "text",
-          "body": "Ice does something surprising. It floats! That is why a lake freezes from the top down. The ice then works like the lid on a lunch box, and it helps protect the water below from the freezing air."
+          "body": "Water has a strange secret. As the weather turns colder in fall, the water at the top of the lake cools down. Cool water is heavier than warm water, so it sinks to the bottom. But when water gets *very* cold, it does the opposite. It begins to spread out, and that makes it lighter!"
         },
         {
           "type": "text",
-          "body": "Even in very cold places, a deep lake does not freeze all the way to the bottom. Fish spend the whole winter in the water under the ice. They are [[cold-blooded]], so their bodies slow down when the water gets cold. They still get hungry, but they may not want to chase a fast snack."
+          "body": "The switch happens at a [[temperature]] of about 39 degrees. Water that is even colder than that stays near the [[surface]], where the winter air keeps on chilling it. When it reaches 32 degrees, it [[freeze|freezes]]. Ice is lighter than water, so it floats, and the lake gets a lid."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/lake-layers.svg",
+          "alt": "A slice through a frozen lake. From top to bottom there is white snow, cloudy ice, clear ice, light blue water, and dark blue water. Two fish rest near the bottom. Tags show 32 degrees near the ice and 39 degrees near the bottom.",
+          "caption": "Tap the dots to travel down through the lake.",
+          "spots": [
+            {
+              "x": 12,
+              "y": 21,
+              "label": "Snow Blanket",
+              "body": "Snow keeps the cold air away from the ice. That sounds nice, but it makes the ice grow more slowly."
+            },
+            {
+              "x": 38,
+              "y": 33,
+              "label": "White Ice",
+              "body": "This forms when snow melts and freezes again. It is only about half as strong as clear ice."
+            },
+            {
+              "x": 62,
+              "y": 43,
+              "label": "Clear Ice",
+              "body": "New, clear ice is the strongest kind. It can look dark, because you see the deep water through it."
+            },
+            {
+              "x": 30,
+              "y": 60,
+              "label": "Coldest Water",
+              "body": "The water touching the ice is about 32 degrees. It is almost ready to freeze."
+            },
+            {
+              "x": 70,
+              "y": 84,
+              "label": "Warmest Water",
+              "body": "In many deep lakes, the bottom stays near 39 degrees. That is chilly for you, but fine for a fish!"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "A Lid That Helps"
+        },
+        {
+          "type": "text",
+          "body": "Once the lid is on, it works a bit like the lid on a lunch box. It blocks the wind and helps [[protect]] the water below from the freezing air. The ice still grows thicker from underneath, but the thicker it gets, the more slowly it grows. That is why a deep lake does not freeze all the way to the bottom."
+        },
+        {
+          "type": "callout",
+          "kind": "think",
+          "body": "Try this at home! Drop an ice cube into a glass of water. Does it sink or float? How is the glass like a lake in winter?"
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Why does ice stay on top of a lake?",
+              "choices": [
+                "The wind holds it up",
+                "Ice is lighter than water",
+                "Fish push it up"
+              ],
+              "answer": 1,
+              "explanation": "Water spreads out when it freezes. That makes ice lighter, so it floats."
+            },
+            {
+              "prompt": "You want to find the warmest water in a deep, frozen lake. Where do you look?",
+              "choices": [
+                "Just under the ice",
+                "In the snow",
+                "Near the bottom"
+              ],
+              "answer": 2,
+              "explanation": "Water at about 39 degrees is the heaviest, so it sinks to the bottom."
+            },
+            {
+              "prompt": "What does a snow blanket do to the ice?",
+              "choices": [
+                "It makes the ice grow slowly",
+                "It makes the ice stronger",
+                "It turns the ice blue"
+              ],
+              "answer": 0,
+              "explanation": "Snow keeps the cold air away, so the ice below it grows more slowly."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Ice floats, so a lake freezes from the top down and fish can live below."
+    },
+    {
+      "id": "life-under-the-lid",
+      "title": "Life Under the Lid",
+      "hook": "It is dark, cold, and quiet under the ice. How does a fish find its lunch?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Fish spend the whole winter in the water under the ice. They are [[cold-blooded]], so their bodies slow down when the water gets cold. They still get hungry, but they may not want to waste energy chasing a fast snack. That is an important clue for you: in winter, small and slow often works best."
         },
         {
           "type": "image",
           "src": "images/bluegill.jpg",
           "alt": "A round, flat fish with a dark spot behind its eye, swimming in clear water.",
           "caption": "A bluegill. Look for the dark spot near its gill. That is one way to know it."
-        },
-        {
-          "type": "heading",
-          "text": "Who Is Down There?"
         },
         {
           "type": "flipcards",
@@ -155,7 +253,53 @@
         },
         {
           "type": "text",
-          "body": "The [[bluegill]] and the [[yellow-perch]] are the fish people catch most in a Wisconsin winter. The [[walleye]] and the [[northern-pike]] are bigger, and they hunt other fish. Each kind likes a different part of the lake, so it helps to know who you are looking for."
+          "body": "The [[bluegill]] and the [[yellow-perch]] are the fish people catch most in a Wisconsin winter. Perch usually travel together in a big group called a [[school]]. If you catch one perch, drop your line back down quickly, because the rest of its school may still be swimming below you!"
+        },
+        {
+          "type": "heading",
+          "text": "Super Senses"
+        },
+        {
+          "type": "text",
+          "body": "The [[walleye]] and the [[northern-pike]] are bigger, and they are [[predator|predators]]. That means they hunt other animals for food. A walleye has shiny eyes that work like a cat’s eyes, so it can hunt when other fish can hardly see. Fish also have an amazing sense that people do not have. It is called the [[lateral-line]]."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/fish-senses.svg",
+          "alt": "A large gold and olive walleye seen from the side. It has a big pale eye and a mouth with small teeth. A thin line runs along its side to its tail.",
+          "caption": "Tap the dots to see how a walleye hunts.",
+          "spots": [
+            {
+              "x": 14,
+              "y": 34,
+              "label": "Shiny Eyes",
+              "body": "A layer at the back of the eye bounces light around. It helps the walleye see in dim water."
+            },
+            {
+              "x": 10,
+              "y": 67,
+              "label": "Sharp Teeth",
+              "body": "They grip slippery fish. Never put a finger in there!"
+            },
+            {
+              "x": 32,
+              "y": 72,
+              "label": "Gills",
+              "body": "A fish does not breathe air. Its gills take oxygen out of the water."
+            },
+            {
+              "x": 56,
+              "y": 43,
+              "label": "The Lateral Line",
+              "body": "This line can feel tiny pushes in the water. A wiggling minnow makes pushes, and so does your jig!"
+            },
+            {
+              "x": 88,
+              "y": 30,
+              "label": "A Strong Tail",
+              "body": "One hard swish sends the walleye shooting forward to grab its food."
+            }
+          ]
         },
         {
           "type": "stats",
@@ -195,29 +339,39 @@
           "type": "quiz",
           "questions": [
             {
-              "prompt": "Where does ice form on a lake?",
+              "prompt": "You catch one yellow perch. Why should you drop your line again fast?",
               "choices": [
-                "At the bottom",
-                "On the top",
-                "Only in the middle"
+                "Its school may still be there",
+                "The hole will close in one second",
+                "Perch are afraid of the dark"
               ],
-              "answer": 1,
-              "explanation": "Ice floats, so it makes a lid on top. The fish live in the water below."
+              "answer": 0,
+              "explanation": "Perch swim in groups, so there may be many more right below you."
+            },
+            {
+              "prompt": "How can a fish notice your jig in dark water?",
+              "choices": [
+                "It hears you talking",
+                "It smells your mittens",
+                "It feels the jig wiggle"
+              ],
+              "answer": 2,
+              "explanation": "The lateral line feels small pushes in the water, even when it is hard to see."
             },
             {
               "prompt": "Where would you look for a bluegill?",
               "choices": [
-                "Near green weeds",
                 "On top of the snow",
+                "Near green weeds",
                 "In very deep, empty water"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Bluegills find food and hiding spots near weeds."
             }
           ]
         }
       ],
-      "takeaway": "Ice floats on top, and fish keep living in the water below."
+      "takeaway": "To catch a fish, think like one: where is it, and what can it see and feel?"
     },
     {
       "id": "safe-ice-first",
@@ -230,7 +384,7 @@
         },
         {
           "type": "text",
-          "body": "The grown-up begins near the shore, makes a small hole, and measures the ice. Then they walk a little farther and measure again. They keep checking all the way out, because ice can be thick in one place and thin just a few steps away!"
+          "body": "The grown-up begins near the shore, makes a small hole, and measures the ice with a tape measure. Then they walk a little farther and measure again. They keep checking all the way out, because ice can be thick in one place and thin just a few steps away!"
         },
         {
           "type": "stats",
@@ -276,7 +430,7 @@
         },
         {
           "type": "text",
-          "body": "Moving water makes weak ice, so stay away from streams, bridges, and springs. Ice can also be weaker close to the shore. The beginning and the end of winter are extra risky times. The people at a local [[bait]] shop can often tell you how the ice is doing."
+          "body": "Moving water makes weak ice, so stay away from streams, bridges, and springs. Ice can also be weaker close to the shore. Old ice in spring can be weak even when it is thick, because it has started to melt inside. The people at a local [[bait]] shop can often tell you how the ice is doing."
         },
         {
           "type": "flipcards",
@@ -327,6 +481,16 @@
               ],
               "answer": 0,
               "explanation": "One lake can have both thick and thin ice, even a few steps apart."
+            },
+            {
+              "prompt": "In spring, the ice is a foot thick, but it is old and melting. Is that good ice?",
+              "choices": [
+                "Yes, thick ice is always strong",
+                "No, old ice can be weak",
+                "Yes, if you walk fast"
+              ],
+              "answer": 1,
+              "explanation": "Thickness is only one clue. Old, melting ice can be much weaker than new ice."
             }
           ]
         }
@@ -402,7 +566,7 @@
         },
         {
           "type": "text",
-          "body": "Some Wisconsin parks and nature offices lend fishing gear for free. A few even lend ice fishing poles. You can also make a [[jiggle-stick]] at home."
+          "body": "Some Wisconsin parks and nature offices lend fishing gear for free. A few even lend ice fishing poles. You can also make a [[jiggle-stick]] at home. Before you leave, pack your bucket like a pilot getting ready to fly. Say each thing out loud, and check it off a list!"
         },
         {
           "type": "callout",
@@ -431,6 +595,16 @@
               ],
               "answer": 2,
               "explanation": "One bucket does two jobs, so you have less to buy."
+            },
+            {
+              "prompt": "Your friend wants to buy a shanty before their first trip. What would you say?",
+              "choices": [
+                "Buy two of them",
+                "Never go fishing",
+                "Try the sport first"
+              ],
+              "answer": 2,
+              "explanation": "A beginner needs only a few things. You can buy more later if you love it."
             }
           ]
         }
@@ -438,17 +612,244 @@
       "takeaway": "Use what you have, borrow the big things, and buy very little."
     },
     {
-      "id": "your-first-day",
-      "title": "Your First Day on the Ice",
-      "hook": "The ice is safe and the hole is ready. Now what?",
+      "id": "dress-like-an-onion",
+      "title": "Dress Like an Onion",
+      "hook": "What do you and an onion have in common on a frozen lake? Lots of layers!",
       "blocks": [
         {
           "type": "text",
-          "body": "There are two good ways for a beginner to start. The first is called jigging. Put a wax worm on a tiny [[jig]] and let it sink until it is just above the bottom. Then gently lift the tip of your rod and let it drop again. Wiggle a little, and then wait."
+          "body": "Cold weather is sneaky. You may feel warm while you are walking and pulling a sled, and then feel chilly a few minutes after you sit down. One giant coat cannot solve that problem, but several thinner [[layer|layers]] can. Each layer traps some of the heat that your body makes, and you can take one off if you get too hot."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/dress-warm.svg",
+          "alt": "A smiling child in winter clothes stands on the ice. The child wears a red hat, a yellow scarf, a blue jacket, thick orange mittens, dark snow pants, and tall brown boots.",
+          "caption": "Tap the dots to get dressed from head to toe.",
+          "spots": [
+            {
+              "x": 34,
+              "y": 14,
+              "label": "Hat",
+              "body": "Pull it down over your ears. A hood on top helps to block the wind."
+            },
+            {
+              "x": 66,
+              "y": 30,
+              "label": "Scarf",
+              "body": "Pull it up over your nose and cheeks when the wind blows."
+            },
+            {
+              "x": 32,
+              "y": 45,
+              "label": "Three Layers",
+              "body": "First comes a dry layer that moves sweat away. Next is a fuzzy layer for heat. The jacket goes on top to stop the wind."
+            },
+            {
+              "x": 72,
+              "y": 60,
+              "label": "Mittens",
+              "body": "Mittens are warmer than gloves, because your fingers share their heat."
+            },
+            {
+              "x": 34,
+              "y": 86,
+              "label": "Boots",
+              "body": "Leave room to wiggle your toes. Wear thick wool socks, not cotton ones."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "The Wind Trick"
         },
         {
           "type": "text",
-          "body": "If the line twitches or suddenly goes loose, a fish may be nibbling! Lift the rod with a quick little tug, and then reel in slowly. A [[bluegill]] has a small mouth, so tiny hooks and thin line work best. If nothing happens, try fishing a little higher in the water."
+          "body": "Wind carries heat away from your skin, so a windy day feels much colder than a calm one. This is called [[wind-chill]]. A frozen lake is wide and flat, with no trees or buildings to slow the wind down. You can turn your back to it, sit behind a sled, or warm up inside a [[shanty]]."
+        },
+        {
+          "type": "stats",
+          "title": "What wind can do",
+          "items": [
+            {
+              "value": "0 degrees",
+              "label": "is what the thermometer says on a very cold day"
+            },
+            {
+              "value": "19 below zero",
+              "label": "is how cold it feels if a 15 mile an hour wind blows",
+              "note": "about"
+            },
+            {
+              "value": "30 minutes",
+              "label": "is all it takes for bare skin to freeze in that wind",
+              "note": "about"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "body": "That is why every ice fisher needs a good partner. Look carefully at your friend’s nose and cheeks, and ask, “Can you feel your toes?” If anyone is getting too cold, tell a grown-up and go inside to warm up right away. Experts do not brag about being cold. They plan ahead so that everybody stays comfortable!"
+        },
+        {
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "You can get a sunburn in the middle of winter! Bright snow and ice bounce sunlight up at your face. Pack sunscreen and sunglasses with your mittens."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Why are three thin layers a smart choice?",
+              "choices": [
+                "They look fancy",
+                "Each layer traps some heat",
+                "They weigh nothing"
+              ],
+              "answer": 1,
+              "explanation": "Your body makes the heat, and the layers help to keep it in."
+            },
+            {
+              "prompt": "Two days are both 0 degrees. One is windy. Which one feels colder?",
+              "choices": [
+                "The windy day",
+                "The calm day",
+                "They feel the same"
+              ],
+              "answer": 0,
+              "explanation": "Wind carries heat away from your skin. That is wind chill."
+            },
+            {
+              "prompt": "Your friend says their toes feel numb. What should you do?",
+              "choices": [
+                "Keep fishing",
+                "Tell them a joke",
+                "Tell a grown-up and go warm up"
+              ],
+              "answer": 2,
+              "explanation": "Getting warm comes first. The fish will still be there later."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Wear layers, block the wind, and warm up before you get too cold."
+    },
+    {
+      "id": "drill-scoop-drop",
+      "title": "Drill, Scoop, Drop",
+      "hook": "You can’t see the bottom of the lake. So how can you figure out how deep it is?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "The ice has been checked, and you are dressed like an onion. Now it is time to make a hole! A grown-up sets the sharp end of the [[auger]] on the ice and turns the handle around and around. The blades shave the ice into curls while the drill sinks lower and lower. Then, whoosh! Water comes bubbling up."
+        },
+        {
+          "type": "text",
+          "body": "Next comes a perfect job for a kid. The hole is full of [[slush]], which can hide your line or even freeze around it. Dip in your big metal spoon, lift it, and let the water drain out through the holes. On a very cold day, new ice keeps forming, so you will need to scoop again and again."
+        },
+        {
+          "type": "heading",
+          "text": "Find the Bottom"
+        },
+        {
+          "type": "text",
+          "body": "Winter fish often feed close to the bottom, so an ice fisher needs to [[measure]] how deep the water is. Clip a small weight to your line and let it sink. When the line suddenly goes loose, the weight has landed! Then you can set your [[bobber]] so that the bait stops just above the mud."
+        },
+        {
+          "type": "hotspots",
+          "src": "images/hole-steps.svg",
+          "alt": "Four pictures in order. First, a big drill cuts into the ice. Second, a spoon with holes lifts slush. Third, a weight on a line rests on the lake bottom. Fourth, a red and white bobber floats in the hole while a tiny jig hangs above the bottom.",
+          "caption": "Tap the numbers to do each step in order.",
+          "spots": [
+            {
+              "x": 6,
+              "y": 10,
+              "label": "Drill",
+              "body": "A grown-up does this part. Stand back, and keep scarves and long strings away from the drill."
+            },
+            {
+              "x": 56,
+              "y": 10,
+              "label": "Scoop",
+              "body": "Clear out the slush until you see dark water."
+            },
+            {
+              "x": 6,
+              "y": 60,
+              "label": "Find the Bottom",
+              "body": "Drop the weight. Loose line means that it has touched down."
+            },
+            {
+              "x": 56,
+              "y": 60,
+              "label": "Set the Bobber",
+              "body": "A little stopper on the line holds the bait at the depth you picked. When the bobber dips, a fish may be biting!"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "think",
+          "body": "Here is a puzzle. The lake is 12 feet deep under your hole. You want your bait to hang 2 feet above the bottom. How far down should it go?"
+        },
+        {
+          "type": "text",
+          "body": "Before you sit down, look around and remember where every hole is, because it is easy to trip over one. When kids are fishing, a hole less than 6 inches wide is a smart choice. It is still wide enough for a bluegill, but it is harder to step into by accident."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "The lake is 12 feet deep. Your bait should hang 2 feet above the bottom. How deep is that?",
+              "choices": [
+                "2 feet",
+                "10 feet",
+                "14 feet"
+              ],
+              "answer": 1,
+              "explanation": "12 take away 2 is 10. You solved it just like a real ice fisher!"
+            },
+            {
+              "prompt": "Your line suddenly goes loose as the weight sinks. What does that tell you?",
+              "choices": [
+                "The weight is on the bottom",
+                "The line is frozen",
+                "The lake is empty"
+              ],
+              "answer": 0,
+              "explanation": "The bottom is holding up the weight now, so it stops pulling on the line."
+            },
+            {
+              "prompt": "What do you do right after the hole is drilled?",
+              "choices": [
+                "Fill it with snow",
+                "Pack up and go home",
+                "Scoop out the slush"
+              ],
+              "answer": 2,
+              "explanation": "Slush can freeze around your line, so clear it away first."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Drill the hole, scoop the slush, find the bottom, and set your bait just above it."
+    },
+    {
+      "id": "your-first-day",
+      "title": "Two Ways to Fish",
+      "hook": "The hole is ready and the bait is wiggling. Now what?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "There are two good ways for a beginner to start. The first is called jigging. Put a wax worm on a tiny [[jig]] and let it sink until it is just above the bottom. Then gently lift the tip of your rod and let it drop again. To a hungry fish, your jig looks like a piece of food falling through the water."
+        },
+        {
+          "type": "text",
+          "body": "How high should you lift it? Bigger movements can [[attract]] fish from far away, while little wiggles tempt the fish that are already close. If you jig too much, though, you may scare them all away! When nothing happens for a while, try fishing a little higher in the water."
+        },
+        {
+          "type": "callout",
+          "kind": "think",
+          "body": "Pretend that you are the fish. A snack jumps up and down like crazy. Another snack sinks slowly and then sits still. Which one would you eat?"
         },
         {
           "type": "heading",
@@ -456,7 +857,7 @@
         },
         {
           "type": "text",
-          "body": "The second way is to use a [[tip-up]], which does the waiting for you! It sits over the hole and holds a line with a small fish as bait. Meanwhile, you can play tag, go skating, or sip hot cocoa. When a hungry fish pulls the line, a flag pops up, and everybody runs!"
+          "body": "The second way is to use a [[tip-up]], which does the waiting for you! It sits over the hole and holds a line with a small fish as bait. Meanwhile, you can stomp out a maze in the snow, play tic-tac-toe with a stick, or sip hot cocoa. When a hungry fish pulls the line, a bright flag pops up!"
         },
         {
           "type": "hotspots",
@@ -492,31 +893,31 @@
               "x": 72,
               "y": 71,
               "label": "The Pike",
-              "body": "A [[northern-pike]] can bite at any time of day. That makes it a great fish for kids."
+              "body": "A [[northern-pike]] can bite at any time of day, so you do not have to wait for sunset."
             }
           ]
         },
         {
-          "type": "callout",
-          "kind": "think",
-          "body": "Two hours is plenty of time for a first trip, and it is fine to stop when you get cold. What game would you play while you wait for a flag?"
+          "type": "text",
+          "body": "Your feet will want to run, but ice is slippery, so walk quickly instead. You have more time than you think. A pike often grabs a minnow sideways and swims away with it. Then it turns the minnow around and swallows it head first."
         },
         {
-          "type": "text",
-          "body": "When you catch one, be gentle with it. Wisconsin has rules about which fish you can keep and how many, so ask a grown-up to look them up. You can also slip your fish back into the water and let it swim home."
+          "type": "callout",
+          "kind": "didYouKnow",
+          "body": "Kids can fight over a flag! One Wisconsin family flips a coin to see who goes first. Your turn is not over until you really catch a fish."
         },
         {
           "type": "quiz",
           "questions": [
             {
-              "prompt": "What makes the flag pop up?",
+              "prompt": "Fish are close to your jig, but they will not bite. What should you try?",
               "choices": [
-                "The wind",
-                "A fish pulls the line",
-                "The sun comes out"
+                "Smaller wiggles",
+                "Giant jumps",
+                "Shouting at them"
               ],
-              "answer": 1,
-              "explanation": "The fish turns the spool under the ice, and that sets the flag free."
+              "answer": 0,
+              "explanation": "Big lifts call fish from far away. Small wiggles tempt the ones that are close."
             },
             {
               "prompt": "Which bait is best for a bluegill?",
@@ -536,12 +937,107 @@
                 "You can play while it fishes"
               ],
               "answer": 2,
-              "explanation": "The flag tells you when to run, so you don’t have to watch the hole."
+              "explanation": "The flag tells you when a fish is there, so you don’t have to stare at the hole."
             }
           ]
         }
       ],
-      "takeaway": "Wiggle a jig for bluegills, or set a tip-up and run when the flag flies."
+      "takeaway": "Wiggle a jig for bluegills, or set a tip-up and watch for the flag."
+    },
+    {
+      "id": "fish-on",
+      "title": "Fish On!",
+      "hook": "Your line twitches. Then it twitches again! What do you do first?",
+      "blocks": [
+        {
+          "type": "text",
+          "body": "Stay calm, even if your heart is thumping! If the line twitches, slides sideways, or suddenly goes loose, a fish may be tasting your bait. Lift the rod with one quick little tug. This is called setting the [[hook]]. If you feel something tug back, you can shout the two best words in fishing: “Fish on!”"
+        },
+        {
+          "type": "text",
+          "body": "Now reel in slowly and keep the line tight, because a loose line can let the hook slip out. If the fish pulls hard, be [[patient]] and let it pull, and then start reeling again. A tip-up has no rod, so you bring that line up hand over hand. At last, a nose pokes out of the hole!"
+        },
+        {
+          "type": "flipcards",
+          "title": "Handle it like an expert",
+          "cards": [
+            {
+              "front": "Wet your hands",
+              "back": "Dry hands rub off the slime that protects a fish."
+            },
+            {
+              "front": "Get the pliers",
+              "back": "A grown-up can use them to take out the hook."
+            },
+            {
+              "front": "Watch the teeth",
+              "back": "Never put your fingers in a fish’s mouth."
+            },
+            {
+              "front": "Be quick",
+              "back": "A fish can’t breathe air. Put it back in under a minute."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "How Big Is It?"
+        },
+        {
+          "type": "text",
+          "body": "Every fish is worth celebrating, even a tiny one. Lay your catch along a [[ruler]] with its nose at zero, and read the number at the tip of its tail. Then take a quick photo, because you will want proof when you tell this story at school!"
+        },
+        {
+          "type": "image",
+          "src": "images/measure.svg",
+          "alt": "A gold perch with dark stripes lies along a wooden ruler. Its nose is at zero and the tip of its tail is at 9 inches.",
+          "caption": "Read the ruler. How many inches long is this perch?"
+        },
+        {
+          "type": "text",
+          "body": "Next, you have an important decision to make. Wisconsin has rules about which fish you can keep and how many, so ask a grown-up to look them up before your trip. If you keep your fish, it can become supper. One Wisconsin family mixes ground pike with bread crumbs and egg, and then fries fish patties!"
+        },
+        {
+          "type": "text",
+          "body": "If you let your fish go, that is called catch and [[release]]. Hold it gently in the water until it is ready to swim away. Then watch the dark hole for a moment. Somewhere below your boots, a fish is heading home."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "prompt": "Why should you wet your hands before you hold a fish?",
+              "choices": [
+                "To keep your hands warm",
+                "To protect the fish’s slime",
+                "To make it taste better"
+              ],
+              "answer": 1,
+              "explanation": "The slime helps keep a fish from getting sick, and dry hands can rub it off."
+            },
+            {
+              "prompt": "Look at the ruler picture again. How long is the perch?",
+              "choices": [
+                "6 inches",
+                "12 inches",
+                "9 inches"
+              ],
+              "answer": 2,
+              "explanation": "The nose is at zero, and the tip of the tail is at 9."
+            },
+            {
+              "prompt": "What can happen if your line goes loose while you reel?",
+              "choices": [
+                "The hook can slip out",
+                "The ice gets thicker",
+                "The fish gets bigger"
+              ],
+              "answer": 0,
+              "explanation": "A tight line helps to hold the hook in place."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Set the hook, reel slowly, and treat every fish with care."
     },
     {
       "id": "wisconsin-ice-map",
@@ -550,7 +1046,7 @@
       "blocks": [
         {
           "type": "text",
-          "body": "People travel from all over the country to go ice fishing in Wisconsin. Each lake has its own favorite fish and its own kind of fun. Travel guides and state fish experts have written about good spots. Seven of them are on this map."
+          "body": "People travel from all over the country to go ice fishing in Wisconsin. Each lake has its own favorite fish and its own kind of fun. Travel guides and state fish experts have written about good places to try, and seven of them are on this map. As you explore, look for a clue about which fish live where."
         },
         {
           "type": "hotspots",
@@ -635,7 +1131,12 @@
         },
         {
           "type": "text",
-          "body": "For your first trip, the best lake may be a small one that is close to home. Pick a place with a park nearby, so you do not have to walk very far. Look for other people who are fishing too. A group of ice houses can be a clue that the fish are close, and friendly neighbors may share a tip!"
+          "body": "For your first trip, the best lake may be a small one that is close to home. Pick a place with a park nearby, so you do not have to walk very far. Look for other people who are fishing, too. A group of ice houses can be a clue that the fish are close, and friendly neighbors may share a tip!"
+        },
+        {
+          "type": "callout",
+          "kind": "think",
+          "body": "Plan your own trip! Choose one lake from the map and one fish that lives there. Would you use a jig or a tip-up? Tell someone why you picked it."
         },
         {
           "type": "quiz",
@@ -692,7 +1193,7 @@
         },
         {
           "type": "text",
-          "body": "Nobody caught it with a hook. On Lake Winnebago, people hunt sturgeon with a [[spear]]. They sit in a dark [[shanty]] and stare down through a big hole, and most of them go home without a fish. The season is short, and the state counts every sturgeon. When the limit is reached, everyone has to stop."
+          "body": "Nobody caught it with a hook. On Lake Winnebago, people hunt sturgeon with a [[spear]]. They sit in a dark [[shanty]] and stare down through a big hole, hour after hour. Only about one hunter in ten gets a sturgeon, and the rest go home without a fish! The season is short, and when the limit is reached, everyone has to stop."
         },
         {
           "type": "image",
@@ -756,6 +1257,16 @@
               ],
               "answer": 0,
               "explanation": "February is a cold month. It is a good clue, but it is not proof."
+            },
+            {
+              "prompt": "Why does the state count every sturgeon?",
+              "choices": [
+                "To make sure enough are left",
+                "To give each one a name",
+                "To find the prettiest one"
+              ],
+              "answer": 0,
+              "explanation": "Sturgeon can live for more than 50 years. The rules keep people from taking too many."
             }
           ]
         }
@@ -784,6 +1295,10 @@
         {
           "type": "heading",
           "text": "A Very Old Idea"
+        },
+        {
+          "type": "text",
+          "body": "Long before it was a sport, ice fishing was a way to stay alive. In winter, gardens were frozen and food was hard to find, but the lakes were still full of fish. The [[ojibwe|Ojibwe]] people of northern Ontario, in Canada, were some of the first to count on ice fishing for food."
         },
         {
           "type": "image",
@@ -828,7 +1343,7 @@
         },
         {
           "type": "text",
-          "body": "Now you know how to get started. Find a grown-up who understands ice, and pack a bucket, a short rod, and some hot cocoa. Then listen for the best words of the whole winter: *Flag up!*"
+          "body": "Now you know how to get started. Find a grown-up who understands ice. Dress like an onion, pack your bucket, and find the bottom of the lake. Then listen for the best words of the whole winter: *Flag up!*"
         },
         {
           "type": "quiz",
@@ -852,6 +1367,16 @@
               ],
               "answer": 0,
               "explanation": "The riders and horses pull the net out from under the ice."
+            },
+            {
+              "prompt": "Why was ice fishing so important long ago?",
+              "choices": [
+                "It was a school subject",
+                "It gave people food in winter",
+                "It kept the lake clean"
+              ],
+              "answer": 1,
+              "explanation": "Other food was hard to find in winter, but people could still catch fish."
             }
           ]
         }
@@ -971,6 +1496,116 @@
       "term": "burbot",
       "definition": "A long, slippery fish that likes cold, deep water.",
       "say": "BUR-but"
+    },
+    "freeze": {
+      "term": "freeze",
+      "definition": "To get so cold that water turns into ice.",
+      "aliases": [
+        "freezes",
+        "freezing",
+        "frozen"
+      ]
+    },
+    "school": {
+      "term": "school",
+      "definition": "A group of fish that swim together.",
+      "aliases": [
+        "schools"
+      ]
+    },
+    "lateral-line": {
+      "term": "lateral line",
+      "definition": "A line along the side of a fish that can feel movement in the water.",
+      "say": "LAT-er-ul line"
+    },
+    "layer": {
+      "term": "layer",
+      "definition": "One sheet of something that lies over or under another. A shirt under a coat is a layer.",
+      "aliases": [
+        "layers"
+      ]
+    },
+    "wind-chill": {
+      "term": "wind chill",
+      "definition": "How cold the air feels on your skin when the wind is blowing."
+    },
+    "slush": {
+      "term": "slush",
+      "definition": "A wet, mushy mix of ice bits and water."
+    },
+    "bobber": {
+      "term": "bobber",
+      "definition": "A small ball that floats on the water. It dips when a fish pulls the line.",
+      "aliases": [
+        "bobbers"
+      ]
+    },
+    "hook": {
+      "term": "hook",
+      "definition": "A small, bent piece of metal that catches in a fish’s mouth.",
+      "aliases": [
+        "hooks"
+      ]
+    },
+    "ruler": {
+      "term": "ruler",
+      "definition": "A flat stick with numbers on it that shows how long something is."
+    },
+    "release": {
+      "term": "release",
+      "definition": "To let something go free.",
+      "aliases": [
+        "releases",
+        "released"
+      ]
+    },
+    "ojibwe": {
+      "term": "Ojibwe",
+      "definition": "A Native people who have lived around the Great Lakes for hundreds of years, and still do.",
+      "say": "oh-JIB-way"
+    },
+    "measure": {
+      "term": "measure",
+      "definition": "To find out how big, long, deep, or heavy something is.",
+      "aliases": [
+        "measures",
+        "measured",
+        "measuring"
+      ]
+    },
+    "temperature": {
+      "term": "temperature",
+      "definition": "How hot or cold something is."
+    },
+    "surface": {
+      "term": "surface",
+      "definition": "The very top of something, like the top of the water in a lake."
+    },
+    "protect": {
+      "term": "protect",
+      "definition": "To keep something safe.",
+      "aliases": [
+        "protects",
+        "protected"
+      ]
+    },
+    "predator": {
+      "term": "predator",
+      "definition": "An animal that hunts and eats other animals.",
+      "aliases": [
+        "predators"
+      ]
+    },
+    "attract": {
+      "term": "attract",
+      "definition": "To make something want to come closer.",
+      "aliases": [
+        "attracts"
+      ]
+    },
+    "patient": {
+      "term": "patient",
+      "definition": "Able to wait calmly without getting upset."
     }
   },
   "credits": [
@@ -1049,6 +1684,41 @@
     {
       "file": "images/sturgeon-size.svg",
       "title": "How big is a record sturgeon?",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/lake-layers.svg",
+      "title": "Layers of a frozen lake",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/fish-senses.svg",
+      "title": "How a walleye hunts",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/dress-warm.svg",
+      "title": "Dressed for the ice",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/hole-steps.svg",
+      "title": "Four steps to a fishing hole",
+      "author": "Learning App (original)",
+      "license": "CC0",
+      "source": "original"
+    },
+    {
+      "file": "images/measure.svg",
+      "title": "Measuring a perch",
       "author": "Learning App (original)",
       "license": "CC0",
       "source": "original"
